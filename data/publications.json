@@ -24,11 +24,19 @@
     "order": 3
   },
   {
+    "volume": "Volume 4",
+    "period": "2023",
+    "note": "Eight proceedings, four decisions, the suspension of the Court’s functions and the restructure of April.",
+    "url": "https://drive.google.com/file/d/11SALietyMjIe69FYX9LQM_v-Lj7NBQZA/view?usp=sharing",
+    "web": null,
+    "order": 4
+  },
+  {
     "volume": "Volume 5",
     "period": "2024–2025",
     "note": "Six proceedings, five decisions, the revised Statute and the renewal of the Bench.",
     "url": "https://drive.google.com/file/d/1CVi-nPOPTdyNnRrIuhu-zpEUwFWWRF5E/view?usp=sharing",
     "web": null,
-    "order": 4
+    "order": 5
   }
 ]
