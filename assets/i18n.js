@@ -92,6 +92,7 @@ export const STRINGS = {
   'court.state':        { en: 'State', fr: 'État' },
   'court.present':      { en: 'Present bench', fr: 'Composition actuelle' },
   'court.former':       { en: 'Former Members', fr: 'Anciens membres' },
+  'court.bios':         { en: 'Biographies', fr: 'Notices biographiques' },
   'court.term':         { en: 'Term', fr: 'Mandat' },
   'court.notes':        { en: 'Notes', fr: 'Observations' },
   'court.holder':       { en: 'Holder', fr: 'Titulaire' },

@@ -114,6 +114,10 @@ const showPressList = () => { $('prdetail').hidden = true; $('presslistwrap').hi
 
 /* ------------------------------------------------------------------ other */
 
+/* Portraits are wired by tools/bench.js, which scans assets/judges and sets
+   `photo` on each Member it finds a file for. A Member without one renders a
+   blank plate, so the page never requests an image that is not there. */
+
 /** "24 July 2022 – 28 March 2023", or "– present" for a Member still sitting. */
 const termOf = m => m.termEnd && m.termEnd !== 'Serving'
   ? `${m.solemnDeclaration} &ndash; ${m.termEnd}`
@@ -124,13 +128,34 @@ function renderMembers(f) {
     : f === 'current' || f === 'former' ? DATA.members.filter(m => m.standing === f)
     : DATA.members.filter(m => m.cohort === f);
   $('bench').innerHTML = l.map(m => `<tr>
-    <td>${m.photo ? `<img class="ph" src="${esc(m.photo)}" alt="">` : '<span class="ph"></span>'}</td>
+    <td>${m.photo ? `<img class="ph" src="${esc(m.photo)}" alt="" loading="lazy">` : '<span class="ph blank"></span>'}</td>
     <td class="nm">${esc(m.name)}</td>
     <td class="rl">${esc(m.office)}</td>
     <td>${esc(m.state || '')}</td>
     <td class="num">${termOf(m)}</td>
     <td class="mnote">${esc(m.note || '')}</td>
   </tr>`).join('') || `<div class="empty">No matching members.</div>`;
+  renderBios(l);
+}
+
+/** Biographies, where the Registry has supplied one. Members admitted from
+    2026 carry them; earlier Members may never have one, so the block simply
+    does not appear when nobody in the current view has a biography. */
+function renderBios(list) {
+  const el = $('biographies');
+  if (!el) return;
+  const withBio = list.filter(m => Array.isArray(m.bio) && m.bio.length);
+  const head = $('biographies-head');
+  if (head) head.hidden = !withBio.length;
+  el.hidden = !withBio.length;
+  el.innerHTML = withBio.map(m => `<article class="bio">
+    ${m.photo ? `<img class="bph" src="${esc(m.photo)}" alt="" loading="lazy">` : '<span class="bph blank"></span>'}
+    <div>
+      <h4>${esc(m.name)}</h4>
+      <p class="biometa">${esc(m.office)}${m.state ? ' &middot; ' + esc(m.state) : ''}</p>
+      ${m.bio.map(par => `<p>${esc(par)}</p>`).join('')}
+    </div>
+  </article>`).join('');
 }
 
 function figuresHTML() {

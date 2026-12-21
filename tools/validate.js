@@ -40,6 +40,7 @@ if (cases) {
     if (c.type && !ENUMS.caseType.includes(c.type)) fail('cases.json', i, `type "${c.type}" is not one of ${ENUMS.caseType.join(', ')}`);
     if (c.status && !ENUMS.caseStatus.includes(c.status)) fail('cases.json', i, `status "${c.status}" is not one of ${ENUMS.caseStatus.join(', ')}`);
     if (c.record && typeof c.record !== 'object') fail('cases.json', i, '"record" should be an object of label/value pairs');
+
     if (c.documents && !Array.isArray(c.documents)) fail('cases.json', i, '"documents" should be an array');
     (c.documents || []).forEach((d, j) => {
       if (!d.title) fail('cases.json', i, `document ${j} has no title`);
@@ -61,7 +62,16 @@ if (press) {
 }
 
 const members = read('members.json');
-if (members) requireFields('members.json', members, ['name', 'office']);
+if (members) {
+  requireFields('members.json', members, ['name', 'office']);
+  members.forEach((m, i) => {
+    if (m.bio !== undefined && !Array.isArray(m.bio)) fail('members.json', i, '"bio" should be an array of paragraphs');
+    if (Array.isArray(m.bio) && m.bio.some(p => typeof p !== 'string' || !p.trim()))
+      fail('members.json', i, '"bio" paragraphs should be non-empty strings');
+    if (m.photo && !/^(https?:\/\/|assets\/judges\/)/.test(m.photo))
+      fail('members.json', i, `"photo" should be a URL or a path under assets/judges/ — got "${m.photo}"`);
+  });
+}
 
 const officers = read('officers.json');
 if (officers) requireFields('officers.json', officers, ['office', 'holder']);

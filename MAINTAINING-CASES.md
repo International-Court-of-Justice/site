@@ -302,3 +302,46 @@ Court won't hear it status Declined
 Archived, no ruling status Closed
 Never               renumber, reuse a number, or delete a case
 ```
+
+---
+
+## 8. Portraits and biographies
+
+### Portraits
+
+Drop the file into `assets/judges/` and push. Nothing else is needed: the
+deploy workflow runs `tools/bench.js`, which scans that folder and wires each
+portrait to the Member whose name it matches. A Member with no file shows a
+blank plate rather than a broken image, and the page never requests a portrait
+that is not there.
+
+The file name is the Member's name in lower case with every run of
+non-alphanumeric characters replaced by one hyphen — `Donnchadh McGrath`
+becomes `donnchadh-mcgrath.png`, `M_etrics` becomes `m-etrics.png`.
+`assets/judges/README.md` lists the exact file name wanted for every Member of
+Volumes 4 and 5 and of the present Bench, so copy them from there.
+
+To check what is still missing:
+
+```sh
+node tools/bench.js data     # prints "Portraits: N of M wired"
+```
+
+### Biographies
+
+From 2026 the Registry supplies a biography for each Member. They appear under
+the bench table on the Court page, beside a larger portrait, and only for
+Members who have one — the block does not appear otherwise.
+
+Add an entry to `BIOS` in `tools/biographies.js`, keyed by the Member's name
+exactly as it stands on the roll, with an array of paragraphs, then run:
+
+```sh
+node tools/biographies.js data/members.json
+node tools/validate.js
+```
+
+Two or three paragraphs: what the Member did before the Court, what they
+practise, and anything the Court should record. Third person, in the Court's
+register, and nothing the Member has not said of themselves. The script prints
+which sitting Members still have no biography.

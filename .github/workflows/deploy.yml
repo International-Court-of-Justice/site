@@ -24,6 +24,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Wire the portraits uploaded to assets/judges
+        run: node tools/bench.js data
+
       - name: Derive the figures from the records
         run: node tools/figures.js
 

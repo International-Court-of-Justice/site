@@ -130,6 +130,20 @@ const REGISTRY = [
   { office: 'Deputy Registrar',            holder: 'Vacant',         note: 'See Press Release 2026/5', order: 4 }
 ];
 
+// Portraits are found by scanning the folder rather than by guessing a path,
+// so the page never requests an image that has not been uploaded. A portrait
+// is wired simply by dropping the file in and re-running this script, which
+// the deploy workflow does on every push.
+const JUDGES = path.join(path.dirname(DIR) === '.' ? '.' : path.dirname(DIR), 'assets', 'judges');
+const slug = n => String(n).replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '').toLowerCase();
+let portraits = new Map();
+try {
+  for (const f of fs.readdirSync(JUDGES)) {
+    const m = f.match(/^(.+)\.(png|jpg|jpeg|webp)$/i);
+    if (m) portraits.set(m[1].toLowerCase(), 'assets/judges/' + f);
+  }
+} catch { /* the folder need not exist */ }
+
 const members = JSON.parse(fs.readFileSync(at('members.json'), 'utf8'));
 const canon = n => ALIASES[n] || n;
 const sitting = new Map(BENCH.map((m, i) => [m.name, { ...m, seniority: i + 1 }]));
@@ -181,7 +195,10 @@ order.sort((a, b) => {
   if (b.seniority) return 1;
   return when(a) - when(b);
 });
+let wired = 0;
 order.forEach((m, i) => {
+  const p = portraits.get(slug(m.name));
+  if (p) { m.photo = p; wired++; } else if (!m.photo || m.photo.startsWith('assets/judges/')) m.photo = null;
   m.standing = m.seniority ? 'current' : 'former';
   m.cohort = m.seniority ? 'current' : (m.cohort === 'current' ? 'prior' : m.cohort || 'prior');
   m.order = i;
@@ -192,4 +209,5 @@ order.forEach((m, i) => {
 fs.writeFileSync(at('members.json'), JSON.stringify(order, null, 2) + '\n');
 fs.writeFileSync(at('officers.json'), JSON.stringify(REGISTRY, null, 2) + '\n');
 console.log(`Bench set: ${BENCH.length} sitting, ${order.length} on the roll (${folded} folded, ${added} added).`);
+console.log(`Portraits: ${wired} of ${order.length} wired from assets/judges.`);
 console.log(`Registry: ${REGISTRY.map(o => `${o.office} — ${o.holder}`).join('; ')}`);

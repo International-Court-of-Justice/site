@@ -314,6 +314,29 @@ mark{background:#FFEFA0;color:inherit;padding:0 1px}
   .strip .wrap>div{border-right:0;padding-right:0;margin-right:0;padding-block:.3rem;width:50%}
 }
 table.members td.mnote{font-size:12.5px;color:var(--ink-2);line-height:1.45}
+
+/* A portrait with no file on disk collapses to a blank plate rather than a
+   broken image, so the table reads the same before and after an upload. */
+.ph.blank,.bph.blank{background:var(--alt-2) url('data:image/svg+xml;utf8,\
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2317365D" \
+stroke-opacity=".35" stroke-width="1.5"><circle cx="12" cy="9" r="3.4"/>\
+<path d="M4.6 20c1.3-3.8 4-5.6 7.4-5.6s6.1 1.8 7.4 5.6"/></svg>') center/68% no-repeat}
+.bph.blank{background-size:52%}
+
+/* --- biographies -------------------------------------------------------- */
+.bio{display:grid;grid-template-columns:96px minmax(0,1fr);gap:1.1rem;align-items:start;
+  padding:1rem 0;border-bottom:1px solid var(--line)}
+.bio:last-child{border-bottom:0}
+.bio .bph{width:96px;height:120px;object-fit:cover;background:var(--alt-2);
+  border:1px solid var(--line);display:block}
+.bio h4{font-family:var(--cond);font-size:15.5px;color:var(--navy);margin:0 0 .15rem}
+.bio .biometa{font-family:var(--cond);font-size:11.5px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
+.bio p{margin:0 0 .5rem;font-size:13.5px;line-height:1.55}
+@media (max-width:560px){
+  .bio{grid-template-columns:72px minmax(0,1fr);gap:.8rem}
+  .bio .bph{width:72px;height:90px}
+}
 @media (max-width:560px){
   /* The wordmark is set in one unbreakable line; below this width it has to
      give, or it alone sets a floor the viewport cannot meet. */
