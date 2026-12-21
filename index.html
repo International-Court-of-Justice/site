@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>International Court of Justice</title>
+<meta name="description" content="Site of the International Court of Justice: Members of the Court, the General List of contentious cases and advisory proceedings, press releases, the Yearbook series, and how to institute proceedings.">
+<meta property="og:title" content="International Court of Justice">
+<meta property="og:description" content="The principal judicial organ of the United Nations. General List, press releases and publications.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Condensed:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="langbar">
+  <div class="wrap">
+    <a href="#" data-lang="en" class="cur">English</a><span class="sep">|</span>
+    <a href="#" data-lang="fr">Français</a>
+    <span class="right">
+      <a href="#cases" data-i18n="cases.title">General List</a>
+      <a href="#press" data-i18n="press.releases">Press releases</a>
+      <a href="#filing" data-i18n="bar.contact">Contact</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <svg class="emblem" viewBox="0 0 64 64" role="img" aria-label="Emblem of the Court">
+      <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="32" cy="32" r="24.5" fill="none" stroke="currentColor" stroke-width="1"/>
+      <path d="M32 18v28M21 26h22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M21 26l-4.5 8a4.9 4.9 0 0 0 9 0zM43 26l-4.5 8a4.9 4.9 0 0 0 9 0z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M26 46h12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+    <div class="word">
+      <span class="org" data-i18n="mast.org">United Nations</span>
+      <span class="name" data-i18n="mast.name">International Court of Justice</span>
+      <span class="fr" data-i18n="mast.alt">Cour internationale de Justice</span>
+    </div>
+    <div class="mastfacts">
+      <div><b data-i18n="fact.seat">Seat</b><span data-i18n="foot.hague">Peace Palace, The Hague</span></div>
+      <div><b data-i18n="fact.est">Statute</b>24 June 2020</div>
+      <div><b data-i18n="fact.langs">Languages</b>English, French</div>
+    </div>
+    <form class="search" id="searchform">
+      <label for="q" class="sr">Search the site</label>
+      <input id="q" type="search" data-i18n-ph="mast.search" placeholder="Search" autocomplete="off">
+      <button type="submit" data-i18n="mast.search">Search</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" data-view="home" aria-selected="true" data-i18n="nav.home">Home</button>
+    <button class="tab" role="tab" data-view="court" aria-selected="false" data-i18n="nav.court">The Court</button>
+    <button class="tab" role="tab" data-view="cases" aria-selected="false" data-i18n="nav.cases">Cases</button>
+    <button class="tab" role="tab" data-view="press" aria-selected="false" data-i18n="nav.press">Press Releases</button>
+    <button class="tab" role="tab" data-view="yearbooks" aria-selected="false" data-i18n="nav.publications">Publications</button>
+    <button class="tab" role="tab" data-view="filing" aria-selected="false" data-i18n="nav.filing">Filing a Case</button>
+  </div>
+</nav>
+
+<div class="subnav"><div class="wrap">
+  <span class="here" id="subhere"></span>
+  <span id="sublinks"></span>
+  <span class="crumbs" id="crumbs"></span>
+</div></div>
+
+<div id="langnotice" class="langnotice" hidden></div>
+
+<main>
+<!-- ================= HOME ================= -->
+<section id="v-home" class="viewpane">
+  <div class="strip"><div class="wrap">
+    <div><b id="s-cases">—</b><span data-i18n="strip.cases">cases on the General List</span></div>
+    <div><b id="s-decisions">—</b><span data-i18n="strip.years">years of record</span></div>
+    <div><b id="s-members">—</b><span data-i18n="strip.docs">documents on file</span></div>
+    <div><b id="s-pending">—</b><span data-i18n="strip.members">Members of the Court</span></div>
+    <div><b id="s-latest">—</b><span data-i18n="strip.latest">most recent decision</span></div>
+  </div></div>
+
+  <div class="wrap page">
+    <div class="cols3">
+      <div>
+        <h2 class="sec" data-i18n="home.latest">Latest developments</h2>
+        <div class="news" id="home-news"></div>
+        <a class="morelink" href="#press"><span data-i18n="home.allpress">All press releases</span> &rsaquo;</a>
+
+        <h2 class="sec" data-i18n="home.recentcases">Cases before the Court</h2>
+        <div class="tablewrap"><table class="data">
+          <thead><tr>
+            <th style="width:62px" data-i18n="col.no">No.</th>
+            <th data-i18n="col.case">Case</th>
+            <th style="width:92px" data-i18n="col.type">Type</th>
+            <th style="width:112px" data-i18n="col.instituted">Instituted</th>
+            <th style="width:86px" data-i18n="col.status">Status</th>
+          </tr></thead>
+          <tbody id="home-cases"></tbody>
+        </table></div>
+        <a class="morelink" href="#cases"><span data-i18n="home.alllist">The complete General List</span> &rsaquo;</a>
+      </div>
+
+      <aside>
+        <div class="panel">
+          <h3 data-i18n="home.figures">The Court in figures</h3>
+          <dl id="figures"></dl>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="home.composition">Composition</h3>
+          <ul id="home-officers"></ul>
+          <div class="foot"><a href="#court" data-i18n="court.members">Members of the Court</a> &rsaquo;</div>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="home.decisions">Decisions of the Court</h3>
+          <ul id="home-decisions"></ul>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="press.yearbook">Yearbook of the Court</h3>
+          <ul id="home-volumes"></ul>
+          <div class="foot"><a href="#yearbooks" data-i18n="pub.title">Publications</a> &rsaquo;</div>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="file.instruments">Instruments</h3>
+          <ul id="home-instruments"></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEARCH ================= -->
+<section id="v-search" class="viewpane" hidden>
+  <div class="wrap page">
+    <h1 class="pagetitle" data-i18n="search.title">Search results</h1>
+    <p class="intro" id="searchsummary"></p>
+    <div id="searchresults"></div>
+  </div>
+</section>
+
+<!-- ================= COURT ================= -->
+<section id="v-court" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout">
+    <aside>
+      <div class="side">
+        <h3 data-i18n="cases.section">In this section</h3>
+        <ul>
+          <li><span class="cur" data-i18n="court.members">Members of the Court</span></li>
+          <li><a href="#court" data-i18n="court.officers">Presidency</a></li>
+          <li><a href="#court" data-i18n="foot.registry">The Registry</a></li>
+          <li><a href="#court" data-i18n="court.changes">Changes in composition</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="home.figures">The Court in figures</h3>
+        <dl id="figures2"></dl>
+      </div>
+    </aside>
+    <div>
+      <h1 class="pagetitle" data-i18n="court.title">The Court</h1>
+      <p class="lead" data-i18n="court.lead"></p>
+
+      <h2 class="sec" data-i18n="court.officers">Presidency and principal officers</h2>
+      <div class="tablewrap"><table class="data">
+        <thead><tr>
+          <th style="width:180px" data-i18n="court.office">Office</th>
+          <th style="width:170px" data-i18n="court.holder">Holder</th>
+          <th data-i18n="court.note">Note</th>
+        </tr></thead>
+        <tbody id="officers"></tbody>
+      </table></div>
+
+      <h2 class="sec" data-i18n="court.members">Members of the Court</h2>
+      <div class="filters" id="bench-filters"></div>
+      <div class="tablewrap"><table class="members">
+        <thead><tr>
+          <th style="width:44px"></th>
+          <th data-i18n="court.member">Member</th>
+          <th style="width:30%" data-i18n="court.office">Office</th>
+          <th style="width:24%" data-i18n="court.declaration">Solemn declaration</th>
+        </tr></thead>
+        <tbody id="bench"></tbody>
+      </table></div>
+      <p class="microcopy" data-i18n="court.photos">Photographs to be supplied by the Registry.</p>
+
+      <h2 class="sec" data-i18n="court.changes">Changes in composition</h2>
+      <p data-i18n="court.changes1"></p>
+      <p data-i18n="court.changes2"></p>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= CASES ================= -->
+<section id="v-cases" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout">
+    <aside>
+      <div class="side">
+        <h3 data-i18n="cases.section">In this section</h3>
+        <ul>
+          <li><span class="cur" data-i18n="cases.title">General List</span></li>
+          <li><a href="#press" data-i18n="cases.bydate">Decisions by date</a></li>
+          <li><a href="#filing" data-i18n="cases.institution">Institution of proceedings</a></li>
+        </ul>
+      </div>
+      <div class="side">
+        <h3 data-i18n="cases.key">Key to status</h3>
+        <ul>
+          <li><span class="plain" data-i18n="cases.key1"></span></li>
+          <li><span class="plain" data-i18n="cases.key2"></span></li>
+          <li><span class="plain" data-i18n="cases.key3"></span></li>
+          <li><span class="plain" data-i18n="cases.key4"></span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="cases.byyear">By year</h3>
+        <ul id="case-years"></ul>
+      </div>
+    </aside>
+    <div>
+      <h1 class="pagetitle" data-i18n="cases.title">General List</h1>
+      <p class="intro" data-i18n="cases.intro"></p>
+      <div class="filters" id="case-filters"></div>
+      <div id="caselist"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= PRESS ================= -->
+<section id="v-press" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout rev">
+    <div>
+      <div id="presslistwrap">
+        <h1 class="pagetitle" data-i18n="press.title">Press Releases</h1>
+        <p class="intro" data-i18n="press.intro"></p>
+        <div class="filters" id="press-filters"></div>
+        <div id="presslist"></div>
+      </div>
+      <article id="prdetail" class="prfull" hidden></article>
+    </div>
+    <aside>
+      <div class="side">
+        <h3 data-i18n="press.room">Press Room</h3>
+        <ul>
+          <li><span class="cur" data-i18n="press.releases">Press releases</span></li>
+          <li><a href="#cases" data-i18n="press.decisions">Decisions of the Court</a></li>
+          <li><a href="#yearbooks" data-i18n="press.yearbook">Yearbook of the Court</a></li>
+          <li><a href="#court" data-i18n="court.members">Members of the Court</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="press.byyear">Releases by year</h3>
+        <ul id="press-years"></ul>
+      </div>
+    </aside>
+  </div></div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="v-yearbooks" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout">
+    <aside>
+      <div class="side">
+        <h3 data-i18n="cases.section">In this section</h3>
+        <ul>
+          <li><span class="cur">Yearbook / Annuaire</span></li>
+          <li><a href="#cases" data-i18n="pub.judgments">Judgments and opinions</a></li>
+          <li><a href="#filing" data-i18n="pub.statute">Statute of the Court</a></li>
+        </ul>
+      </div>
+    </aside>
+    <div>
+      <h1 class="pagetitle" data-i18n="pub.title">Publications</h1>
+      <p class="lead" data-i18n="pub.lead"></p>
+      <h2 class="sec" data-i18n="pub.yearbook">Yearbook of the International Court of Justice</h2>
+      <div class="vols" id="volumes"></div>
+      <h2 class="sec" data-i18n="pub.decisions">Published decisions</h2>
+      <div class="tablewrap"><table class="data">
+        <thead><tr>
+          <th style="width:62px" data-i18n="col.no">No.</th>
+          <th data-i18n="col.document">Document</th>
+          <th style="width:58px" data-i18n="col.lang">Lang.</th>
+          <th style="width:30%" data-i18n="col.case">Case</th>
+        </tr></thead>
+        <tbody id="doclist"></tbody>
+      </table></div>
+      <div class="note" data-i18n-html="pub.production"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= FILING ================= -->
+<section id="v-filing" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout">
+    <aside>
+      <div class="side">
+        <h3 data-i18n="cases.section">In this section</h3>
+        <ul>
+          <li><span class="cur" data-i18n="file.whocan">Who may apply</span></li>
+          <li><a href="#filing" data-i18n="file.brief">The brief</a></li>
+          <li><a href="#filing" data-i18n="file.procedure">Procedure</a></li>
+          <li><a href="#filing" data-i18n="file.timing">Timing</a></li>
+          <li><a href="#filing" data-i18n="file.instruments">Instruments</a></li>
+        </ul>
+      </div>
+      <div class="side">
+        <h3 data-i18n="file.notbefore">Not before this Court</h3>
+        <ul>
+          <li><span class="plain" data-i18n-html="file.nb1"></span></li>
+          <li><span class="plain" data-i18n-html="file.nb2"></span></li>
+          <li><span class="plain" data-i18n-html="file.nb3"></span></li>
+          <li><span class="plain" data-i18n-html="file.nb4"></span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div>
+      <h1 class="pagetitle" data-i18n="file.title">Filing a Case</h1>
+      <p class="lead" data-i18n="file.lead"></p>
+
+      <h2 class="sec" data-i18n="file.whocan">Who may apply, and in what</h2>
+      <div class="tablewrap"><table class="data">
+        <thead><tr>
+          <th style="width:150px" data-i18n="file.col.proc">Proceeding</th>
+          <th style="width:150px" data-i18n="file.col.who">Who may bring it</th>
+          <th data-i18n="file.col.what">What the Court decides</th>
+        </tr></thead>
+        <tbody>
+          <tr><td><b data-i18n="cases.contentious">Contentious case</b></td>
+              <td data-i18n="file.who1">Any Member State</td>
+              <td data-i18n="file.what1">A dispute between States, decided by judgment. Binding and final.</td></tr>
+          <tr><td><b data-i18n="cases.advisory">Advisory proceeding</b></td>
+              <td data-i18n="file.who2">A Member State, or an organ of the Organisation</td>
+              <td data-i18n="file.what2">A question of interpretation, answered by advisory opinion.</td></tr>
+          <tr><td><b data-i18n="file.appeal">Appeal</b></td>
+              <td data-i18n="file.who3">A person removed from an office of the Organisation</td>
+              <td data-i18n="file.what3">Whether the removal followed the procedure the instruments require.</td></tr>
+          <tr><td><b data-i18n="file.pm">Provisional measures</b></td>
+              <td data-i18n="file.who4">A party to a case already instituted</td>
+              <td data-i18n="file.what4">An order preserving the position until the Court decides. May issue the same day.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 class="sec" data-i18n="file.brief">What the brief must contain</h2>
+      <p data-i18n="file.briefd"></p>
+      <div class="tablewrap"><table class="data">
+        <thead><tr><th style="width:190px" data-i18n="file.col.section">Section</th><th data-i18n="file.col.content">What goes in it</th></tr></thead>
+        <tbody>
+          <tr><td><b>Parties</b></td><td data-i18n="file.b1">The applicant and the respondent, by the names under which they are recognised.</td></tr>
+          <tr><td><b>Counsel on record</b></td><td data-i18n="file.b2">Who appears, and in what capacity. A party may appear for itself.</td></tr>
+          <tr><td><b>Case presented</b></td><td data-i18n="file.b3">The facts, in order, with dates. Keep argument out of this part.</td></tr>
+          <tr><td><b>Questions of law</b></td><td data-i18n="file.b4">Each question stated so the Court can answer it as written. Cite the article or resolution engaged.</td></tr>
+          <tr><td><b>Relief sought</b></td><td data-i18n="file.b5">What you ask the Court to declare, order or set aside.</td></tr>
+          <tr><td><b>Annexes</b></td><td data-i18n="file.b6">Documents relied on, each linked and named.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note" data-i18n-html="file.briefnote"></div>
+
+      <h2 class="sec" data-i18n="file.procedure">Procedure, step by step</h2>
+      <ol class="proc">
+        <li><b data-i18n="file.s1"></b><p data-i18n="file.s1d"></p></li>
+        <li><b data-i18n="file.s2"></b><p data-i18n="file.s2d"></p></li>
+        <li><b data-i18n="file.s3"></b><p data-i18n="file.s3d"></p></li>
+        <li><b data-i18n="file.s4"></b><p data-i18n="file.s4d"></p></li>
+        <li><b data-i18n="file.s5"></b><p data-i18n="file.s5d"></p></li>
+        <li><b data-i18n="file.s6"></b><p data-i18n="file.s6d"></p></li>
+        <li><b data-i18n="file.s7"></b><p data-i18n="file.s7d"></p></li>
+      </ol>
+
+      <h2 class="sec" data-i18n="file.timing">What to expect, and when</h2>
+      <div class="tablewrap"><table class="data">
+        <thead><tr><th style="width:190px" data-i18n="file.col.stage">Stage</th><th style="width:130px" data-i18n="file.col.typical">Typical</th><th data-i18n="file.col.note">Note</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="file.t1">Vote on whether to hear</td><td class="num" data-i18n="file.t1v">1–2 days</td><td data-i18n="file.t1n">The Court may decline where the question falls to another organ.</td></tr>
+          <tr><td data-i18n="file.t2">Bench assigned, channel opened</td><td class="num" data-i18n="file.t2v">Same day</td><td data-i18n="file.t2n">A Justice whose own position is in question recuses.</td></tr>
+          <tr><td data-i18n="file.t3">Written proceedings</td><td class="num" data-i18n="file.t3v">1–3 weeks</td><td data-i18n="file.t3n">Statements in turn, then rebuttal, then questions from the bench.</td></tr>
+          <tr><td data-i18n="file.t4">Deliberation</td><td class="num" data-i18n="file.t4v">Days to weeks</td><td data-i18n="file.t4n">In private. Longer where the bench divides or a dissent is written.</td></tr>
+          <tr><td data-i18n="file.t5">Authoritative text issued</td><td class="num" data-i18n="file.t5v">Varies</td><td data-i18n="file.t5n">The Court may give its conclusion first and ask that it not be circulated until the signed text follows.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 class="sec" data-i18n="file.juris">Jurisdiction</h2>
+      <p data-i18n="file.jurisd"></p>
+      <p data-i18n="file.jurisd2"></p>
+
+      <h2 class="sec" data-i18n="file.instruments">Instruments</h2>
+      <div class="tablewrap"><table class="data"><tbody id="instruments"></tbody></table></div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><h4 data-i18n="foot.court">The Court</h4><ul>
+      <li><a href="#court" data-i18n="court.members">Members of the Court</a></li>
+      <li><a href="#court" data-i18n="court.officers">Presidency</a></li>
+      <li><a href="#court" data-i18n="foot.registry">The Registry</a></li>
+      <li><a href="#court" data-i18n="court.changes">Changes in composition</a></li>
+    </ul></div>
+    <div><h4 data-i18n="foot.cases">Cases</h4><ul>
+      <li><a href="#cases" data-i18n="cases.title">General List</a></li>
+      <li><a href="#cases" data-i18n="cases.contentious">Contentious cases</a></li>
+      <li><a href="#cases" data-i18n="cases.advisory">Advisory proceedings</a></li>
+      <li><a href="#press" data-i18n="cases.bydate">Decisions by date</a></li>
+    </ul></div>
+    <div><h4 data-i18n="foot.pressandpub">Press and publications</h4><ul>
+      <li><a href="#press" data-i18n="press.releases">Press releases</a></li>
+      <li><a href="#yearbooks" data-i18n="press.yearbook">Yearbook / Annuaire</a></li>
+      <li><a href="#yearbooks" data-i18n="pub.decisions">Published decisions</a></li>
+    </ul></div>
+    <div><h4 data-i18n="file.title">Filing a Case</h4><ul>
+      <li><a href="#filing" data-i18n="file.procedure">Procedure</a></li>
+      <li><a href="#filing" data-i18n="foot.juris">Jurisdiction</a></li>
+      <li><a href="#filing" data-i18n="foot.statute">Statute of the Court</a></li>
+      <li><a href="#filing" data-i18n="file.notbefore">Not before this Court</a></li>
+    </ul></div>
+  </div>
+</footer>
+<div class="footbar"><div class="wrap">
+  <span>&copy; CIJ/ICJ</span>
+  <span data-i18n="foot.hague">Peace Palace, The Hague</span>
+  <span class="r" data-i18n="foot.auth">Done in English and in French, the English text being authoritative.</span>
+</div></div>
+<div class="disclaimer"><div class="wrap"><p data-i18n="foot.disclaimer"></p></div></div>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

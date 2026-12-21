@@ -1,0 +1,5103 @@
+[
+  {
+    "number": "2019/1",
+    "year": 2019,
+    "type": "contentious",
+    "title": "CCS v. Lithuania",
+    "subtitle": "Proceedings of 6 October 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "6 October 2019",
+      "Last activity": "13 November 2019",
+      "Proceedings": "137 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19F5y_8zy9OBZYr3mm-UPmdhcE2QRde-yWaiyDJ8BPIg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "ccs-v-lithuania",
+      "messages": 137,
+      "participants": 10,
+      "opened": "2019-10-06",
+      "lastActivity": "2019-11-13"
+    },
+    "order": 1
+  },
+  {
+    "number": "2019/2",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Philippines v. Theforeignminister",
+    "subtitle": "Proceedings of 2 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 November 2019",
+      "Last activity": "12 August 2020",
+      "Proceedings": "305 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KX8bGWVmpqCjNU5E2-XkoLp5YIvGYzrsYnbrOuZBDi8/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/11QgZ0ICDr-sDfqTbD7zEn9hieARj9UT-qm1gIEEn2F8/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "philippines-vs-theforeignminister",
+      "messages": 305,
+      "participants": 7,
+      "opened": "2019-11-02",
+      "lastActivity": "2020-08-12"
+    },
+    "order": 2
+  },
+  {
+    "number": "2019/3",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Israel v. UNDPA",
+    "subtitle": "Proceedings of 5 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 November 2019",
+      "Last activity": "7 November 2019",
+      "Proceedings": "84 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1RB55Assf6FQEz5qO6FTkHtVB2zXT0ZVuDX1ku7IWIig/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1hRXrtqDU2lASgx70y9BkIC6qK5ubZwtRdartmY9X_Cg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "israel-v-undpa",
+      "messages": 84,
+      "participants": 4,
+      "opened": "2019-11-05",
+      "lastActivity": "2019-11-07"
+    },
+    "order": 3
+  },
+  {
+    "number": "2019/4",
+    "year": 2019,
+    "type": "contentious",
+    "title": "UK v. Ireland",
+    "subtitle": "Proceedings of 5 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 November 2019",
+      "Last activity": "9 November 2019",
+      "Proceedings": "685 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PTvxTkZFJjIFwQMyChpd8IrGR2C9CBP7DpyzUjEyhYg/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IVORhUEfQ1fH_wH2S6NE11bGBcbsm_dIId6x2znx5SU/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1CKrSvKKlP25JLpmolSrdViL3AuJIFuO4BgAqjhjGJxk"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Bi3U9b8yBQhDN5nqIgWEyMAVThDyQuWEgYRxwHVrckg"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1gJSo7VlKldcHF79iOkG3Gha3GeQMXm9YIvmSvgU7jGE"
+      },
+      {
+        "title": "Case brief 6",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PS-9Z9sdREl4xbY6-JPfOtoHtyR4QoBb4FGqMxxwyY0"
+      }
+    ],
+    "archive": {
+      "channel": "uk-v-ireland",
+      "messages": 685,
+      "participants": 7,
+      "opened": "2019-11-05",
+      "lastActivity": "2019-11-09"
+    },
+    "order": 4
+  },
+  {
+    "number": "2019/5",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Australia v. US",
+    "subtitle": "Proceedings of 7 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "7 November 2019",
+      "Last activity": "23 November 2019",
+      "Proceedings": "400 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1rHyDS4E5l_-oswS8ea8nxIJZkgHr76K4SjkG-WXx10I/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/16nPe_DPgD4G3Cp5IqW6CvHXvSy5PFfH3/view"
+      }
+    ],
+    "archive": {
+      "channel": "australia-v-us",
+      "messages": 400,
+      "participants": 13,
+      "opened": "2019-11-07",
+      "lastActivity": "2019-11-23"
+    },
+    "order": 5
+  },
+  {
+    "number": "2019/6",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Georgia v. UNDPA",
+    "subtitle": "Proceedings of 8 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 November 2019",
+      "Last activity": "15 November 2019",
+      "Proceedings": "412 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1xCNSUQKGGcKd1yencj7Mkz8TrlqLW1Jx_5QvquO3DTQ/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19uyOdrhKDOiU6Hh6DnZdOJc3oeVSw0spCsegVy2nZQw/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1e_R8VjH89BVMOvz8AJ9jEo4ho8bsJuDu/view"
+      }
+    ],
+    "archive": {
+      "channel": "georgia-v-undpa",
+      "messages": 412,
+      "participants": 6,
+      "opened": "2019-11-08",
+      "lastActivity": "2019-11-15"
+    },
+    "order": 6
+  },
+  {
+    "number": "2019/7",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Nikolai v. Belgium",
+    "subtitle": "Proceedings of 29 November 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 November 2019",
+      "Last activity": "21 December 2019",
+      "Proceedings": "1271 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/18DepPr3dNzS2IZwC4lAY3FyxwEf18AKU6BEEmOgtdGg/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g0JC7JyBJnH4x2bQJb9QbzxwWq9CGVugt3QWotXr3MM/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/12Nfh5s4V13g6oILCs3Zq2XPoS6IgaGOJWTdl_TSvnH8/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1US2MHiCn9myJHz2N6i3IdlpgicBKvplKB8e9Amav-Pc/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1XptpTgtZY5_j19Y_dCcpiMnTDFG92P93KDqTQeDfXWY"
+      }
+    ],
+    "archive": {
+      "channel": "nikolai-v-belgium",
+      "messages": 1271,
+      "participants": 7,
+      "opened": "2019-11-29",
+      "lastActivity": "2019-12-21"
+    },
+    "order": 7
+  },
+  {
+    "number": "2019/8",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Germany v. Stevo",
+    "subtitle": "Proceedings of 8 December 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 December 2019",
+      "Last activity": "16 December 2019",
+      "Proceedings": "77 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1R8xPJ5NvEY9xVtLGHEN_W8aq6Martu-tCjaMRFmhQJs/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "germany-v-stevo",
+      "messages": 77,
+      "participants": 4,
+      "opened": "2019-12-08",
+      "lastActivity": "2019-12-16"
+    },
+    "order": 8
+  },
+  {
+    "number": "2019/9",
+    "year": 2019,
+    "type": "contentious",
+    "title": "GDR v. FRG",
+    "subtitle": "Proceedings of 9 December 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 December 2019",
+      "Last activity": "30 December 2019",
+      "Proceedings": "543 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1FO_GqRqT3jWuXmLV7uX_812R3iHfMcTTCLr1_BYRghA/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IVORhUEfQ1fH_wH2S6NE11bGBcbsm_dIId6x2znx5SU/edit"
+      }
+    ],
+    "archive": {
+      "channel": "gdr-v-frg",
+      "messages": 543,
+      "participants": 7,
+      "opened": "2019-12-09",
+      "lastActivity": "2019-12-30"
+    },
+    "order": 9
+  },
+  {
+    "number": "2019/10",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Frank v. Germany",
+    "subtitle": "Proceedings of 12 December 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 December 2019",
+      "Last activity": "13 December 2019",
+      "Proceedings": "124 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1FtjjOCzhdi2l0-5Lmm0Hkt0iyHhLd0r1qwaPMEWFULg/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KX8bGWVmpqCjNU5E2-XkoLp5YIvGYzrsYnbrOuZBDi8/mobilebasic"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Rb20k6DwOzEl4y6X7UFtpe5tV0O-umO3QhihE2XXymE/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "frank-v-germany",
+      "messages": 124,
+      "participants": 3,
+      "opened": "2019-12-12",
+      "lastActivity": "2019-12-13"
+    },
+    "order": 10
+  },
+  {
+    "number": "2019/11",
+    "year": 2019,
+    "type": "contentious",
+    "title": "Henrymonmouth v. Secretariat",
+    "subtitle": "Proceedings of 16 December 2019",
+    "status": "Closed",
+    "record": {
+      "Instituted": "16 December 2019",
+      "Last activity": "17 December 2019",
+      "Proceedings": "434 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1bs57xdds8ks-L8QidduXoUJzxmBk09kf2mQ9cdISlnU/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "henrymonmouth-v-secretariat",
+      "messages": 434,
+      "participants": 7,
+      "opened": "2019-12-16",
+      "lastActivity": "2019-12-17"
+    },
+    "order": 11
+  },
+  {
+    "number": "2020/1",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Old Cases",
+    "subtitle": "Proceedings of 5 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 January 2020",
+      "Last activity": "11 April 2020",
+      "Proceedings": "36 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1gny4zOg7avFpeyaetH8D6w_i7o5RaLbuYXcsQxaoykU/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IfcGacFeGoXu3BJsijIV0NX_A6ZwZuxvxxkdOdxKrlk/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Czi3ZpqjxEsPe1jVPa68jMoNOSt23eHZ3VPimrKAp4E/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ovrZCAMwTQmR53_zqdDOV7dNfQ6zc6ubco3JIYPEUuY/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/12aIgg3DqgQpKLj8GKSzrJ0MT18m9EekPuLTngoi3VSg/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 6",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1NVwavMCex92CYCHTcXi7_rhLOA--lgDnypVdlgkQp_o/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 7",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/11FcSyuOIYbyIA9_JLy8k-224Kg-5P6tOATwIwpDy8gw"
+      },
+      {
+        "title": "Case brief 8",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1NBcS5JYNooypeHSu9bJGjhdtCI6XzztPv-_XN2zIWGQ/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 9",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g3yihsOfBElZCqW5gxhi1gjwoxCIfAK6Ad-q8Ok-_qg"
+      },
+      {
+        "title": "Filed document 10",
+        "lang": "EN",
+        "url": "https://drive.google.com/open?id=1KNIfttvc97f17PJ-HGKFrwl0_gH5aXsTuYnfTS-BrBk"
+      },
+      {
+        "title": "Case brief 11",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g9tcVIvyBFed3-ooAOFdS6_krHMHUzwd_xpPDbsEWPk/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 12",
+        "lang": "EN",
+        "url": "https://drive.google.com/open?id=1c4EqgvhK0Ac7vJisnFqgV51aaTYBHH9g"
+      },
+      {
+        "title": "Case brief 13",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vJ5dXEo2dJV0vYobvzldp3rIt3Fo-uph9bLk18kYS7o/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 14",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/10vFFcwhFRM25D-6DKSls7CVCREr8snwtFs8HmbKlsPE/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 15",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vRiGtMEkYB65YrwUxmKJt-2NudbgVZNw9dtyPW0h1kcb1RTCQ8ydqaqJ6NNBBXJFwmzueyE4WBh9zDH/pub"
+      }
+    ],
+    "archive": {
+      "channel": "old-cases",
+      "messages": 36,
+      "participants": 5,
+      "opened": "2020-01-05",
+      "lastActivity": "2020-04-11"
+    },
+    "order": 12
+  },
+  {
+    "number": "2020/2",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Calgacos (appeal)",
+    "subtitle": "Proceedings of 5 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 January 2020",
+      "Last activity": "14 January 2020",
+      "Proceedings": "63 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PSwf9dRBn0-0YIMlEHmxQmZh-dbYuYZy2l-nwaUFb5g/edit"
+      }
+    ],
+    "archive": {
+      "channel": "calgacos-appeal",
+      "messages": 63,
+      "participants": 4,
+      "opened": "2020-01-05",
+      "lastActivity": "2020-01-14"
+    },
+    "order": 13
+  },
+  {
+    "number": "2020/3",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Baness (appeal)",
+    "subtitle": "Proceedings of 15 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "15 January 2020",
+      "Last activity": "5 February 2020",
+      "Proceedings": "95 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IcjCcIOBhGhQh_1uAOt_V6LJiKyBXmfxbH0L0H25MY8/edit"
+      }
+    ],
+    "archive": {
+      "channel": "baness-appeal",
+      "messages": 95,
+      "participants": 4,
+      "opened": "2020-01-15",
+      "lastActivity": "2020-02-05"
+    },
+    "order": 14
+  },
+  {
+    "number": "2020/4",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Arafat v. Kduska",
+    "subtitle": "Proceedings of 15 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "15 January 2020",
+      "Last activity": "17 January 2020",
+      "Proceedings": "784 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IfcGacFeGoXu3BJsijIV0NX_A6ZwZuxvxxkdOdxKrlk/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1e1U6vr3wtOqW32_e6SsNqRGjyM5J16eWD45oJpDyUsI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1wEQQLNCSkogjma6f1DKPIDPepYS0o-TzhsdWRwgFPTM/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "arafat-vs-kduska",
+      "messages": 784,
+      "participants": 6,
+      "opened": "2020-01-15",
+      "lastActivity": "2020-01-17"
+    },
+    "order": 15
+  },
+  {
+    "number": "2020/5",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Ibrahim (appeal)",
+    "subtitle": "Proceedings of 18 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "18 January 2020",
+      "Last activity": "24 January 2020",
+      "Proceedings": "15 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IfcGacFeGoXu3BJsijIV0NX_A6ZwZuxvxxkdOdxKrlk/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "ibrahim-appeal",
+      "messages": 15,
+      "participants": 3,
+      "opened": "2020-01-18",
+      "lastActivity": "2020-01-24"
+    },
+    "order": 16
+  },
+  {
+    "number": "2020/6",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Intruder (appeal)",
+    "subtitle": "Proceedings of 25 January 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "25 January 2020",
+      "Last activity": "29 February 2020",
+      "Proceedings": "2907 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1_61o1WrqJPS0lfkMsnU7NcptBb4Aoa6X5DGYZOjD3Ls/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/15ygWf389FOxLX8DPI4UJBXMrBEuw6gW4VxJE4wrDWBQ"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1nbThlEEfY09VFGsQyXmPPCAhgs9f1uYpJESN-1GpoXg/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/11Agdu8HfG_zohG2ceTzN1yIrQYIKpGCtvaxHUUqsEys"
+      }
+    ],
+    "archive": {
+      "channel": "intruder-appeal",
+      "messages": 2907,
+      "participants": 9,
+      "opened": "2020-01-25",
+      "lastActivity": "2020-02-29"
+    },
+    "order": 17
+  },
+  {
+    "number": "2020/7",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Slyfulness (appeal)",
+    "subtitle": "Proceedings of 4 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "4 February 2020",
+      "Last activity": "5 March 2020",
+      "Proceedings": "192 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Ggwg26VVKHhJMF7hd9ae494wTyC1OA0kD88dKelX2sE/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "slyfulness-appeal",
+      "messages": 192,
+      "participants": 3,
+      "opened": "2020-02-04",
+      "lastActivity": "2020-03-05"
+    },
+    "order": 18
+  },
+  {
+    "number": "2020/8",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Yugoslavia v. Indonesia",
+    "subtitle": "Proceedings of 8 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 February 2020",
+      "Last activity": "21 February 2020",
+      "Proceedings": "99 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1il8O8Kcw0beUEcALc5OtyZLqJMeCDeeYiVjGDJJ4_IE/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1e1U6vr3wtOqW32_e6SsNqRGjyM5J16eWD45oJpDyUsI/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "yugoslavia-v-indonesia",
+      "messages": 99,
+      "participants": 6,
+      "opened": "2020-02-08",
+      "lastActivity": "2020-02-21"
+    },
+    "order": 19
+  },
+  {
+    "number": "2020/9",
+    "year": 2020,
+    "type": "contentious",
+    "title": "United (appeal)",
+    "subtitle": "Proceedings of 8 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 February 2020",
+      "Last activity": "5 March 2020",
+      "Proceedings": "129 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/17c445cU3B13Y8R-e631XV3N68L-Cx-14NbGHkxUUHi4/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "united-appeal",
+      "messages": 129,
+      "participants": 3,
+      "opened": "2020-02-08",
+      "lastActivity": "2020-03-05"
+    },
+    "order": 20
+  },
+  {
+    "number": "2020/10",
+    "year": 2020,
+    "type": "advisory",
+    "title": "UNSC Veto Motion Inquiry",
+    "subtitle": "Proceedings of 15 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "15 February 2020",
+      "Last activity": "21 February 2020",
+      "Proceedings": "97 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "unsc-veto-motion-inquiry",
+      "messages": 97,
+      "participants": 5,
+      "opened": "2020-02-15",
+      "lastActivity": "2020-02-21"
+    },
+    "order": 21
+  },
+  {
+    "number": "2020/11",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Bahrain v. Australia",
+    "subtitle": "Proceedings of 17 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "17 February 2020",
+      "Last activity": "23 February 2020",
+      "Proceedings": "96 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "bahrain-v-australia",
+      "messages": 96,
+      "participants": 4,
+      "opened": "2020-02-17",
+      "lastActivity": "2020-02-23"
+    },
+    "order": 22
+  },
+  {
+    "number": "2020/12",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Yugoslavia v. Albania and DPA",
+    "subtitle": "Proceedings of 21 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "21 February 2020",
+      "Last activity": "21 February 2020",
+      "Proceedings": "253 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1FOvG3EeDPEt0BQP0eQJEqaNnb8miKOsxcdubj7cCBvc/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "yugoslavia-v-albania-and-dpa",
+      "messages": 253,
+      "participants": 3,
+      "opened": "2020-02-21",
+      "lastActivity": "2020-02-21"
+    },
+    "order": 23
+  },
+  {
+    "number": "2020/13",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Bahrain v. Sully",
+    "subtitle": "Proceedings of 23 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "23 February 2020",
+      "Last activity": "7 March 2020",
+      "Proceedings": "86 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "bahrain-v-sully",
+      "messages": 86,
+      "participants": 3,
+      "opened": "2020-02-23",
+      "lastActivity": "2020-03-07"
+    },
+    "order": 24
+  },
+  {
+    "number": "2020/14",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Thomasjmonty (appeal)",
+    "subtitle": "Proceedings of 23 February 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "23 February 2020",
+      "Last activity": "5 March 2020",
+      "Proceedings": "135 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PTppdlbDE4Oyp2fFMumLgvSJ5SsyXC1tFzz0V-Jvo3o/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1himXlytgn8vwtpRod-1ZYCL1pSqFS1Tbht4CfdoKKlQ/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "thomasjmonty-appeal",
+      "messages": 135,
+      "participants": 2,
+      "opened": "2020-02-23",
+      "lastActivity": "2020-03-05"
+    },
+    "order": 25
+  },
+  {
+    "number": "2020/15",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Lithuania v. Belarus",
+    "subtitle": "Proceedings of 7 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "7 March 2020",
+      "Last activity": "18 March 2020",
+      "Proceedings": "254 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1fAVAgQFUrQ1RorzZnxRoXdWI24E56l6dDpmCpz97sBc/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1z-WfubjlcJQ6oq1Usx0oKMTLQP1U0YU3ccvsJCoKYZo/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "lithuania-v-belarus",
+      "messages": 254,
+      "participants": 4,
+      "opened": "2020-03-07",
+      "lastActivity": "2020-03-18"
+    },
+    "order": 26
+  },
+  {
+    "number": "2020/16",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Saudi v. Somalia",
+    "subtitle": "Proceedings of 12 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 March 2020",
+      "Last activity": "29 March 2020",
+      "Proceedings": "165 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1K_wTgtLP-elEnQ67I2CK9svAIXbK3KxzKzhwDD9QJ0w/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/12r6-vX0qxUdWPFCatpglAapVr6hYloyLxNP2BLBDEAY/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "saudi-v-somalia",
+      "messages": 165,
+      "participants": 3,
+      "opened": "2020-03-12",
+      "lastActivity": "2020-03-29"
+    },
+    "order": 27
+  },
+  {
+    "number": "2020/17",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Finland v. Sweden",
+    "subtitle": "Proceedings of 12 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 March 2020",
+      "Last activity": "22 March 2020",
+      "Proceedings": "162 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sGQHPZoG2SecD1JFgabU0ALAa2oNCj21tmvcRpVT8TQ/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/153YO0sBHdDXP7Hfo-LWuPuhj04xjvhqIw8pp-PPoo64/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "finland-v-sweden",
+      "messages": 162,
+      "participants": 6,
+      "opened": "2020-03-12",
+      "lastActivity": "2020-03-22"
+    },
+    "order": 28
+  },
+  {
+    "number": "2020/18",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Tunisia v. Kolia 1",
+    "subtitle": "Proceedings of 21 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "21 March 2020",
+      "Last activity": "24 March 2020",
+      "Proceedings": "338 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g9tcVIvyBFed3-ooAOFdS6_krHMHUzwd_xpPDbsEWPk/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g0JC7JyBJnH4x2bQJb9QbzxwWq9CGVugt3QWotXr3MM/edit"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sQXP7nKFg9mLi-ytOihc-9AZoqtcKcE3L9wUYR_d8VQ/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1SEhgXSJGBpodFLPaUIJBsjxDhdCwFIE1Xn3k16-GKL0/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "tunisia-v-kolia-1",
+      "messages": 338,
+      "participants": 5,
+      "opened": "2020-03-21",
+      "lastActivity": "2020-03-24"
+    },
+    "order": 29
+  },
+  {
+    "number": "2020/19",
+    "year": 2020,
+    "type": "contentious",
+    "title": "France v. Oman",
+    "subtitle": "Proceedings of 22 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "22 March 2020",
+      "Last activity": "24 March 2020",
+      "Proceedings": "2140 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1CFHsmM_2D7BEVZkfz-fQIS6Jbm-J6PXoWoDjheh3q_c/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1e1U6vr3wtOqW32_e6SsNqRGjyM5J16eWD45oJpDyUsI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1O0LY_8Zj2nyby40XfNQSevj4f2uVXMPUzAE-rWpuZLI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Z_2IHu5lLqPGhUGATXrAHlZ-tfyl80TeRuomy1kIBVs/edit"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vG-7ArzXiFOgd-M6asy-SvuawI9VRgeA_eSZ1M6jrgk/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 6",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1k280wp7OmciwQCS5H2tm_G1aCis99qhU/view?usp=sharing"
+      },
+      {
+        "title": "Case brief 7",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vLvoq4hDdxb4anVLApuV0mEqKjK5JreV8eaTQEKf8ac/edit?usp=drivesdk"
+      }
+    ],
+    "archive": {
+      "channel": "france-v-oman",
+      "messages": 2140,
+      "participants": 9,
+      "opened": "2020-03-22",
+      "lastActivity": "2020-03-24"
+    },
+    "order": 30
+  },
+  {
+    "number": "2020/20",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Tunisia v. Kolia 2",
+    "subtitle": "Proceedings of 24 March 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "24 March 2020",
+      "Last activity": "7 April 2020",
+      "Proceedings": "373 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1g9tcVIvyBFed3-ooAOFdS6_krHMHUzwd_xpPDbsEWPk/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1SEhgXSJGBpodFLPaUIJBsjxDhdCwFIE1Xn3k16-GKL0/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1jeSj4GtAg2DydsC6-Sl4pBa75Aj-VOYk1X_fhNmwI_8/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1wMG0Sl85iR_sQkWH5XkDbEhoYiFUoLTfeelBAy-QCLE/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KX8bGWVmpqCjNU5E2-XkoLp5YIvGYzrsYnbrOuZBDi8/mobilebasic"
+      }
+    ],
+    "archive": {
+      "channel": "tunisia-v-kolia-2",
+      "messages": 373,
+      "participants": 2,
+      "opened": "2020-03-24",
+      "lastActivity": "2020-04-07"
+    },
+    "order": 31
+  },
+  {
+    "number": "2020/21",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Egypt v. Palestine",
+    "subtitle": "Proceedings of 14 April 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "14 April 2020",
+      "Last activity": "6 May 2020",
+      "Proceedings": "488 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1pJgyXjd5a7TOHwv3m0-ss8p2Bm-50wCmruf3FWE4Q4Q/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1aCcJPrQOmHKUkw23eH1kqkvNYj1-J4ZRiZ-PHStu8MI/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "egypt-v-palestine",
+      "messages": 488,
+      "participants": 3,
+      "opened": "2020-04-14",
+      "lastActivity": "2020-05-06"
+    },
+    "order": 32
+  },
+  {
+    "number": "2020/22",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Prosec v. Williams",
+    "subtitle": "Proceedings of 25 April 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "25 April 2020",
+      "Last activity": "9 May 2020",
+      "Proceedings": "338 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1tyhrFJNlFrHI8Gvfqjt5uQFH2XEQOjeEbCxyAxtyY6I/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1RTz2AwXcu-TXUvkqYECofXqnXiOMZSelxj5ctDTFpGs/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "prosec-v-williams",
+      "messages": 338,
+      "participants": 6,
+      "opened": "2020-04-25",
+      "lastActivity": "2020-05-09"
+    },
+    "order": 33
+  },
+  {
+    "number": "2020/23",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Predsjednik (appeal)",
+    "subtitle": "Proceedings of 2 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 May 2020",
+      "Last activity": "12 May 2020",
+      "Proceedings": "203 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1m6ulm9f9Ix5py-SOy9AaZIQ57N9T4Hr9pZt0asF66ac/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Ccv9wSbuwA-nuu3jz1NQk9-Qf3m70M1_UK2g3-bvTZc/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "predsjednik-appeal",
+      "messages": 203,
+      "participants": 7,
+      "opened": "2020-05-02",
+      "lastActivity": "2020-05-12"
+    },
+    "order": 34
+  },
+  {
+    "number": "2020/24",
+    "year": 2020,
+    "type": "contentious",
+    "title": "South_africa v. DPRK",
+    "subtitle": "Proceedings of 10 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "10 May 2020",
+      "Last activity": "30 May 2020",
+      "Proceedings": "778 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/16KDmp4FDc0yzUnNuEUJpiAN_3d7ghj6C5rdbWG0X7Y0/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1e1U6vr3wtOqW32_e6SsNqRGjyM5J16eWD45oJpDyUsI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1yTZeHVEH8Lr786VHxd7e1mc0aOLwikeZL0dt9BxQu94/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1hSzfyPFvM5JzxC7-Jad8GHUpRYjv8s_pk5a_Cf1HWtY/edit"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1DZWtQ_2_CIc_r0mp8yXI3wDL-Yap7CYA-ir8HGn10Co/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 6",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19eQXaN14ByIaOF5w2J7Te3APraeSejAZk-JSAqGOTEg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "south_africa-v-dprk",
+      "messages": 778,
+      "participants": 8,
+      "opened": "2020-05-10",
+      "lastActivity": "2020-05-30"
+    },
+    "order": 35
+  },
+  {
+    "number": "2020/25",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Sec Inq 6 14 6",
+    "subtitle": "Proceedings of 12 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 May 2020",
+      "Last activity": "12 May 2020",
+      "Proceedings": "61 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "sec-inq-6-14-6",
+      "messages": 61,
+      "participants": 5,
+      "opened": "2020-05-12",
+      "lastActivity": "2020-05-12"
+    },
+    "order": 36
+  },
+  {
+    "number": "2020/26",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Neutrona (appeal)",
+    "subtitle": "Proceedings of 12 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 May 2020",
+      "Last activity": "12 May 2020",
+      "Proceedings": "120 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1RCurIkPh4fFHJJ4Xn_yGAs5fkojDvyCqP7PhGEV7yTs/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "neutrona-appeal",
+      "messages": 120,
+      "participants": 2,
+      "opened": "2020-05-12",
+      "lastActivity": "2020-05-12"
+    },
+    "order": 37
+  },
+  {
+    "number": "2020/27",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Charter Nation Removal",
+    "subtitle": "Proceedings of 13 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "13 May 2020",
+      "Last activity": "13 May 2020",
+      "Proceedings": "334 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vt28TuRYBA24WJC8-TJQIQHKXp1njqN1HELMC_uKBLw/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "charter-nation-removal",
+      "messages": 334,
+      "participants": 4,
+      "opened": "2020-05-13",
+      "lastActivity": "2020-05-13"
+    },
+    "order": 38
+  },
+  {
+    "number": "2020/28",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Sec Inq 6 14 6 V2",
+    "subtitle": "Proceedings of 13 May 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "13 May 2020",
+      "Last activity": "19 May 2020",
+      "Proceedings": "15 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vt28TuRYBA24WJC8-TJQIQHKXp1njqN1HELMC_uKBLw/edit"
+      }
+    ],
+    "archive": {
+      "channel": "sec-inq-6-14-6-v2",
+      "messages": 15,
+      "participants": 1,
+      "opened": "2020-05-13",
+      "lastActivity": "2020-05-19"
+    },
+    "order": 39
+  },
+  {
+    "number": "2020/29",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Secreteriat Decision France",
+    "subtitle": "Proceedings of 3 June 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "3 June 2020",
+      "Last activity": "4 June 2020",
+      "Proceedings": "285 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1qkksyW7j-bmDGuqx8Vt5yqWwdnsRa_aX_KhfruX8Cfc/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19a-V2F59GxwmKg8DzXMXcyoOzyXsq-yA1YsRPjaGft0/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "secreteriat-decision-france",
+      "messages": 285,
+      "participants": 5,
+      "opened": "2020-06-03",
+      "lastActivity": "2020-06-04"
+    },
+    "order": 40
+  },
+  {
+    "number": "2020/30",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Bulgaria v. Bosnia",
+    "subtitle": "Proceedings of 7 June 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "7 June 2020",
+      "Last activity": "12 June 2020",
+      "Proceedings": "507 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Y8jeGBiSzvN_XAI4bAeI3wEvnCNnceBNxNxpLyLmQOY/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1SRWKgS6rEEw1NQgJoHJzXwJLPbU9Wgn-eokGrnbin8Q/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1e1U6vr3wtOqW32_e6SsNqRGjyM5J16eWD45oJpDyUsI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19JkpvoxKxKr_yiLoNf8MBKFUDdo5xzIX0iSV2YFGjoo/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "bulgaria-v-bosnia",
+      "messages": 507,
+      "participants": 6,
+      "opened": "2020-06-07",
+      "lastActivity": "2020-06-12"
+    },
+    "order": 41
+  },
+  {
+    "number": "2020/31",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Bahrain Toricarlyle",
+    "subtitle": "Proceedings of 28 June 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "28 June 2020",
+      "Last activity": "6 July 2020",
+      "Proceedings": "193 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Hjda6dbtmQ2mbtsaE5JliPlLeaqHIgFF2fHdmUUvtXo/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PdLHKH_qUd46RVWcP9jcBZxBr7Q3uXz33G5B8IxXlBI/edit"
+      }
+    ],
+    "archive": {
+      "channel": "bahrain-toricarlyle",
+      "messages": 193,
+      "participants": 2,
+      "opened": "2020-06-28",
+      "lastActivity": "2020-07-06"
+    },
+    "order": 42
+  },
+  {
+    "number": "2020/32",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Yadagate Scandal Investigation",
+    "subtitle": "Proceedings of 29 June 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 June 2020",
+      "Last activity": "30 June 2020",
+      "Proceedings": "31 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19zIMOBcLauRcmcqpJQZD9wsRcxqfX4mHW7h_hioHmlI/edit"
+      }
+    ],
+    "archive": {
+      "channel": "yadagate-scandal-investigation",
+      "messages": 31,
+      "participants": 1,
+      "opened": "2020-06-29",
+      "lastActivity": "2020-06-30"
+    },
+    "order": 43
+  },
+  {
+    "number": "2020/33",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Calibre SA",
+    "subtitle": "Proceedings of 2 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 July 2020",
+      "Last activity": "4 July 2020",
+      "Proceedings": "496 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "calibre-sa",
+      "messages": 496,
+      "participants": 7,
+      "opened": "2020-07-02",
+      "lastActivity": "2020-07-04"
+    },
+    "order": 44
+  },
+  {
+    "number": "2020/34",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 8 July 2020",
+    "subtitle": "Proceedings of 8 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 July 2020",
+      "Last activity": "8 July 2020",
+      "Proceedings": "37 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1LG2i1scQcGBRXpfdv5DfrYLnEH6YbY5gQgIKk_NTiV0/edit?usp=drivesdk"
+      }
+    ],
+    "archive": {
+      "channel": "inq-8-7-2020",
+      "messages": 37,
+      "participants": 2,
+      "opened": "2020-07-08",
+      "lastActivity": "2020-07-08"
+    },
+    "order": 45
+  },
+  {
+    "number": "2020/35",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 3 July 2020",
+    "subtitle": "Proceedings of 12 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "12 July 2020",
+      "Last activity": "12 July 2020",
+      "Proceedings": "2 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1zTFr7KZcm7Ppgwb7bOYbEFV_8i6Tq2RnhdaFeoV8YIQ/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-3-7-2020",
+      "messages": 2,
+      "participants": 1,
+      "opened": "2020-07-12",
+      "lastActivity": "2020-07-12"
+    },
+    "order": 46
+  },
+  {
+    "number": "2020/36",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 23 July 2020",
+    "subtitle": "Proceedings of 23 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "23 July 2020",
+      "Last activity": "31 July 2020",
+      "Proceedings": "210 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1lkDC-TVtHvSxfIlAEtlMQFjVfXzeF6XBhp_ezVzHaM4/edit"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/13Lg_yONObZMU8cb28nhfmQCq2r8RaUCy/view?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1zTFr7KZcm7Ppgwb7bOYbEFV_8i6Tq2RnhdaFeoV8YIQ/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1hF2lK_Nv3bVGVBhPA8gkf0pezgkvlFTQoABBYM-ftEA/edit"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/161P5OqeZqcPaXgxy9ViGEH5HcNP5wlEfrV2jtTJpNBI/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-23-07-2020",
+      "messages": 210,
+      "participants": 6,
+      "opened": "2020-07-23",
+      "lastActivity": "2020-07-31"
+    },
+    "order": 47
+  },
+  {
+    "number": "2020/37",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 28 July 2020",
+    "subtitle": "Proceedings of 28 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "28 July 2020",
+      "Last activity": "2 August 2020",
+      "Proceedings": "62 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/u/0/d/1UwLiltuBqQG01Bv78x2aPX61KsGukTWdfvKnEYrzZtI/mobilebasic"
+      }
+    ],
+    "archive": {
+      "channel": "inq-28-07-2020",
+      "messages": 62,
+      "participants": 2,
+      "opened": "2020-07-28",
+      "lastActivity": "2020-08-02"
+    },
+    "order": 48
+  },
+  {
+    "number": "2020/38",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 29 July 2020",
+    "subtitle": "Proceedings of 29 July 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 July 2020",
+      "Last activity": "30 July 2020",
+      "Proceedings": "81 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "inq-29-07-2020",
+      "messages": 81,
+      "participants": 3,
+      "opened": "2020-07-29",
+      "lastActivity": "2020-07-30"
+    },
+    "order": 49
+  },
+  {
+    "number": "2020/39",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 8 August 2020",
+    "subtitle": "Proceedings of 8 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 August 2020",
+      "Last activity": "17 August 2020",
+      "Proceedings": "454 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/16qnL7E2Os_UUGDTNkTOhjqgxuNmKrUwem3eEjp9OhPo/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1TWwSo-gUbKt7i0JWJIEpnW7BDotYOIaOXQwTtqO73zg/edit"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1VrfUA-YbYyEtXeSzvD5xsVg1d52zu4R64ETg6aTksaw/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1MhHh334K-tszrdP5cKIy9nPCwTy1mri6_rn_3YlWKio/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-08-08-2020",
+      "messages": 454,
+      "participants": 6,
+      "opened": "2020-08-08",
+      "lastActivity": "2020-08-17"
+    },
+    "order": 50
+  },
+  {
+    "number": "2020/40",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Timothygardai (appeal)",
+    "subtitle": "Proceedings of 10 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "10 August 2020",
+      "Last activity": "18 August 2020",
+      "Proceedings": "110 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1uWfNY7fdqhAtkGQzLTOYUij4GAqwbUtaP_nEczN54xI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/spreadsheets/d/1QILBDMfMluuyCVTaMKTgzra-1j0FiADHA2xOfK0_TsI/edit#gid=22964139"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1_nyJdcdK8YeMCFiAJeh0UBSR-zicX9Hn_B7kHJl-4Kk/edit"
+      }
+    ],
+    "archive": {
+      "channel": "timothygardai-appeal",
+      "messages": 110,
+      "participants": 3,
+      "opened": "2020-08-10",
+      "lastActivity": "2020-08-18"
+    },
+    "order": 51
+  },
+  {
+    "number": "2020/41",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Jaskmenfield (appeal)",
+    "subtitle": "Proceedings of 11 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "11 August 2020",
+      "Last activity": "20 August 2020",
+      "Proceedings": "396 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Filed document 1",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1rcE-SSoq4ob6KXRGfLGktfvuSYZUhvK6/view?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/spreadsheets/d/1QILBDMfMluuyCVTaMKTgzra-1j0FiADHA2xOfK0_TsI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1-ce7MC6qSgga0pdPDk3NomfGJrImAO-NagG-05NkmgI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sgSByN1UbSL-2vGyWS5g5bN73JiAF5KRrLc60gZv7GY/edit"
+      }
+    ],
+    "archive": {
+      "channel": "jaskmenfield-appeal",
+      "messages": 396,
+      "participants": 7,
+      "opened": "2020-08-11",
+      "lastActivity": "2020-08-20"
+    },
+    "order": 52
+  },
+  {
+    "number": "2020/42",
+    "year": 2020,
+    "type": "contentious",
+    "title": "ICCPO v. Clancystar",
+    "subtitle": "Proceedings of 16 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "16 August 2020",
+      "Last activity": "23 August 2020",
+      "Proceedings": "287 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1tgg31Qq2yDwwcRSdH7XcopNvc6OrgreKXkck572RUcc/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ZhJKOXTMfJPl-zt5383PB5RIfS4iVpouBS6uxWC_esw/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1UZxu-4yWa7mKWNC1e9C9eYXgDgwdgOq0Gdmj-slg0tQ/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "iccpo-v-clancystar",
+      "messages": 287,
+      "participants": 9,
+      "opened": "2020-08-16",
+      "lastActivity": "2020-08-23"
+    },
+    "order": 53
+  },
+  {
+    "number": "2020/43",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Newjersey (appeal)",
+    "subtitle": "Proceedings of 19 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "19 August 2020",
+      "Last activity": "26 August 2020",
+      "Proceedings": "183 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ZBvcRP4iIFxMKtCBIYQbsw8jsP6eJ-VUq-75V10nnP4/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1_pnbLTLSoOS7VFnW_xn-S1nWV-iHLyFIOIqmbzHMS1E/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1lZ_4Ils4a9u9-yLBp1s7-I7rNRJTlvKZyAeL6X-t0WA/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "newjersey-appeal",
+      "messages": 183,
+      "participants": 6,
+      "opened": "2020-08-19",
+      "lastActivity": "2020-08-26"
+    },
+    "order": 54
+  },
+  {
+    "number": "2020/44",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Appeal 20 08 2020",
+    "subtitle": "Proceedings of 20 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "20 August 2020",
+      "Last activity": "27 August 2020",
+      "Proceedings": "37 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/17cv_6nRUhnhzeV80-sq9FlXEmK13mE2s0RJs7Gz2HXU/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "appeal-20-08-2020",
+      "messages": 37,
+      "participants": 3,
+      "opened": "2020-08-20",
+      "lastActivity": "2020-08-27"
+    },
+    "order": 55
+  },
+  {
+    "number": "2020/45",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 22 August 2020",
+    "subtitle": "Proceedings of 22 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "22 August 2020",
+      "Last activity": "25 August 2020",
+      "Proceedings": "81 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1LUlJP5VCd6l8i5MTyH0Cx13HVon2wSU4OfKf5Iwsx_o/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1rCtt53xEVkx-jfUSXGaxUyD76_2zNAnRO42-_ju16Pg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-22-08-2020",
+      "messages": 81,
+      "participants": 2,
+      "opened": "2020-08-22",
+      "lastActivity": "2020-08-25"
+    },
+    "order": 56
+  },
+  {
+    "number": "2020/46",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Baldonietis (appeal)",
+    "subtitle": "Proceedings of 23 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "23 August 2020",
+      "Last activity": "27 August 2020",
+      "Proceedings": "26 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1noY2SEHvmmgW83ebnL0yQ3fdR_M7INgDUDPcheE_7XM/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1I_P7Mz_9Q1wZ8ZDMc2c8MVIBF3V72w3IGLUPdDKO5vc/edit?usp=drivesdk"
+      }
+    ],
+    "archive": {
+      "channel": "baldonietis-appeal",
+      "messages": 26,
+      "participants": 3,
+      "opened": "2020-08-23",
+      "lastActivity": "2020-08-27"
+    },
+    "order": 57
+  },
+  {
+    "number": "2020/47",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Clark (appeal)",
+    "subtitle": "Proceedings of 23 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "23 August 2020",
+      "Last activity": "29 August 2020",
+      "Proceedings": "85 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1xC_Azz51wv4BAGjdwrSV8Xf9v5F_aq5DdJhyVfbHqQ4/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1uQVFLXwYbNkubvuYWpAbc4ziaHeizY3Wu6IOxXqnmv0/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ZhJKOXTMfJPl-zt5383PB5RIfS4iVpouBS6uxWC_esw/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "clark-appeal",
+      "messages": 85,
+      "participants": 2,
+      "opened": "2020-08-23",
+      "lastActivity": "2020-08-29"
+    },
+    "order": 58
+  },
+  {
+    "number": "2020/48",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 25 August 2020",
+    "subtitle": "Proceedings of 25 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "25 August 2020",
+      "Last activity": "1 September 2020",
+      "Proceedings": "37 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1-ce7MC6qSgga0pdPDk3NomfGJrImAO-NagG-05NkmgI/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sgSByN1UbSL-2vGyWS5g5bN73JiAF5KRrLc60gZv7GY/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inq-25-08-2020",
+      "messages": 37,
+      "participants": 1,
+      "opened": "2020-08-25",
+      "lastActivity": "2020-09-01"
+    },
+    "order": 59
+  },
+  {
+    "number": "2020/49",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Kyledmacleod (complaint)",
+    "subtitle": "Proceedings of 26 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "26 August 2020",
+      "Last activity": "19 September 2020",
+      "Proceedings": "157 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ucAnzKcd7OLhKoYV6KqOqZPZWVepBLHF3URCeSZFIpQ/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KX8bGWVmpqCjNU5E2-XkoLp5YIvGYzrsYnbrOuZBDi8/edit"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ZstHgInD6oAx1I7H84F5s6jzNedlU9gMfu0y4KnZMFs/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Daxp5te34vPamLPB9ma0xpW023tcEpDHhndzqPokoHs/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "kyledmacleod-complaint",
+      "messages": 157,
+      "participants": 8,
+      "opened": "2020-08-26",
+      "lastActivity": "2020-09-19"
+    },
+    "order": 60
+  },
+  {
+    "number": "2020/50",
+    "year": 2020,
+    "type": "contentious",
+    "title": "De1mos (appeal)",
+    "subtitle": "Proceedings of 27 August 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "27 August 2020",
+      "Last activity": "31 August 2020",
+      "Proceedings": "20 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1rsmWRsZasXU6hj4uU8vtSt5oQFP3IaJ9tfT5zdi5_kI/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KxJlZSN0Y-mrmogx5tyMYKSGT6JvfEIcWb6D3jOy9pg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "de1mos-appeal",
+      "messages": 20,
+      "participants": 2,
+      "opened": "2020-08-27",
+      "lastActivity": "2020-08-31"
+    },
+    "order": 61
+  },
+  {
+    "number": "2020/51",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Serversetting (appeal)",
+    "subtitle": "Proceedings of 13 September 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "13 September 2020",
+      "Last activity": "15 September 2020",
+      "Proceedings": "16 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vexSePM8UgYoUwUfL3bCalvou74YvCu4xjqAOm295Es/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "serversetting-appeal",
+      "messages": 16,
+      "participants": 2,
+      "opened": "2020-09-13",
+      "lastActivity": "2020-09-15"
+    },
+    "order": 62
+  },
+  {
+    "number": "2020/52",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Clancy (appeal)",
+    "subtitle": "Proceedings of 16 September 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "16 September 2020",
+      "Last activity": "17 September 2020",
+      "Proceedings": "48 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1GksIgViBAANYkqeJVSVkracM7J4nIQLYkiND61akwz4/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "clancy-appeal",
+      "messages": 48,
+      "participants": 4,
+      "opened": "2020-09-16",
+      "lastActivity": "2020-09-17"
+    },
+    "order": 63
+  },
+  {
+    "number": "2020/53",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Eliyahu (appeal)",
+    "subtitle": "Proceedings of 1 October 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "1 October 2020",
+      "Last activity": "7 October 2020",
+      "Proceedings": "62 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sC-BRXTpAy6mfhVC_rM8ssJZy7IVG-K6cfkF4dwi5ms/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "eliyahu-appeal",
+      "messages": 62,
+      "participants": 3,
+      "opened": "2020-10-01",
+      "lastActivity": "2020-10-07"
+    },
+    "order": 64
+  },
+  {
+    "number": "2020/54",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Kolia v. Rus_xk and Callbre",
+    "subtitle": "Proceedings of 9 October 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 October 2020",
+      "Last activity": "9 October 2020",
+      "Proceedings": "146 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1TOtjtNOr7WIZVY_PsadD59dWhh0D_idI1QBmSG5PlC0/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "kolia-vs-rus_xk-and-callbre",
+      "messages": 146,
+      "participants": 5,
+      "opened": "2020-10-09",
+      "lastActivity": "2020-10-09"
+    },
+    "order": 65
+  },
+  {
+    "number": "2020/55",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Oman Inquiry",
+    "subtitle": "Proceedings of 15 October 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "15 October 2020",
+      "Last activity": "18 October 2020",
+      "Proceedings": "16 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "oman-inquiry",
+      "messages": 16,
+      "participants": 4,
+      "opened": "2020-10-15",
+      "lastActivity": "2020-10-18"
+    },
+    "order": 66
+  },
+  {
+    "number": "2020/56",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Albert v. Ifeelinqs",
+    "subtitle": "Proceedings of 11 November 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "11 November 2020",
+      "Last activity": "12 November 2020",
+      "Proceedings": "244 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/16YFO1mGEG6NcLSTKOomOJMe56QtcKcddgcNtMnmjs8w/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1OD-_HmmSwqJo-CHIZzppscF9I4-RJNfzcRELJdeKA7I/edit"
+      }
+    ],
+    "archive": {
+      "channel": "albert-vs-ifeelinqs",
+      "messages": 244,
+      "participants": 5,
+      "opened": "2020-11-11",
+      "lastActivity": "2020-11-12"
+    },
+    "order": 67
+  },
+  {
+    "number": "2020/57",
+    "year": 2020,
+    "type": "contentious",
+    "title": "T_urkic (appeal)",
+    "subtitle": "Proceedings of 18 November 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "18 November 2020",
+      "Last activity": "18 November 2020",
+      "Proceedings": "16 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1pvrk6felPzKSi3wzdl3_AGupGKPPD6eLi_DhSZplD6g/edit"
+      }
+    ],
+    "archive": {
+      "channel": "t_urkic-appeal",
+      "messages": 16,
+      "participants": 5,
+      "opened": "2020-11-18",
+      "lastActivity": "2020-11-18"
+    },
+    "order": 68
+  },
+  {
+    "number": "2020/58",
+    "year": 2020,
+    "type": "contentious",
+    "title": "Prosecutor v. Kimhyeong_un",
+    "subtitle": "Proceedings of 24 November 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "24 November 2020",
+      "Last activity": "4 December 2020",
+      "Proceedings": "186 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/16qfHUtKqpd7Z87UvI7WAwRge33f8PU-zuUSXEwC_M2o/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "prosecutor-v-kimhyeong_un",
+      "messages": 186,
+      "participants": 5,
+      "opened": "2020-11-24",
+      "lastActivity": "2020-12-04"
+    },
+    "order": 69
+  },
+  {
+    "number": "2020/59",
+    "year": 2020,
+    "type": "advisory",
+    "title": "Inquiry of 12 June 2020",
+    "subtitle": "Proceedings of 5 December 2020",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 December 2020",
+      "Last activity": "16 December 2020",
+      "Proceedings": "78 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1NbeciVx8TDLD2fOvW7IOn9F10cBXntJn1Vh29ruC7Tg/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inq-12-06-2020",
+      "messages": 78,
+      "participants": 5,
+      "opened": "2020-12-05",
+      "lastActivity": "2020-12-16"
+    },
+    "order": 70
+  },
+  {
+    "number": "2021/1",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Platinumtear (appeal)",
+    "subtitle": "Proceedings of 2 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 January 2021",
+      "Last activity": "3 January 2021",
+      "Proceedings": "16 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1uewdLYF5StTmIzMrzKw2ylIuu-agkweFgeUaQAbwGDc/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "platinumtear-appeal",
+      "messages": 16,
+      "participants": 2,
+      "opened": "2021-01-02",
+      "lastActivity": "2021-01-03"
+    },
+    "order": 71
+  },
+  {
+    "number": "2021/2",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Mercurytear (appeal)",
+    "subtitle": "Proceedings of 8 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 January 2021",
+      "Last activity": "10 January 2021",
+      "Proceedings": "208 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PLp2oPHjkKq-8KvezFj7N1ONV_cQ3HYr4533LbIGXq0/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "mercurytear-appeal",
+      "messages": 208,
+      "participants": 5,
+      "opened": "2021-01-08",
+      "lastActivity": "2021-01-10"
+    },
+    "order": 72
+  },
+  {
+    "number": "2021/3",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Appeal of Badtear",
+    "subtitle": "Proceedings of 8 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "8 January 2021",
+      "Last activity": "19 January 2021",
+      "Proceedings": "31 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1qd_DVHcEsVZAiehkxa4kASSOlNdj9bYTUExUjReXaWY/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "appeal-of-badtear",
+      "messages": 31,
+      "participants": 4,
+      "opened": "2021-01-08",
+      "lastActivity": "2021-01-19"
+    },
+    "order": 73
+  },
+  {
+    "number": "2021/4",
+    "year": 2021,
+    "type": "advisory",
+    "title": "Inquiry of 1 November 2021",
+    "subtitle": "Proceedings of 11 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "11 January 2021",
+      "Last activity": "14 January 2021",
+      "Proceedings": "90 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1jvz77zIpkxZpm5KaiXzgDcL3OpUJeQpGa8fdn5A5Uso/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1VrfUA-YbYyEtXeSzvD5xsVg1d52zu4R64ETg6aTksaw/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inq-01-11-21",
+      "messages": 90,
+      "participants": 6,
+      "opened": "2021-01-11",
+      "lastActivity": "2021-01-14"
+    },
+    "order": 74
+  },
+  {
+    "number": "2021/5",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Arto (appeal)",
+    "subtitle": "Proceedings of 18 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "18 January 2021",
+      "Last activity": "19 January 2021",
+      "Proceedings": "21 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/141qY2RoMI873mZL-6oT7UA40xmkJMkoe3rNNJBqmk8A/edit"
+      }
+    ],
+    "archive": {
+      "channel": "arto-appeal",
+      "messages": 21,
+      "participants": 4,
+      "opened": "2021-01-18",
+      "lastActivity": "2021-01-19"
+    },
+    "order": 75
+  },
+  {
+    "number": "2021/6",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Pacificanity (complaint)",
+    "subtitle": "Proceedings of 29 January 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 January 2021",
+      "Last activity": "2 February 2021",
+      "Proceedings": "130 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1CVXuIFnUn8g5GjXmG8TkyfcKi08EmOA1JodhVzTuHd8/edit"
+      }
+    ],
+    "archive": {
+      "channel": "pacificanity-complaint",
+      "messages": 130,
+      "participants": 3,
+      "opened": "2021-01-29",
+      "lastActivity": "2021-02-02"
+    },
+    "order": 76
+  },
+  {
+    "number": "2021/7",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Qalestine (appeal)",
+    "subtitle": "Proceedings of 2 February 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 February 2021",
+      "Last activity": "10 February 2021",
+      "Proceedings": "81 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1BUyyz2O3-Q5eNYcUbC9RcDgASjatfT8pr7J5RkWy7w4/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1RzcA6gpRi-ZBg5Ztl-j3qS_8-hk8dQsUMA_pa8WtG88/edit"
+      }
+    ],
+    "archive": {
+      "channel": "qalestine-appeal",
+      "messages": 81,
+      "participants": 4,
+      "opened": "2021-02-02",
+      "lastActivity": "2021-02-10"
+    },
+    "order": 77
+  },
+  {
+    "number": "2021/8",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Pacificanity Mistrial",
+    "subtitle": "Proceedings of 10 February 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "10 February 2021",
+      "Last activity": "13 February 2021",
+      "Proceedings": "111 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1rRw8zcdknnc-zMV_plPfR9lCPqP59zFfeHh3D2Z2LF4/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1CVXuIFnUn8g5GjXmG8TkyfcKi08EmOA1JodhVzTuHd8/edit"
+      }
+    ],
+    "archive": {
+      "channel": "pacificanity-mistrial",
+      "messages": 111,
+      "participants": 9,
+      "opened": "2021-02-10",
+      "lastActivity": "2021-02-13"
+    },
+    "order": 78
+  },
+  {
+    "number": "2021/9",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Wlzway (appeal)",
+    "subtitle": "Proceedings of 21 March 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "21 March 2021",
+      "Last activity": "8 April 2021",
+      "Proceedings": "98 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1uQVFLXwYbNkubvuYWpAbc4ziaHeizY3Wu6IOxXqnmv0/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1oQsSgosAysM3o1AP6muBymeftdY7xGVMtohRBLW6rB0/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1AYrMFRWumUgldfYhVz-OR9nlnBmMpiu-gbJl40l3gBY/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1UWtJZn1kzzqWV_5ScVGL5dLvA_sYTHecQ5iMs5BPNhQ/edit?usp=drivesdk"
+      }
+    ],
+    "archive": {
+      "channel": "wlzway-appeal",
+      "messages": 98,
+      "participants": 8,
+      "opened": "2021-03-21",
+      "lastActivity": "2021-04-08"
+    },
+    "order": 79
+  },
+  {
+    "number": "2021/10",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Clarkgabbard (appeal)",
+    "subtitle": "Proceedings of 29 March 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 March 2021",
+      "Last activity": "2 November 2021",
+      "Proceedings": "293 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/185K5z5AVewhz232AyF7DWYSX9tC9mLN48vQ9f5fP-Hw/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/13bK-CIsSHX8xg2OOYwDCGehmEpvF5ML91k1Zx1OFJ48/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "clarkgabbard-appeal",
+      "messages": 293,
+      "participants": 5,
+      "opened": "2021-03-29",
+      "lastActivity": "2021-11-02"
+    },
+    "order": 80
+  },
+  {
+    "number": "2021/11",
+    "year": 2021,
+    "type": "advisory",
+    "title": "Inquiry of 4  2021",
+    "subtitle": "Proceedings of 31 March 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "31 March 2021",
+      "Last activity": "22 April 2021",
+      "Proceedings": "72 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "inq-04-21-21",
+      "messages": 72,
+      "participants": 5,
+      "opened": "2021-03-31",
+      "lastActivity": "2021-04-22"
+    },
+    "order": 81
+  },
+  {
+    "number": "2021/12",
+    "year": 2021,
+    "type": "contentious",
+    "title": "El_salvadorian1 (appeal)",
+    "subtitle": "Proceedings of 17 April 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "17 April 2021",
+      "Last activity": "26 April 2021",
+      "Proceedings": "255 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1hNaAGDKogAID3CEhKAerVeg_GHnpjYSRoVL9dz8yIbo/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1goL_4AOBeZRiMLp2rAppqBrKUwNsy5wwKlEVNc6XQqA/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "el_salvadorian1-appeal",
+      "messages": 255,
+      "participants": 6,
+      "opened": "2021-04-17",
+      "lastActivity": "2021-04-26"
+    },
+    "order": 82
+  },
+  {
+    "number": "2021/13",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Ahmetbaymaz (appeal)",
+    "subtitle": "Proceedings of 19 April 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "19 April 2021",
+      "Last activity": "4 May 2021",
+      "Proceedings": "78 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Filed document 1",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1VtLmIc145ThXDuBbBbO0RS8RAdZzTQgA/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "ahmetbaymaz-appeal",
+      "messages": 78,
+      "participants": 5,
+      "opened": "2021-04-19",
+      "lastActivity": "2021-05-04"
+    },
+    "order": 83
+  },
+  {
+    "number": "2021/14",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Parkerski (appeal)",
+    "subtitle": "Proceedings of 3 May 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "3 May 2021",
+      "Last activity": "18 May 2021",
+      "Proceedings": "75 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1WPZ_ouEqFp6JSctYgGhiZxbRW2SaEz8EFxLiAQY-PNQ/edit"
+      }
+    ],
+    "archive": {
+      "channel": "parkerski-appeal",
+      "messages": 75,
+      "participants": 7,
+      "opened": "2021-05-03",
+      "lastActivity": "2021-05-18"
+    },
+    "order": 84
+  },
+  {
+    "number": "2021/15",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Aristocrat (appeal)",
+    "subtitle": "Proceedings of 9 May 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 May 2021",
+      "Last activity": "22 May 2021",
+      "Proceedings": "93 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/18zwMqOkinR8GxS__si-jD8Gv04JOYzL-VrXvf0oM2Vc/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IO7zzWxjWEWXIxqm-ZdndzkC7xrutWiqKI5U6S-rPNU/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1cRh56okA18hMoh6gGbUzukZMq4fjWmq0PcyVqKH04iA/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 4",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1AVoCRzpIUfBP7rZHhfRAa_baTcv3ayUU/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "aristocrat-appeal",
+      "messages": 93,
+      "participants": 4,
+      "opened": "2021-05-09",
+      "lastActivity": "2021-05-22"
+    },
+    "order": 85
+  },
+  {
+    "number": "2021/16",
+    "year": 2021,
+    "type": "contentious",
+    "title": "France v. UNDPA",
+    "subtitle": "Proceedings of 29 May 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 May 2021",
+      "Last activity": "15 June 2021",
+      "Proceedings": "657 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1487bXTsldD90aXW4dpVjEOjCpCsOPKub8eBCaFabbBo/edit"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1sajyMTauyAIhVgZtsi2R50g_BrReScbn/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "france-v-undpa",
+      "messages": 657,
+      "participants": 10,
+      "opened": "2021-05-29",
+      "lastActivity": "2021-06-15"
+    },
+    "order": 86
+  },
+  {
+    "number": "2021/17",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Jinnah (appeal)",
+    "subtitle": "Proceedings of 2 June 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 June 2021",
+      "Last activity": "6 June 2021",
+      "Proceedings": "45 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1PPuhCGVlEGzkP08j0UTvYQ-wvSwenXoRSMeyny7PLH8/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1uxmiVD17sNPscF5F4r2X0SbBeh6QdqJILZPM7kwF1lU/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "jinnah-appeal",
+      "messages": 45,
+      "participants": 7,
+      "opened": "2021-06-02",
+      "lastActivity": "2021-06-06"
+    },
+    "order": 87
+  },
+  {
+    "number": "2021/18",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Lebanon v. UN",
+    "subtitle": "Proceedings of 15 June 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "15 June 2021",
+      "Last activity": "3 August 2021",
+      "Proceedings": "48 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IML-LKUkZ3nxM4uJBkKqm38kUgqaCt-2toOwAEqLRPo/edit"
+      }
+    ],
+    "archive": {
+      "channel": "lebanon-v-un",
+      "messages": 48,
+      "participants": 6,
+      "opened": "2021-06-15",
+      "lastActivity": "2021-08-03"
+    },
+    "order": 88
+  },
+  {
+    "number": "2021/19",
+    "year": 2021,
+    "type": "advisory",
+    "title": "Inquiry of 15 June 2021",
+    "subtitle": "Proceedings of 16 June 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "16 June 2021",
+      "Last activity": "1 July 2021",
+      "Proceedings": "125 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "inq-15-06-21",
+      "messages": 125,
+      "participants": 5,
+      "opened": "2021-06-16",
+      "lastActivity": "2021-07-01"
+    },
+    "order": 89
+  },
+  {
+    "number": "2021/20",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Lfeelinqs v. Espuran",
+    "subtitle": "Proceedings of 24 June 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "24 June 2021",
+      "Last activity": "16 July 2021",
+      "Proceedings": "340 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/17woGAzepAEn-CDcW_7hKvQPd8YlRMMmUj9cl-qnX8e0/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1eyJhfDscpMc2pqQUwVzfaBctRbVpQZDL6xZE5OnsCdg/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "lfeelinqs-v-espuran",
+      "messages": 340,
+      "participants": 8,
+      "opened": "2021-06-24",
+      "lastActivity": "2021-07-16"
+    },
+    "order": 90
+  },
+  {
+    "number": "2021/21",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Altaiturkic (appeal)",
+    "subtitle": "Proceedings of 25 July 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "25 July 2021",
+      "Last activity": "9 August 2021",
+      "Proceedings": "16 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1xIbSUMvCnqlJw7Zngr-WZ3kJH8qSMOTbxmMhcoJMM-M/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "altaiturkic-appeal",
+      "messages": 16,
+      "participants": 4,
+      "opened": "2021-07-25",
+      "lastActivity": "2021-08-09"
+    },
+    "order": 91
+  },
+  {
+    "number": "2021/22",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Desiredastaroth (appeal)",
+    "subtitle": "Proceedings of 1 September 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "1 September 2021",
+      "Last activity": "7 September 2021",
+      "Proceedings": "52 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1y5SwVQ1gWMaqwEhrRJF7VYO5S8USnkjLMh8q-AuLtwg/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1NbeciVx8TDLD2fOvW7IOn9F10cBXntJn1Vh29ruC7Tg/edit"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ajR61yQVcV9I1FLZoQn5ZGdP3YAFAQxB_Zyep2gGP2w/edit"
+      }
+    ],
+    "archive": {
+      "channel": "desiredastaroth-appeal",
+      "messages": 52,
+      "participants": 5,
+      "opened": "2021-09-01",
+      "lastActivity": "2021-09-07"
+    },
+    "order": 92
+  },
+  {
+    "number": "2021/23",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Soviet_commander (appeal)",
+    "subtitle": "Proceedings of 2 September 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "2 September 2021",
+      "Last activity": "7 September 2021",
+      "Proceedings": "122 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1zNxmbnkftP6st2bA1x6OaZumUmiegUdKtCuXPZMfqu0/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1X3iERJAowKB6MjQ7taqLVCGuaY9lDAfA/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "soviet_commander-appeal",
+      "messages": 122,
+      "participants": 6,
+      "opened": "2021-09-02",
+      "lastActivity": "2021-09-07"
+    },
+    "order": 93
+  },
+  {
+    "number": "2021/24",
+    "year": 2021,
+    "type": "advisory",
+    "title": "Sovereignty During War Inquiry",
+    "subtitle": "Proceedings of 4 September 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "4 September 2021",
+      "Last activity": "9 September 2021",
+      "Proceedings": "128 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Filed document 1",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1nRqYr9QApYIkGoFJ3_KZtC1Ev1II-Ix3/view?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1qkksyW7j-bmDGuqx8Vt5yqWwdnsRa_aX_KhfruX8Cfc/edit?usp=drivesdk"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1vXtn6mV092Afq_nXvQSKqlO2GIT2PT6F/view"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/18W1b3MJiXM2-1YvA02Akaa_dmFbyJ_-ZloqOCl6IpzQ/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "sovereignty-during-war-inquiry",
+      "messages": 128,
+      "participants": 7,
+      "opened": "2021-09-04",
+      "lastActivity": "2021-09-09"
+    },
+    "order": 94
+  },
+  {
+    "number": "2021/25",
+    "year": 2021,
+    "type": "advisory",
+    "title": "Inquiry of 2 September 2021",
+    "subtitle": "Proceedings of 5 September 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 September 2021",
+      "Last activity": "7 September 2021",
+      "Proceedings": "18 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1UnkQ4Yzvtm2YhNCp05q2OAQZSllb4uTixTIOkz2jYxw/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-02-09-2021",
+      "messages": 18,
+      "participants": 4,
+      "opened": "2021-09-05",
+      "lastActivity": "2021-09-07"
+    },
+    "order": 95
+  },
+  {
+    "number": "2021/26",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Kochiquetzal (appeal)",
+    "subtitle": "Proceedings of 5 September 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 September 2021",
+      "Last activity": "12 September 2021",
+      "Proceedings": "11 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1G-hmI67FidnAGPMisbK4nhZgjXX8611ELL39UzzfX54/edit"
+      }
+    ],
+    "archive": {
+      "channel": "kochiquetzal-appeal",
+      "messages": 11,
+      "participants": 5,
+      "opened": "2021-09-05",
+      "lastActivity": "2021-09-12"
+    },
+    "order": 96
+  },
+  {
+    "number": "2021/27",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Leantornberg (appeal)",
+    "subtitle": "Proceedings of 3 October 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "3 October 2021",
+      "Last activity": "4 October 2021",
+      "Proceedings": "33 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1BNxTvE9CjkoHbJ3_ebd6cAK_rhmFTTHezIpbcwLGLIw/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1uccZGogb0_RaonBxkko8JEiFoKZeFD80/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "leantornberg-appeal",
+      "messages": 33,
+      "participants": 5,
+      "opened": "2021-10-03",
+      "lastActivity": "2021-10-04"
+    },
+    "order": 97
+  },
+  {
+    "number": "2021/28",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Welshroblox (appeal)",
+    "subtitle": "Proceedings of 4 October 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "4 October 2021",
+      "Last activity": "7 October 2021",
+      "Proceedings": "42 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1iHcxsKX8OZ1BJ2gVJV_s6j_-REeZDWIjw06sKLJUvj0/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "welshroblox-appeal",
+      "messages": 42,
+      "participants": 5,
+      "opened": "2021-10-04",
+      "lastActivity": "2021-10-07"
+    },
+    "order": 98
+  },
+  {
+    "number": "2021/29",
+    "year": 2021,
+    "type": "contentious",
+    "title": "Clarksteeringbridge (appeal)",
+    "subtitle": "Proceedings of 14 October 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "14 October 2021",
+      "Last activity": "2 November 2021",
+      "Proceedings": "49 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Sf1WPOCu53l1inKGr1PnyYhfV7bRMrp5kUfnA2BOujU/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/12a1V114uPBJ7olrjb2CJoDmfkb7iSuwwSm-S8UYMJq4/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sJrQwta95giEHM-2_ml5w67jsLn2aQ0SyrrtRzZVDWE/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "clarksteeringbridge-appeal",
+      "messages": 49,
+      "participants": 6,
+      "opened": "2021-10-14",
+      "lastActivity": "2021-11-02"
+    },
+    "order": 99
+  },
+  {
+    "number": "2022/1",
+    "year": 2022,
+    "type": "contentious",
+    "title": "Malaysia v. Sarawak",
+    "subtitle": "Proceedings of 21 October 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "21 October 2021",
+      "Last activity": "1 January 2022",
+      "Proceedings": "404 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Y9Dk0aFXDBhr0MZvZeqksZYq_h_3iANPQ6fl9Vqtj-c/edit?usp=sharingb"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1e_R8VjH89BVMOvz8AJ9jEo4ho8bsJuDu/view"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1DZWtQ_2_CIc_r0mp8yXI3wDL-Yap7CYA-ir8HGn10Co/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1BGU3EPtxDOD6TpmJUixlXXhTn4IH5ewCrbbJYWlXmIY/edit"
+      }
+    ],
+    "archive": {
+      "channel": "malaysia-v-sarawak",
+      "messages": 404,
+      "participants": 13,
+      "opened": "2021-10-21",
+      "lastActivity": "2022-01-01"
+    },
+    "order": 100
+  },
+  {
+    "number": "2022/2",
+    "year": 2022,
+    "type": "advisory",
+    "title": "Inquiry of 3 November 2021",
+    "subtitle": "Proceedings of 6 November 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "6 November 2021",
+      "Last activity": "6 January 2022",
+      "Proceedings": "280 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/10dDC7D-TPyCwUSH6sauaL5e3IwzBjtxQn4_xs9jEIVQ/edit"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1qkksyW7j-bmDGuqx8Vt5yqWwdnsRa_aX_KhfruX8Cfc/editv"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/17rvr47Gj4O__4S5rWcr54fw0eLXl9tHUYZSbwoaqQoQ/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inq-03-11-2021",
+      "messages": 280,
+      "participants": 8,
+      "opened": "2021-11-06",
+      "lastActivity": "2022-01-06"
+    },
+    "order": 101
+  },
+  {
+    "number": "2021/30",
+    "year": 2021,
+    "type": "contentious",
+    "title": "R_egiments (appeal)",
+    "subtitle": "Proceedings of 29 November 2021",
+    "status": "Closed",
+    "record": {
+      "Instituted": "29 November 2021",
+      "Last activity": "1 December 2021",
+      "Proceedings": "29 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1eCLvNXUs2MIv-L955h8lMEWn2voMCBWN5VYp9VLrbLE/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "r_egiments-appeal",
+      "messages": 29,
+      "participants": 6,
+      "opened": "2021-11-29",
+      "lastActivity": "2021-12-01"
+    },
+    "order": 102
+  },
+  {
+    "number": "2022/3",
+    "year": 2022,
+    "type": "contentious",
+    "title": "Sergeiskoropadski v. Croatia",
+    "subtitle": "Proceedings of 22 February 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "22 February 2022",
+      "Last activity": "22 July 2022",
+      "Proceedings": "126 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1AHAdI31fR9S8yTxklFY1CmdRgr9mU_RifbG-ygLRZvY/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "sergeiskoropadski-v-croatia",
+      "messages": 126,
+      "participants": 6,
+      "opened": "2022-02-22",
+      "lastActivity": "2022-07-22"
+    },
+    "order": 103
+  },
+  {
+    "number": "2022/4",
+    "year": 2022,
+    "type": "contentious",
+    "title": "Ticket 0329",
+    "subtitle": "Proceedings of 24 March 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "24 March 2022",
+      "Last activity": "21 June 2022",
+      "Proceedings": "281 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Dv9UbxDtTom_fXGn3Q_kIIaZr9MEvhtGgLyyS9Gdy0s/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "ticket-0329",
+      "messages": 281,
+      "participants": 6,
+      "opened": "2022-03-24",
+      "lastActivity": "2022-06-21"
+    },
+    "order": 104
+  },
+  {
+    "number": "2022/5",
+    "year": 2022,
+    "type": "contentious",
+    "title": "Benjaminmckinnel (appeal)",
+    "subtitle": "Proceedings of 26 April 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "26 April 2022",
+      "Last activity": "18 August 2022",
+      "Proceedings": "83 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1H467sgo4uRKywCIpAfnM3nYeU3CVIaZoaVZnWmFiA_o/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "benjaminmckinnel-appeal",
+      "messages": 83,
+      "participants": 14,
+      "opened": "2022-04-26",
+      "lastActivity": "2022-08-18"
+    },
+    "order": 105
+  },
+  {
+    "number": "2022/6",
+    "year": 2022,
+    "type": "advisory",
+    "title": "Inquiry 15052022",
+    "subtitle": "Proceedings of 16 May 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "16 May 2022",
+      "Last activity": "16 May 2022",
+      "Proceedings": "9 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "inquiry-15052022",
+      "messages": 9,
+      "participants": 4,
+      "opened": "2022-05-16",
+      "lastActivity": "2022-05-16"
+    },
+    "order": 106
+  },
+  {
+    "number": "2022/7",
+    "year": 2022,
+    "type": "contentious",
+    "title": "The Netherlands v. UNDPA",
+    "subtitle": "Proceedings of 14 July 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "14 July 2022",
+      "Last activity": "30 July 2022",
+      "Proceedings": "203 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1GVz18I9-vfr8JULCNqEmGoyKL4JRyOiYAhFxaZdeOlc/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1PTRCe3honL2RAMeodfHAxYnJT2bME9Xn/view"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1MZZaNwtWB0BN5Ck4gbnMjgj_wGzAyZ1A/view?usp=sharing"
+      },
+      {
+        "title": "Filed document 4",
+        "lang": "EN",
+        "url": "https://drive.google.com/drive/folders/10EbTF6wv1hzSPc2n7RznZ7Rxs8ZoWVUd?usp=sharing"
+      },
+      {
+        "title": "Filed document 5",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1fdFjWXPnDkyRdVkjNeVYdR9WabO_ZOu6/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "the-netherlands-v-undpa",
+      "messages": 203,
+      "participants": 10,
+      "opened": "2022-07-14",
+      "lastActivity": "2022-07-30"
+    },
+    "order": 107
+  },
+  {
+    "number": "2022/8",
+    "year": 2022,
+    "type": "contentious",
+    "title": "Austria v. Czechia",
+    "subtitle": "Proceedings of 31 October 2022",
+    "status": "Closed",
+    "record": {
+      "Instituted": "31 October 2022",
+      "Last activity": "13 November 2022",
+      "Proceedings": "74 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [],
+    "archive": {
+      "channel": "austria-v-czechia",
+      "messages": 74,
+      "participants": 5,
+      "opened": "2022-10-31",
+      "lastActivity": "2022-11-13"
+    },
+    "order": 108
+  },
+  {
+    "number": "2023/1",
+    "year": 2023,
+    "type": "contentious",
+    "title": "Dominion of Antarctica v. New Zealand",
+    "subtitle": "Legality of the declaration of war and of the petitioner’s territorial composition",
+    "status": "Decided",
+    "record": {
+      "Instituted": "29 January 2023",
+      "Bench": "Justice GeorgeVanMierlo, presiding",
+      "Procedure": "Written proceedings; motion to dismiss taken first",
+      "Decisions": "Order, 2 February 2023; Opinion, 14 February 2023",
+      "Themes": "Annexation by admission; Reasonable Entities Resolution; casus belli; historical claims",
+      "Proceedings": "271 messages, 29 January 2023 to 20 December 2026"
+    },
+    "latestDevelopment": "The motion to dismiss was rejected: to annex a nation one must entirely replace it, and Antarctica’s admission, carried by two-thirds in both organs, operated as a bill under Article 2 of the Resolution. On the merits the Court held that an “actual conflict” is the use of force, that New Zealand had suspended its Antarctic claims from 1961 under the Antarctic Treaty and so held no historical claim, but that a conflict could still be founded on imperialism under the Casus Belli Resolution.",
+    "documents": [
+      {
+        "title": "Petition of the Dominion of Antarctica",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1KZrIXHAVkYQ4uOqOSY54xn3FiqRqQnoo/view"
+      }
+    ],
+    "archive": {
+      "channel": "antartica-vs-new-zealand",
+      "messages": 271,
+      "participants": 8,
+      "opened": "2023-01-29",
+      "lastActivity": "2026-12-20"
+    },
+    "order": 109
+  },
+  {
+    "number": "2023/2",
+    "year": 2023,
+    "type": "closed",
+    "title": "Inquiry concerning Group Administration",
+    "subtitle": "Archived by the Secretariat without a decision",
+    "status": "Closed",
+    "record": {
+      "Instituted": "13 February 2023",
+      "Procedure": "Vote to hear carried 20 February 2023",
+      "Decisions": "Archived 26 March 2023",
+      "Themes": "Inquiry procedure",
+      "Proceedings": "4 messages, 26 March 2023 to 26 March 2023"
+    },
+    "latestDevelopment": "No decision on the merits. The matter was archived by the Secretariat.",
+    "documents": [
+      {
+        "title": "Case brief for the petitioner",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/161HuHeMQWgtY6rfEPJgHFlEn_Mx2kyf8EjTberJYYbg/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-130223",
+      "messages": 4,
+      "participants": 1,
+      "opened": "2023-03-26",
+      "lastActivity": "2023-03-26"
+    },
+    "order": 110
+  },
+  {
+    "number": "2023/3",
+    "year": 2023,
+    "type": "closed",
+    "title": "Inquiry of 18 March 2023",
+    "subtitle": "Suspension motion against a member of the Organisation",
+    "status": "Closed",
+    "record": {
+      "Instituted": "18 March 2023",
+      "Decisions": "Archived 11 April 2023",
+      "Themes": "Jurisdiction over suspensions",
+      "Proceedings": "38 messages, 2 April 2023 to 11 April 2023"
+    },
+    "latestDevelopment": "The Court stated that nothing had officially been done with the case, and the channel was archived.",
+    "documents": [],
+    "archive": {
+      "channel": "inquiry-180323",
+      "messages": 38,
+      "participants": 4,
+      "opened": "2023-04-02",
+      "lastActivity": "2023-04-11"
+    },
+    "order": 111
+  },
+  {
+    "number": "2023/4",
+    "year": 2023,
+    "type": "advisory",
+    "title": "Inquiry on the Security Council and UN Peacekeepers",
+    "subtitle": "Submitted by the Under-Secretary-General on behalf of the Secretariat",
+    "status": "Decided",
+    "record": {
+      "Instituted": "30 April 2023",
+      "Bench": "Justices FerrariLegends (chair), Donnchadh Ó Laoghaire, JamesMontagu",
+      "Procedure": "Written proceedings; chairmanship transferred 4 May",
+      "Decisions": "Opinion, 4 May 2023",
+      "Themes": "Powers of the Security Council; Article 12(V) of the Charter",
+      "Proceedings": "30 messages, 29 April 2023 to 6 May 2023"
+    },
+    "latestDevelopment": "The Peacekeeper Deployment Act and Peacekeeper Force Act were inoperative, the Civilian Peacekeeping Recruitment Act governs recruitment only, and the State of Emergency Resolution only enables direct requests. None restricting the Council, the Court concluded that the Security Council may deploy peacekeepers under Article 12(V).",
+    "documents": [
+      {
+        "title": "Petition of the Secretariat",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1vUf6q4tHtMU7M5YOYDMX2tLkfPdfdwi9/view"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-300423",
+      "messages": 30,
+      "participants": 5,
+      "opened": "2023-04-29",
+      "lastActivity": "2023-05-06"
+    },
+    "order": 112
+  },
+  {
+    "number": "2023/5",
+    "year": 2023,
+    "type": "closed",
+    "title": "GX_JAKE v. Belarus Head of State",
+    "subtitle": "Criminal petition; the Court declined to hear",
+    "status": "Declined",
+    "record": {
+      "Instituted": "11 May 2023",
+      "Decisions": "Declined 13 May 2023",
+      "Themes": "Jurisdiction; referral to the administration team",
+      "Proceedings": "42 messages, 11 May 2023 to 26 May 2023"
+    },
+    "latestDevelopment": "The Court found no ground on which the matter should be handled by it, explaining that the case had not been dropped because it had never been accepted, and referred the petitioner to the United Nations administration team.",
+    "documents": [
+      {
+        "title": "Petition of GX_JAKE",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1zqwfp7UyfVSmzh-bVMK-4Re8tY34PyckLV1TLAAnT2s/edit"
+      }
+    ],
+    "archive": {
+      "channel": "gx_jake-v-belarus",
+      "messages": 42,
+      "participants": 3,
+      "opened": "2023-05-11",
+      "lastActivity": "2023-05-26"
+    },
+    "order": 113
+  },
+  {
+    "number": "2023/6",
+    "year": 2023,
+    "type": "contentious",
+    "title": "CarlEmilMannerheim v. Star_Treks",
+    "subtitle": "Appeal against removal from the Presidency of the General Assembly",
+    "status": "Decided",
+    "record": {
+      "Instituted": "20 May 2023; entered on the List 21 May",
+      "Bench": "Justices Donnchadh McGrath and James A. Montagu",
+      "Procedure": "Written proceedings; questions put to both parties",
+      "Decisions": "Judgment, 3 June 2023 (English and French)",
+      "Themes": "Legitimate Procedures Act 2023; “peer nations”; voting thresholds",
+      "Proceedings": "281 messages, 20 May 2023 to 5 June 2023"
+    },
+    "latestDevelopment": "Judgment authored by Justice Montagu after deliberation and consensus with Justice McGrath. The Court informed the appellant that the decision was final and that no higher body could overturn it.",
+    "documents": [
+      {
+        "title": "Notice of Appeal",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/197jTwYa1HEixnbv5Rv5EORfaxgCWKSfWRF0JGKvCq9o/edit"
+      },
+      {
+        "title": "Judgment of 3 June 2023",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1s-3ekxFF-LbxCoPG77lfclRA_FnB_5cc/view"
+      },
+      {
+        "title": "Arrêt du 3 juin 2023",
+        "lang": "FR",
+        "url": "https://drive.google.com/file/d/1BhV8KPevRU9J7ZvS_wONOxO1JpPx4fue/view"
+      }
+    ],
+    "archive": {
+      "channel": "carl-v-m_etrics",
+      "messages": 281,
+      "participants": 9,
+      "opened": "2023-05-20",
+      "lastActivity": "2023-06-05"
+    },
+    "order": 114
+  },
+  {
+    "number": "2023/7",
+    "year": 2023,
+    "type": "closed",
+    "title": "Antarctica v. TheDutch16",
+    "subtitle": "Inquiry into the appointment of the President of the Court",
+    "status": "Withdrawn",
+    "record": {
+      "Instituted": "17 July 2023; entered on the List 20 July",
+      "Bench": "Vice-President presiding; the President recused",
+      "Decisions": "Discontinued 25 July 2023",
+      "Themes": "Election of the President; recusal; Chapter VII, Article 30(I)",
+      "Proceedings": "57 messages, 17 July 2023 to 6 August 2023"
+    },
+    "latestDevelopment": "The Under-Secretary-General explained that an election open to any Justice had run from 9 to 12 July, with one registration. The petitioner withdrew, observing that the wording of the report had been misleading.",
+    "documents": [
+      {
+        "title": "Inquiry of 17 July 2023",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1aKpptuhoAeWhp-WG7uPZPJfpzJFleHbww6xxMLATI4g/edit"
+      }
+    ],
+    "archive": {
+      "channel": "antartica-dla",
+      "messages": 57,
+      "participants": 5,
+      "opened": "2023-07-17",
+      "lastActivity": "2023-08-06"
+    },
+    "order": 115
+  },
+  {
+    "number": "2023/8",
+    "year": 2023,
+    "type": "advisory",
+    "title": "UAE Inquiry (Land Commission)",
+    "subtitle": "Legality of the Land Commission’s conduct and establishment",
+    "status": "Decided",
+    "record": {
+      "Instituted": "8 September 2023",
+      "Bench": "President Donnchadh McGrath, Vice-President Dxavus, Justice FerrariLegends",
+      "Procedure": "Written proceedings; application for a new bench refused 25 September",
+      "Decisions": "Advisory Opinion, 9 December 2023; announced 12 December (English and French)",
+      "Vote": "2 votes to 1. In favour: Dxavus, McGrath. Against: FerrariLegends",
+      "Themes": "Subsidiary organs; subpoena of Member States; Articles 4 and 13 of the Charter",
+      "Proceedings": "222 messages, 8 September 2023 to 12 December 2023"
+    },
+    "latestDevelopment": "The Commission could not issue subpoenas: a subpoena is an order, not a request, and the Commission was not a subsidiary organ established under Article 4. It could not revise land ownership, that being the function of the Department of Political Affairs. Its establishment by notice of the Secretariat, rather than by passage through both organs under Article 13(II), violated the Charter. The third question was withdrawn by the petitioner.",
+    "documents": [
+      {
+        "title": "Petition of the United Arab Emirates",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1pgJH3MnY7t_UENR-ysLDgj_7xPgn5ro5/view"
+      },
+      {
+        "title": "Founding notice of the Land Commission",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1CsxFWv1lKTFPQEQu9mhsnTilU2qBBbdn/view"
+      },
+      {
+        "title": "Advisory Opinion of 9 December 2023",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1fJit2AFhvEAnbTjP38nnyIJaFkY2mBCM/view"
+      },
+      {
+        "title": "Avis consultatif du 9 décembre 2023",
+        "lang": "FR",
+        "url": "https://drive.google.com/file/d/1cGx6yqtdSwRQTNU6V6kwy_EfBjlSEiHU/view"
+      }
+    ],
+    "archive": {
+      "channel": "inq-09-08-2023",
+      "messages": 222,
+      "participants": 6,
+      "opened": "2023-09-08",
+      "lastActivity": "2023-12-12"
+    },
+    "order": 116
+  },
+  {
+    "number": "2024/1",
+    "year": 2024,
+    "type": "contentious",
+    "title": "Iran v. United Nations Ethics Commission",
+    "subtitle": "Violation of Section 5A(14) of the UNEC Resolution",
+    "status": "Decided",
+    "record": {
+      "Instituted": "Registered October 2023",
+      "Bench": "President Donnchadh McGrath, Vice-President Dxavus, Justice FerrariLegends",
+      "Procedure": "Written proceedings; bench reconstituted January 2024",
+      "Decisions": "Judgment, 16 February 2024",
+      "Vote": "Unanimous, 6 to 0",
+      "Themes": "Conflict of interest; institutional bias; dissolution of a UN body",
+      "Proceedings": "667 messages, 13 October 2023 to 17 February 2024"
+    },
+    "latestDevelopment": "Four of the six board members would have been required to recuse, and the whole board was required to recuse from any hearing regarding the petitioner. The Court found the UNEC in violation of its own Resolution and of the Charter, and ordered the immediate dissolution of the UNEC.",
+    "documents": [],
+    "archive": {
+      "channel": "iran-v-united-nations",
+      "messages": 667,
+      "participants": 10,
+      "opened": "2023-10-13",
+      "lastActivity": "2024-02-17"
+    },
+    "order": 117
+  },
+  {
+    "number": "2024/3",
+    "year": 2024,
+    "type": "advisory",
+    "title": "Saint Helena Inquiry I",
+    "subtitle": "Interpretation of the Reasonable Entities Resolution",
+    "status": "Decided",
+    "record": {
+      "Instituted": "4 February 2024",
+      "Bench": "Entire court; opinion authored by Justice KamlaPBisessar",
+      "Procedure": "Written proceedings",
+      "Decisions": "Advisory Opinion, 29 February 2024",
+      "Themes": "Supermajority voting; meaning of a two-thirds majority",
+      "Proceedings": "60 messages, 4 February 2024 to 28 February 2024"
+    },
+    "latestDevelopment": "A two-thirds majority within the meaning of Section 2, and of any other resolution passed by the General Assembly unless otherwise stated, refers to two-thirds of those present and voting at the time of the decision, excluding abstentions.",
+    "documents": [],
+    "archive": {
+      "channel": "saint-helena-inquiry",
+      "messages": 60,
+      "participants": 5,
+      "opened": "2024-02-04",
+      "lastActivity": "2024-02-28"
+    },
+    "order": 118
+  },
+  {
+    "number": "2024/2",
+    "year": 2024,
+    "type": "contentious",
+    "title": "Sweden v. United Nations (Department of Political Affairs)",
+    "subtitle": "Appeal against a decision of the Department of Political Affairs",
+    "status": "Decided",
+    "record": {
+      "Instituted": "5 February 2024",
+      "Bench": "Full court; judgment authored by Justice Alfkarl2020",
+      "Procedure": "Provisional measures indicated on the day of institution",
+      "Decisions": "Temporary injunction, 5 February 2024; Judgment, 11 April 2024",
+      "Vote": "6 to 0",
+      "Themes": "Provisional measures; jurisdiction over UN organs; DPA accountability",
+      "Proceedings": "242 messages, 5 February 2024 to 12 April 2024"
+    },
+    "latestDevelopment": "The Court granted an emergency temporary injunction compelling the Department to suspend proceedings pending the conclusion of ICJ proceedings, the first provisional measure issued by the Court. On the merits it upheld Sweden’s appeal and reversed the Department’s decision.",
+    "documents": [],
+    "archive": {
+      "channel": "sweden-dpa-appeal",
+      "messages": 242,
+      "participants": 10,
+      "opened": "2024-02-05",
+      "lastActivity": "2024-04-12"
+    },
+    "order": 119
+  },
+  {
+    "number": "2024/4",
+    "year": 2024,
+    "type": "advisory",
+    "title": "Saint Helena Inquiry II (Plus One Act)",
+    "subtitle": "Compatibility of national legislation with the Charter",
+    "status": "Decided",
+    "record": {
+      "Instituted": "3 March 2024",
+      "Bench": "Entire court; opinion authored by Justice Alfkarl2020",
+      "Procedure": "Written proceedings",
+      "Decisions": "Advisory Opinion, 25 March 2024",
+      "Themes": "Composition of the Security Council; constitutional limits on UN bodies",
+      "Proceedings": "48 messages, 2 March 2024 to 25 March 2024"
+    },
+    "latestDevelopment": "Article 9, Section V fixes the Security Council at fifteen Members in explicit and unconditional terms. The Plus One Act, which would form another seat and bring the total to sixteen, is in contravention of the Charter.",
+    "documents": [],
+    "archive": {
+      "channel": "saint-helena-inquiry-2",
+      "messages": 48,
+      "participants": 5,
+      "opened": "2024-03-02",
+      "lastActivity": "2024-03-25"
+    },
+    "order": 120
+  },
+  {
+    "number": "2024/5",
+    "year": 2024,
+    "type": "advisory",
+    "title": "Netherlands Inquiry",
+    "subtitle": "Territorial retention upon re-admission to the United Nations",
+    "status": "Decided",
+    "record": {
+      "Instituted": "4 March 2024",
+      "Bench": "Entire court; opinion authored by Justice Alfkarl2020",
+      "Procedure": "Written proceedings; four members did not participate in the final voting",
+      "Decisions": "Advisory Opinion, 23 April 2024",
+      "Themes": "State re-admission; territorial claims after a gap in membership",
+      "Proceedings": "64 messages, 4 March 2024 to 23 April 2024"
+    },
+    "latestDevelopment": "The Court gave authoritative guidance on whether a gap in United Nations membership operates to extinguish, preserve or otherwise affect territorial claims recognised under the Resolution at the time of departure.",
+    "documents": [],
+    "archive": {
+      "channel": "netherlands-inquiry",
+      "messages": 64,
+      "participants": 7,
+      "opened": "2024-03-04",
+      "lastActivity": "2024-04-23"
+    },
+    "order": 121
+  },
+  {
+    "number": "2024/6",
+    "year": 2024,
+    "type": "advisory",
+    "title": "P_otatos1 Inquiry",
+    "subtitle": "The Charter “excessive time” standard",
+    "status": "Decided",
+    "record": {
+      "Instituted": "22 June 2024",
+      "Bench": "Entire court; opinion authored by Justice FighterAce; Registrar proudjackpoop",
+      "Procedure": "Written proceedings",
+      "Decisions": "Advisory Opinion, 9 July 2024",
+      "Themes": "Article 9, Section XI; removal from a rotary Security Council seat",
+      "Proceedings": "69 messages, 23 June 2024 to 10 July 2024"
+    },
+    "latestDevelopment": "An excessive amount of time is a failure to attend, without just cause or adequate notice, more than two-thirds of six or more regularly scheduled summits within a single four-month term. Attendance resets at the beginning of each term, emergency summits do not count, and the standard applies only to rotary members.",
+    "documents": [],
+    "archive": {
+      "channel": "p_otatos1-inquiry",
+      "messages": 69,
+      "participants": 8,
+      "opened": "2024-06-23",
+      "lastActivity": "2024-07-10"
+    },
+    "order": 122
+  },
+  {
+    "number": "2024/7",
+    "year": 2024,
+    "type": "contentious",
+    "title": "US v. United Nations",
+    "subtitle": "Proceedings of 10 July 2024",
+    "status": "Closed",
+    "record": {
+      "Instituted": "10 July 2024",
+      "Last activity": "3 September 2024",
+      "Proceedings": "389 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1mDAgXJRTcH4-Kl64MjI2LQx6ijPZGhVEB8pkl5QrFRk/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1x0HkSuv9_K4FkqUtl2m2mofsJWRA-0GO_G9SlSpCl1U/edit"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1zwysIIFQWBiYfKmxMQuVG5yqOn_N8engYrPfSwnBYeU/edit"
+      },
+      {
+        "title": "Case brief 4",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1m86wCstS21xcoGi5aRZdDjkg0E8fa-_UwLSO23G764k/edit"
+      },
+      {
+        "title": "Case brief 5",
+        "lang": "EN",
+        "url": "https://docs.google.com/do"
+      },
+      {
+        "title": "Case brief 6",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19QjKPOtlsVbM6T-qG_Sex5iBZQhGalWrKtBmuKkqGqE/edit"
+      },
+      {
+        "title": "Case brief 7",
+        "lang": "EN",
+        "url": "https://docs.google.com/presentation/d/1BSEzwAE_lnYJqUd__lYvNM6UabroR9UUCPj1G3xf9JE/edit#slide=id.g2eaf411bbcc_0_78"
+      },
+      {
+        "title": "Filed document 8",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1gJQrhYk9ZTE-MKpC0mP1SP-yMuVzeBML/view?usp=sharing"
+      },
+      {
+        "title": "Filed document 9",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1HsUGPcHx7P9Cl-w0Uv-UuTOiqjL2EhUC/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "us-v-united-nations",
+      "messages": 389,
+      "participants": 11,
+      "opened": "2024-07-10",
+      "lastActivity": "2024-09-03"
+    },
+    "order": 123
+  },
+  {
+    "number": "2024/8",
+    "year": 2024,
+    "type": "advisory",
+    "title": "B_arontek Inquiry",
+    "subtitle": "Proceedings of 10 July 2024",
+    "status": "Closed",
+    "record": {
+      "Instituted": "10 July 2024",
+      "Last activity": "26 July 2024",
+      "Proceedings": "46 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/18WKAy8Nku6tEjONSXQVL7Xw5zlBtmAiyLEJUGV9LF58/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/18ecV2-Rbm_XzxVYs1NkTfkFmw8pakM4I/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "b_arontek-inquiry",
+      "messages": 46,
+      "participants": 4,
+      "opened": "2024-07-10",
+      "lastActivity": "2024-07-26"
+    },
+    "order": 124
+  },
+  {
+    "number": "2025/1",
+    "year": 2025,
+    "type": "advisory",
+    "title": "Carlemiimannerheim Inquiry",
+    "subtitle": "Proceedings of 9 January 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 January 2025",
+      "Last activity": "30 January 2025",
+      "Proceedings": "506 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1j0ZAiA_t1v8a4xn1l5y3onW-ggQQLoPdP6VnPks_eN8/edit?usp=drivesdk"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1F6xRlqxV6OLLm_rlh06QU75bQwMWecUF/view?usp=sharing"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1izcKICoD-haS5iToLWcOCkjTP1Jx6oRc/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "carlemiimannerheim-inquiry",
+      "messages": 506,
+      "participants": 8,
+      "opened": "2025-01-09",
+      "lastActivity": "2025-01-30"
+    },
+    "order": 125
+  },
+  {
+    "number": "2025/2",
+    "year": 2025,
+    "type": "contentious",
+    "title": "Turkmenistan v. United Nations",
+    "subtitle": "Proceedings of 17 January 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "17 January 2025",
+      "Last activity": "28 February 2025",
+      "Proceedings": "165 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ncfMXwdY7UDdlgPyE4RsiQAE1oSUtOJLFgtVfWdJMUM/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/18Y2JAWHYhRgt8lV8XJwFrmPpfQtfrs2sl4ZRqjDC0FE/edit?tab=t.0"
+      }
+    ],
+    "archive": {
+      "channel": "turkmenistan-v-united-nations",
+      "messages": 165,
+      "participants": 7,
+      "opened": "2025-01-17",
+      "lastActivity": "2025-02-28"
+    },
+    "order": 126
+  },
+  {
+    "number": "2025/3",
+    "year": 2025,
+    "type": "contentious",
+    "title": "Afghanistan v. Taiwan",
+    "subtitle": "Proceedings of 22 April 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "22 April 2025",
+      "Last activity": "23 April 2025",
+      "Proceedings": "153 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1jx6rpe7hNY2rINkVPzJ0yoFYlVQMe1pGs9NNs7X6rys/edit?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "afghanistan-v-taiwan",
+      "messages": 153,
+      "participants": 5,
+      "opened": "2025-04-22",
+      "lastActivity": "2025-04-23"
+    },
+    "order": 127
+  },
+  {
+    "number": "2025/4",
+    "year": 2025,
+    "type": "advisory",
+    "title": "DPA Inquiry",
+    "subtitle": "Proceedings of 3 May 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "3 May 2025",
+      "Last activity": "14 June 2025",
+      "Proceedings": "127 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1HYan-vGxybLovJvX4xHrkGDC4_01MhLiVDK3sJua5J4/edit?usp=sharing"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/166Bt-Kdj15uEa0MmP9X-wCJSFjQorY2bEkf7vF5W7zk/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 3",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1DGtwLBIjlj-D0sMSBL2gX3sSqtbbDDPDRLdaRyRkO1A/edit?usp=drivesdk"
+      }
+    ],
+    "archive": {
+      "channel": "dpa-inquiry",
+      "messages": 127,
+      "participants": 8,
+      "opened": "2025-05-03",
+      "lastActivity": "2025-06-14"
+    },
+    "order": 128
+  },
+  {
+    "number": "2025/5",
+    "year": 2025,
+    "type": "contentious",
+    "title": "Faisalalkhalifa v. United Nations Secretariat",
+    "subtitle": "Proceedings of 30 August 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "30 August 2025",
+      "Last activity": "14 September 2025",
+      "Proceedings": "347 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1T3Vm9CcfY7aKAPWweN204-ROdXZ33zdJQnuOQfVXsF4/edit?tab=t.0"
+      },
+      {
+        "title": "Filed document 2",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/19aATHgp-ahg6GnVXQ4oVqTcGLkdmvLm5/view?usp=sharing"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1HeZ_n9juZNLKBTAgF5h4ARhoygF8QaM0/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "faisalalkhalifa-v-united-nations-secretariat",
+      "messages": 347,
+      "participants": 10,
+      "opened": "2025-08-30",
+      "lastActivity": "2025-09-14"
+    },
+    "order": 129
+  },
+  {
+    "number": "2025/6",
+    "year": 2025,
+    "type": "contentious",
+    "title": "Duchybrittany v. UNSC",
+    "subtitle": "Proceedings of 30 September 2025",
+    "status": "Closed",
+    "record": {
+      "Instituted": "30 September 2025",
+      "Last activity": "18 October 2025",
+      "Proceedings": "54 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1rik6TK_WHHr_53Tvef5sN7mmYZEaUpJm-KZ6W1QZs88/edit?tab=t.0"
+      }
+    ],
+    "archive": {
+      "channel": "duchybrittany-v-unsc",
+      "messages": 54,
+      "participants": 8,
+      "opened": "2025-09-30",
+      "lastActivity": "2025-10-18"
+    },
+    "order": 130
+  },
+  {
+    "number": "2026/1",
+    "year": 2026,
+    "type": "contentious",
+    "title": "United States of America v. Hashemite Kingdom of Jordan",
+    "subtitle": "Use of force and violations of sovereignty",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 February 2026",
+      "Bench": "Justices cormac, Crosshair and David, assigned by Vice-President David on 10 February 2026",
+      "Registrar": "thor",
+      "Procedure": "Memorial of the United States filed 12 February 2026. The Secretariat sought leave to file an amicus curiae brief in support of the applicant.",
+      "Decisions": "Motion to dismiss as moot, acknowledged 30 March 2026",
+      "Themes": "Use of force; sovereignty; mootness on a party leaving the Organisation",
+      "Proceedings": "55 messages on the record, 2026-02-09 to 2026-04-08"
+    },
+    "latestDevelopment": "The respondent was suspended and then departed the Organisation, and filed no response on the merits. The Court acknowledged a motion that the case had become moot and the proceedings were archived on 8 April 2026 without a decision on the merits. The Court did not reach the question whether the conduct alleged amounted to a use of force.",
+    "documents": [
+      {
+        "title": "Notice of Civil Filing of the United States of America",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ys7iIkOy8e_v9K_5LAL221ANFZpkhaCaJayFc_T0LTQ/edit"
+      },
+      {
+        "title": "Memorial of the United States of America",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1lvQXxBnRM0JWXH-nDG3C9hbTeumTNBcRjpVXk05pzPw/edit"
+      }
+    ],
+    "archive": {
+      "channel": "usa-v-jordan",
+      "messages": 55,
+      "participants": 9,
+      "opened": "2026-02-09",
+      "lastActivity": "2026-04-08"
+    },
+    "order": 131
+  },
+  {
+    "number": "2026/2",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Inquiry on the Application of the Veto Power to Admissions",
+    "subtitle": "Whether the veto held by the permanent members extends to the admission of States",
+    "status": "Decided",
+    "record": {
+      "Instituted": "27 April 2026",
+      "Petitioner": "sapienz_a, Director of the Security Council",
+      "Bench": "The entire Court, assigned under President Donnchadh Ó Laoghaire and Vice-President David. Opinion authored by Justice BobJHawke.",
+      "Registrar": "thor",
+      "Procedure": "Written proceedings. No dissenting opinion was filed.",
+      "Decisions": "Advisory Opinion, 9 June 2026",
+      "Themes": "Powers of the permanent members; admission of States; scope of the veto",
+      "Proceedings": "38 messages on the record, 2026-04-27 to 2026-06-09"
+    },
+    "latestDevelopment": "The petitioner put the question because an application by France had reached the Security Council and a permanent member had cast a negative vote, which the Council was treating as non-binding without knowing whether that treatment was correct. The Court was asked to settle whether the veto, phrased as applying to \"any proposal\", reaches the admissions process, which is administered separately from the political process. Before the opinion issued, the General Assembly and the Security Council amended the Charter to remove the right of veto on admissions, and the petitioner withdrew its interest. The Court delivered the opinion regardless, a decision having already been made.",
+    "documents": [
+      {
+        "title": "Petition of sapienz_a on the P5 veto and admissions",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1_3W8fts-Xdei7M95MznIqtdVW-q4spTQwxSkjb0e1fg/edit"
+      },
+      {
+        "title": "Advisory Opinion of 9 June 2026 on the application of the veto power",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1cUjhz8GS0dJWp5GN0yrHmht4j2YmdaqY/view"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-270426",
+      "messages": 38,
+      "participants": 7,
+      "opened": "2026-04-27",
+      "lastActivity": "2026-06-09"
+    },
+    "order": 132
+  },
+  {
+    "number": "2026/3",
+    "year": 2026,
+    "type": "contentious",
+    "title": "sapienz_a v. United Nations",
+    "subtitle": "Legitimacy of a declaration affecting the composition and proceedings of the Security Council",
+    "status": "Decided",
+    "record": {
+      "Instituted": "18 May 2026",
+      "Bench": "Justices Donnchadh Ó Laoghaire, FerrariLegends and cormac",
+      "Procedure": "The Secretary-General was represented by counsel; B_arontek appeared pro se for the Ethics Commission, that body being independent of the Secretariat. A motion for a temporary restraining order barring the nullification of Security Council proceedings was argued and refused.",
+      "Decisions": "Judgment, June 2026; Advisory Opinion, 27 June 2026",
+      "Themes": "Composition of the Security Council; permanent and non-permanent seats; validity of a sitting of permanent members alone",
+      "Proceedings": "216 messages on the record, 2026-05-18 to 2026-06-28"
+    },
+    "latestDevelopment": "The Court accepted that Article 9(II) names the permanent members without qualification or term limit, and that Articles 9(III) and (IV) confine term limits expressly to non-permanent members. It declined to decide in the contentious proceedings whether a sitting composed solely of permanent members satisfies the composition requirements for the conduct of valid business, holding that question unnecessary to the principal issue and observing that it is not for the Court to legislate by judgment. Recognising that the question was closely connected to the relief sought and of continuing importance, the Court then issued a separate Advisory Opinion on 27 June 2026 giving authoritative guidance on it.",
+    "documents": [
+      {
+        "title": "Petition of sapienz_a",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1KQhRpINWsxgTTkXxoi1dhj2QRQliAuYZ0NuBQMqg0os/edit"
+      },
+      {
+        "title": "Judgment",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1uQsfvUWbx5LlEwyNCoklNMlWij83c1CX/view"
+      },
+      {
+        "title": "Advisory Opinion of 27 June 2026",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1YrzNsIH_GlJaUwpyxQ1SJl7dE-9cgl3-/view"
+      }
+    ],
+    "archive": {
+      "channel": "sapienz_a-v-united-nations",
+      "messages": 216,
+      "participants": 7,
+      "opened": "2026-05-18",
+      "lastActivity": "2026-06-28"
+    },
+    "order": 133
+  },
+  {
+    "number": "2026/4",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Inquiry of 9 June 2026",
+    "subtitle": "Proceedings of 9 June 2026",
+    "status": "Closed",
+    "record": {
+      "Instituted": "9 June 2026",
+      "Last activity": "28 July 2026",
+      "Proceedings": "82 messages on the record"
+    },
+    "latestDevelopment": "Archived. A written summary of this case has not yet been prepared from the record.",
+    "documents": [
+      {
+        "title": "Case brief 1",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/16Z9qV6_K_7v4_mCnQwexssTBMSC4-FOjD2zOz1oELU8/edit?usp=drivesdk"
+      },
+      {
+        "title": "Case brief 2",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1aGsIAKnZZZ_2c7NOibjr8CzzhQquLaJNk3Vg2PY7RtE/edit?usp=sharing"
+      },
+      {
+        "title": "Filed document 3",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1k3e62Ydy0xbRP5ci-qsvxgp5jEepf34P/view?usp=sharing"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-090626",
+      "messages": 82,
+      "participants": 5,
+      "opened": "2026-06-09",
+      "lastActivity": "2026-07-28"
+    },
+    "order": 134
+  },
+  {
+    "number": "2026/5",
+    "year": 2026,
+    "type": "contentious",
+    "title": "Kingdom of Antarctica v. United Nations",
+    "subtitle": "Attendance of a suspended Member State at United Nations proceedings",
+    "status": "Decided",
+    "record": {
+      "Instituted": "16 June 2026",
+      "Bench": "Justices Donnchadh Ó Laoghaire, FerrariLegends and ethan, assigned 18 June 2026",
+      "Registrar": "thor",
+      "Procedure": "Written proceedings. The respondent did not contest the case except as to three of the remedies sought. The parties conferred and agreed a stipulated disposition, which the Court adopted.",
+      "Decisions": "Judgment, 3 July 2026",
+      "Themes": "Article 3(XII) and 3(XIII) of the Charter; rights and privileges of membership; enforcement of a Security Council suspension",
+      "Proceedings": "77 messages on the record, 2026-06-16 to 2026-07-23"
+    },
+    "latestDevelopment": "Germany attended the Europe Summit of June 2026 while an active Security Council suspension was in force. The respondent accepted that two of the remedies sought were moot, Germany having been restored to full membership, and the petitioner withdrew a third, censure of the Secretary-General being the competence of the General Assembly and the Security Council under Article 13(VI) and not of the Court. The petitioner maintained that mootness of prospective relief does not extinguish the Court’s power to find what occurred. Adopting the remedies stipulated by the parties, the Court confirmed the attendance, held that attendance at United Nations proceedings, including non-institutional summits, is a right and privilege of membership within the meaning of Article 3(XII) and is therefore suspended with it, and compelled the Secretariat to enforce the terms of any future suspension without exception until an instrument of restoration issues under Article 3(XIII).",
+    "documents": [
+      {
+        "title": "Petition of the Kingdom of Antarctica",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1IxXy2d4GL8NAKrqQ3mUwWhHaH21aiawL7EMivAMYExI/edit"
+      },
+      {
+        "title": "Judgment of 3 July 2026",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1z4LSFdGOe4RbcgZmXrqA5sw9daA568Uz/view"
+      }
+    ],
+    "archive": {
+      "channel": "antarctica-v-united-nations",
+      "messages": 77,
+      "participants": 8,
+      "opened": "2026-06-16",
+      "lastActivity": "2026-07-23"
+    },
+    "order": 135
+  },
+  {
+    "number": "2026/6",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Request for an Advisory Opinion (Kingdom of Spain)",
+    "subtitle": "The Conventions on the Law of Treaties and on Diplomatic Relations and Consular Functions",
+    "status": "Withdrawn",
+    "record": {
+      "Instituted": "18 July 2026",
+      "Petitioner": "Kingdom of Spain. Counsel on record: generalvicenteg",
+      "Procedure": "Voting on whether to hear was ended early because the petitioner sought immediate relief. Two of three Judges had voted to accept. No bench was assigned before the petition was retired.",
+      "Decisions": "Withdrawn, 18 July 2026",
+      "Themes": "Provisional measures; adoption of conventions pending an opinion",
+      "Proceedings": "24 messages on the record, 2026-07-18 to 2026-07-28"
+    },
+    "latestDevelopment": "The petitioner applied for provisional measures suspending consideration by the General Assembly of both Conventions until the requested opinion had been given, the scope of the opinion being capable of affecting the manner of their adoption. On reviewing both texts the same day, the Kingdom of Spain retired the petition in its entirety, the questions submitted being answered within the Conventions themselves.",
+    "documents": [],
+    "archive": {
+      "channel": "inquiry-180726",
+      "messages": 24,
+      "participants": 5,
+      "opened": "2026-07-18",
+      "lastActivity": "2026-07-28"
+    },
+    "order": 136
+  },
+  {
+    "number": "2026/7",
+    "year": 2026,
+    "type": "contentious",
+    "title": "United Nations v. weddy1 and others",
+    "subtitle": "First criminal prosecution brought before the Court",
+    "status": "Closed",
+    "record": {
+      "Instituted": "25 July 2026",
+      "Prosecution": "Chief Prosecutor Francis",
+      "Bench": "The entire Court, assigned by President cormac on 26 July 2026",
+      "Procedure": "The Court had no rules of criminal procedure in force and proceeded on the footing that it would look to the practice of the International Criminal Court until its own were settled.",
+      "Decisions": "Discontinued 4 October 2026 and dismissed",
+      "Themes": "Criminal jurisdiction; arrest warrants; rules of procedure and evidence",
+      "Proceedings": "39 messages on the record, 2026-07-25 to 2026-10-07"
+    },
+    "latestDevelopment": "The prosecution applied for arrest warrants. The Court held that it has no legal authority to issue them, and the question was raised whether the precedent should be created or the power sought from the General Assembly. Proceedings were paused while the Court settled its rules. Responsibility for the prosecution passed to the INTERPOL Special Prosecutors on 5 August 2026, who discontinued it on 4 October. The case was dismissed without any charge being tried.",
+    "documents": [],
+    "archive": {
+      "channel": "united-nations-v-weddy1-et-al",
+      "messages": 39,
+      "participants": 7,
+      "opened": "2026-07-25",
+      "lastActivity": "2026-10-07"
+    },
+    "order": 137
+  },
+  {
+    "number": "2026/8",
+    "year": 2026,
+    "type": "contentious",
+    "title": "Ukraine v. Russian Federation",
+    "subtitle": "Proceedings withdrawn before a bench was assigned",
+    "status": "Withdrawn",
+    "record": {
+      "Instituted": "27 July 2026",
+      "Procedure": "Counsel entered an appearance for the respondent and asked that the proceedings be made public, a matter the Court noted lies in its discretion under Article 47. No bench was assigned.",
+      "Decisions": "Withdrawn, 27 July 2026",
+      "Themes": "Publicity of proceedings; discontinuance",
+      "Proceedings": "34 messages on the record, 2026-07-27 to 2026-07-29"
+    },
+    "latestDevelopment": "The applicant withdrew the case on the instruction of its government on the day proceedings were accepted, before justices were assigned. The Court confirmed on 28 July that the withdrawal was of the case itself and not merely of counsel.",
+    "documents": [
+      {
+        "title": "Petition of Ukraine",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/19ccj4VMi3MZttYp0lPZ5XXjPil5F9BsQOSGX27tFQFU/edit"
+      }
+    ],
+    "archive": {
+      "channel": "ukraine-v-russia",
+      "messages": 34,
+      "participants": 5,
+      "opened": "2026-07-27",
+      "lastActivity": "2026-07-29"
+    },
+    "order": 138
+  },
+  {
+    "number": "2026/9",
+    "year": 2026,
+    "type": "contentious",
+    "title": "Russian Federation v. Hashemite Kingdom of Jordan",
+    "subtitle": "Application for provisional measures concerning a treaty of deployment",
+    "status": "Withdrawn",
+    "record": {
+      "Instituted": "28 July 2026",
+      "Bench": "The entire Court save one Justice, assigned by President cormac on 28 July 2026. Vice-President FerrariLegends recused himself.",
+      "Procedure": "An application for provisional measures was put to the Court with a maximum of twelve hours for decision. The Court directed that notice be given to Ukraine of its right to intervene under Article 63. The Court noted that an application for provisional measures is ordinarily heard ex parte, but did not oppose a counter-memorial touching the requirements for the measure.",
+      "Decisions": "Withdrawn, 29 July 2026",
+      "Themes": "Provisional measures; intervention under Article 63; registration of treaties",
+      "Proceedings": "118 messages on the record, 2026-07-28 to 2026-07-29"
+    },
+    "latestDevelopment": "The respondent opposed the injunction on the grounds that it would hinder the preliminary stages of an armed conflict, that the application was an attempt to gain advantage by procedure, and that the treaty in question remained valid, having been deposited with the depository holding final authority over registration. The Court warned a party against approaching Justices privately about the case. The applicant withdrew before the application was determined.",
+    "documents": [
+      {
+        "title": "Application of the Russian Federation",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1ZLX7d93upJ3sK28QgDXArCyMEufVWqAL/view"
+      }
+    ],
+    "archive": {
+      "channel": "russia-v-jordan",
+      "messages": 118,
+      "participants": 6,
+      "opened": "2026-07-28",
+      "lastActivity": "2026-07-29"
+    },
+    "order": 139
+  },
+  {
+    "number": "2026/10",
+    "year": 2026,
+    "type": "contentious",
+    "title": "United Nations v. Democratic People’s Republic of Korea",
+    "subtitle": "Indictment in the situation in North Korea",
+    "status": "Closed",
+    "record": {
+      "Instituted": "28 July 2026",
+      "Prosecution": "Chief Prosecutor Francis, with gameroli1337 as co-counsel",
+      "Defence": "Lead counsel pontifex, for the Ministry of Foreign Affairs of the respondent",
+      "Bench": "The entire Court, assigned by President cormac on 28 July 2026",
+      "Procedure": "Disclosure by the prosecution 22 August 2026, under the practice of the International Criminal Court pending the Court’s own rules. The defence did not discharge its disclosure obligations within the time allowed and was put to proceeding without evidence.",
+      "Decisions": "Dismissed 7 September 2026",
+      "Themes": "Criminal sanctions available to the Court; appointment of the Chief Prosecutor; disclosure",
+      "Proceedings": "101 messages on the record, 2026-07-28 to 2026-09-07"
+    },
+    "latestDevelopment": "The defence pressed two points the Court did not resolve: that the instruments empower the Court to \"impose measures\" and \"issue binding sanctions\" without specifying any, so that the sanctions available on conviction were unknown; and that the appointment of the Chief Prosecutor had not followed the Establishment of the Prosecutor’s Office Resolution, which requires approval by simple majority of both the General Assembly and the Security Council. The respondent dissolved before trial and its counsel withdrew. The prosecution declined to proceed and the President dismissed the case.",
+    "documents": [
+      {
+        "title": "Indictment",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/11LhMcLDEb9qwAin1M0kztF1D9rEHYUJVKZcjvIYpuss/edit"
+      },
+      {
+        "title": "Disclosure of the Prosecution",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1WlPwFtZrbMhujekxfaDjxNpxIBxX4E1_bpaeWFLuLdI/edit"
+      },
+      {
+        "title": "International Humanitarian Law Resolution 2026",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1mGD9o10qzVrO6-DENpFw1ibtVATXEMXjFiSBrSDMwq0/edit"
+      }
+    ],
+    "archive": {
+      "channel": "prosecutor-v-dprk",
+      "messages": 101,
+      "participants": 11,
+      "opened": "2026-07-28",
+      "lastActivity": "2026-09-07"
+    },
+    "order": 140
+  },
+  {
+    "number": "2026/11",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Inquiry on the International Legal Personality of the Holy See",
+    "subtitle": "Whether the Holy See possesses international legal personality",
+    "status": "Closed",
+    "record": {
+      "Instituted": "31 August 2026",
+      "Petitioner": "United Nations. Counsel on record: poIyzop",
+      "Interveners": "Kingdom of Norway and Kingdom of Spain, interventions accepted 2 September 2026",
+      "Bench": "The entire Court, assigned by President cormac on 31 August 2026",
+      "Decisions": "Dismissed as moot, 7 September 2026",
+      "Themes": "International legal personality; standing of non-State entities",
+      "Proceedings": "33 messages on the record, 2026-08-31 to 2026-09-07"
+    },
+    "latestDevelopment": "The petitioner invited interventions rather than making an opening statement, and both interveners filed written statements. Before the petitioner filed its own evidence, the underlying veto was overridden. An intervener submitted that the inquiry no longer had a basis; the Court answered that its jurisdiction does not cease where legislation begins, but the matter was pressed no further and the President dismissed it as moot.",
+    "documents": [
+      {
+        "title": "Petition on the International Legal Personality of the Holy See",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1F3ox2vuC80YXLPgIWnxWsWoXoSXOFojtmObDBzL5obY/edit"
+      },
+      {
+        "title": "Application of the Kingdom of Norway to Intervene",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1Tf8iJnOmfzCDx3eeX8jqbxOlCmMAswqy4QHVyuKm_8k/edit"
+      },
+      {
+        "title": "Application to Intervene and Written Statement of the Kingdom of Spain",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1H-JsKXSCRjb56ejXsVwaygJ5eVUVGOm5maN1arlpWc4/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-310826",
+      "messages": 33,
+      "participants": 6,
+      "opened": "2026-08-31",
+      "lastActivity": "2026-09-07"
+    },
+    "order": 141
+  },
+  {
+    "number": "2026/12",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Inquiry on the Term Limits of the Secretary-General",
+    "subtitle": "The meaning of \"full terms\" in the Charter",
+    "status": "Decided",
+    "record": {
+      "Instituted": "15 September 2026",
+      "Petitioner": "sapienz_a",
+      "Bench": "The entire Court, assigned by President cormac on 15 September 2026",
+      "Registrar": "justin, Acting Registrar",
+      "Procedure": "Written proceedings. The petitioner rested on the brief.",
+      "Decisions": "Advisory Opinion, September 2026",
+      "Themes": "Term limits; what counts as a full term; eligibility after resignation",
+      "Proceedings": "16 messages on the record, 2026-09-15 to 2026-09-27"
+    },
+    "latestDevelopment": "The Charter does not specify what a \"full term\" means for the purposes of the limit on the Secretary-General. The petitioner, then in office, put the question because on one reading an office-holder could resign shortly before the end of a term and so restore eligibility, and asked the Court to set a binding interpretation rather than leave the point to practice. The Court delivered its opinion and the proceedings were archived on 27 September 2026.",
+    "documents": [
+      {
+        "title": "Petition on the term limits of the Secretary-General",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1xPojog85ljBS9PBzws9sMxujKyX0j4i8zCjdtMiA73I/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-150926",
+      "messages": 16,
+      "participants": 4,
+      "opened": "2026-09-15",
+      "lastActivity": "2026-09-27"
+    },
+    "order": 142
+  },
+  {
+    "number": "2026/13",
+    "year": 2026,
+    "type": "contentious",
+    "title": "Kingdom of Antarctica v. New Zealand (2026)",
+    "subtitle": "Whether the judgment of 2023 stands and whether the Ross Dependency claim revives",
+    "status": "Decided",
+    "record": {
+      "Instituted": "6 October 2026",
+      "Bench": "Justices cormac, ethan and KamlaPBisessar. Vice-President FerrariLegends and Justice proudjackpoop recused themselves.",
+      "Registrar": "Carter",
+      "Procedure": "Written proceedings with questions from the bench. An application for provisional measures was refused. The applicant objected that a judgment was being drafted before it had been heard in reply; the Court held that no party had been confined to allocated slots and that the failure to answer earlier submissions was foreseeable rather than a fundamental prejudice.",
+      "Decisions": "Provisional measures refused; Judgment, October 2026",
+      "Themes": "Effect of a prior judgment; Article IV of the Antarctic Treaty; acquisition of title by force",
+      "Proceedings": "290 messages on the record, 2026-10-06 to 2026-10-15"
+    },
+    "latestDevelopment": "The applicant asked the Court to declare that the judgment of 2023 stands, that any residual claim of the respondent remains suspended on the same terms as its real-world counterpart, and that no title to the Ross Dependency may be acquired by ultimatum or force. It argued that a State admitted with the claims of its real counterpart takes those claims subject to Article IV of the Antarctic Treaty, which freezes them, and cannot take the claim while leaving the freeze behind. The respondent submitted that Article 4(1) fixes the status of claims as at 1959 to 1961 while Article 4(2) holds a claim in abeyance only so long as the Article is in force for that State, and asked the Court to depart from the factual observations of 2023 rather than to revise the judgment. The Court refused provisional measures and delivered judgment, the bench noting some differing opinions.",
+    "documents": [
+      {
+        "title": "Petition of the Kingdom of Antarctica",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1k6NIemZKle1uPkRJp77x2lgY7rjTlnyBBMzy-Nt_iBI/edit"
+      },
+      {
+        "title": "Counter-Memorial of New Zealand",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1mIJn893pVyCrumwqpRllD1_L_uZ1W--Y/view"
+      },
+      {
+        "title": "Further submissions of New Zealand",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1wPkwfil-N3PfKPqyzfg0OUtwgMP9FP3_/view"
+      },
+      {
+        "title": "Judgment",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1jFA4lH4C4Xv7tQu9sPP96vuDHMuScVAt/view"
+      }
+    ],
+    "archive": {
+      "channel": "antarctica-v-new-zealand",
+      "messages": 290,
+      "participants": 9,
+      "opened": "2026-10-06",
+      "lastActivity": "2026-10-15"
+    },
+    "order": 143
+  },
+  {
+    "number": "2026/14",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Inquiry on the West Indies Federation Territorial Resolution",
+    "subtitle": "Compatibility of the Resolution with Article 71 of the Charter",
+    "status": "Decided",
+    "record": {
+      "Instituted": "24 October 2026",
+      "Referred by": "The General Assembly and the Security Council jointly, under Article 71(IVc) of the Charter",
+      "Bench": "The entire Court",
+      "Procedure": "The West Indies Federation was invited to participate and was heard. The Vice-President called the hearing to order under Rule 36. The Court examined the make-up of the Federation, whether its islands are separate nations in a loose federation or constituent parts of one State, and the process by which it expands.",
+      "Decisions": "Advisory Opinion, November 2026",
+      "Themes": "Article 71 of the Charter; territorial resolutions; annexation by federation",
+      "Proceedings": "135 messages on the record, 2026-10-24 to 2026-11-27"
+    },
+    "latestDevelopment": "This is the first matter referred to the Court jointly by the General Assembly and the Security Council under Article 71(IVc). The question was whether the West Indies Federation Territorial Resolution, which named several nations in an annexation provision, is compatible with the Charter. Deliberation ran into November, delayed by an expedited matter that the Court prioritised, and the opinion issued before the proceedings were archived on 27 November 2026.",
+    "documents": [
+      {
+        "title": "West Indies Federation Territorial Resolution",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1NdAaz7OPBP2DH9r143qKTHO1Tqd573vIR_Ko2PFGIPI/edit"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-wif-resolution",
+      "messages": 135,
+      "participants": 9,
+      "opened": "2026-10-24",
+      "lastActivity": "2026-11-27"
+    },
+    "order": 144
+  },
+  {
+    "number": "2026/15",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Request for an Advisory Opinion (Kingdom of Spain)",
+    "subtitle": "Interpretation of Article 14(V) of the Charter and the powers of the Secretary-General",
+    "status": "Decided",
+    "record": {
+      "Instituted": "1 November 2026",
+      "Petitioner": "Kingdom of Spain. Counsel on record: H.M. Alfonso XIV",
+      "Bench": "The entire Court, assigned by President cormac on 1 November 2026",
+      "Registrar": "justin, Acting Registrar",
+      "Procedure": "The application stood as the memorial. A deadline for interventions was set for 5 November and a letter from the Secretariat was accepted into the record. The hearing was called to order under Rule 36 by the Senior Judge.",
+      "Decisions": "Advisory Opinion, 14 November 2026",
+      "Themes": "Article 14(III) and 14(V); implied powers; statements of the Secretary-General on international tensions",
+      "Proceedings": "144 messages on the record, 2026-11-01 to 2026-11-14"
+    },
+    "latestDevelopment": "The petitioner argued that where the Secretary-General holds a view on an international tension the Charter gives an exclusive mechanism, Article 14(III), under which the matter is brought to the attention of the Security Council, and that acting outside it exceeds the office. Against a strict literal reading it invoked the reasoning of the Reparation for Injuries opinion of 1949, under which the Organisation and its organs hold powers necessarily implied as essential to the performance of their duties. The Court delivered its opinion on 14 November 2026. The petitioner observed afterwards that the Organisation had in any event reformed the Charter.",
+    "documents": [
+      {
+        "title": "Request for an Advisory Opinion of the Kingdom of Spain",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1FfPTQ6NtRQZq8ZqrqY2u1pMTcBnbtL0EtJqW8F0COeI/edit"
+      },
+      {
+        "title": "Advisory Opinion of 14 November 2026",
+        "lang": "EN",
+        "url": "https://drive.google.com/file/d/1_MWZjdwd7hicPD5V662rBqX0xcZmxbQP/view"
+      }
+    ],
+    "archive": {
+      "channel": "inquiry-011126",
+      "messages": 144,
+      "participants": 7,
+      "opened": "2026-11-01",
+      "lastActivity": "2026-11-14"
+    },
+    "order": 145
+  },
+  {
+    "number": "2026/16",
+    "year": 2026,
+    "type": "contentious",
+    "title": "United Nations v. obvelt",
+    "subtitle": "Indictment in the situation in France",
+    "status": "Closed",
+    "record": {
+      "Instituted": "5 November 2026",
+      "Case reference": "ICJ-ICPO-03-2026(2)",
+      "Prosecution": "INTERPOL Special Prosecutor gameroli1337",
+      "Defence": "Counsel M_etrics",
+      "Bench": "The entire Court save the President, assigned 6 November 2026, with the Vice-President leading",
+      "Procedure": "No pre-trial chamber was appointed for eleven days. On 16 November the Senior Judge, acting in the absence of the President and Vice-President under Rule 10, appointed himself to the pre-trial chamber under Rule 38 and apologised to the parties on behalf of the Court.",
+      "Decisions": "Discontinued by the prosecution, 16 November 2026",
+      "Themes": "Indictment without attached evidence; disclosure; pre-trial procedure",
+      "Proceedings": "65 messages on the record, 2026-11-05 to 2026-11-16"
+    },
+    "latestDevelopment": "The defence objected that the indictment had been filed with no evidence attached and that its requests for a discovery timeline went unanswered, and gave notice of a motion for default judgment and then for dismissal, there being no case to answer without a warrant or disclosure. The Court asked repeatedly whether the prosecution intended to seek a summons or a warrant; it did not. On the day the pre-trial chamber was finally constituted, the prosecution discontinued, the matter having been referred with little information and the issuing officer having since resigned.",
+    "documents": [
+      {
+        "title": "Indictment",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1sQZMwZK9UIui2i3lf0ypTsTexu_UUJIWSfOSICCqiKE/edit"
+      }
+    ],
+    "archive": {
+      "channel": "prosecutor-v-obvelt",
+      "messages": 65,
+      "participants": 10,
+      "opened": "2026-11-05",
+      "lastActivity": "2026-11-16"
+    },
+    "order": 146
+  },
+  {
+    "number": "2026/17",
+    "year": 2026,
+    "type": "contentious",
+    "title": "Russian Federation v. United Nations",
+    "subtitle": "Procedural legality of the decision of the Security Council to suspend the Russian Federation",
+    "status": "Closed",
+    "record": {
+      "Instituted": "11 November 2026",
+      "Bench": "The entire Court, assigned by Vice-President FerrariLegends on 11 November 2026",
+      "Registrar": "Neutinthem",
+      "Respondent": "United Nations. Agent justin, who gave notice of his resignation effective 14 November 2026; counsel M_etrics thereafter",
+      "Procedure": "The Court ordered the respondent to file a counter-memorial or preliminary objections within five days. Preliminary Objections were filed on 13 November 2026.",
+      "Decisions": "Closed as moot, 14 November 2026",
+      "Themes": "Suspension of a Member State; procedural legality of a Security Council decision",
+      "Proceedings": "22 messages on the record, 2026-11-11 to 2026-11-14"
+    },
+    "latestDevelopment": "The respondent filed Preliminary Objections to the application. Before they were determined, the suspension of the applicant was lifted, and the parties agreed there was nothing left for the Court to decide. The proceedings were archived the same day without a ruling on the procedural legality of the suspension.",
+    "documents": [
+      {
+        "title": "Application Instituting Proceedings of the Russian Federation",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1BoBXs-Rt7YvrfU67PKfXYB2ZOKD38IRk9BWq_xawF_A/edit"
+      },
+      {
+        "title": "Preliminary Objections of the United Nations",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ENmTFY1Copd-7gyndvYrcqBw8EeePBGtyfvzdzPmUg0/edit"
+      }
+    ],
+    "archive": {
+      "channel": "russia-v-united-nations",
+      "messages": 22,
+      "participants": 8,
+      "opened": "2026-11-11",
+      "lastActivity": "2026-11-14"
+    },
+    "order": 147
+  },
+  {
+    "number": "2026/18",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Request for Advisory Opinion (United States of America)",
+    "subtitle": "Status of the United Nations Convention on Diplomatic Relations and Consular Functions of 2026",
+    "status": "Pending",
+    "record": {
+      "Instituted": "14 December 2026",
+      "Petitioner": "United States of America. Counsel on record: poIyzop",
+      "Intervener": "Kingdom of Spain, intervention accepted 15 December 2026 under Article 66 of the Statute. Counsel on record: H.M. Alfonso XIV",
+      "Bench": "Justices ethan, Solz_rahhh and unetical, assigned by President KamlaPBisessar on 14 December 2026",
+      "Registrar": "Neutinthem",
+      "Procedure": "Written submissions ordered by the close of 17 December 2026. The Court moved to deliberation on 15 December 2026 by a majority.",
+      "Themes": "Diplomatic and consular immunity; interpretation of Resolutions 13, 28(1) and 34(1); Secretariat registration of accredited personnel"
+    },
+    "latestDevelopment": "The Petitioner states that it takes no specific position on the substance, diplomatic immunity being already established in its domestic law, and asks the Court to clarify the correct interpretation of Resolution 13 in relation to the registration process. The Kingdom of Spain, intervening, asks the Court to confirm the binding operation of the 2026 Convention and of the parallel rules of customary international law, and to adopt clarifying amendments to Resolutions 13, 28(1) and 34(1), confining mandatory Secretariat registration to personnel accredited to the United Nations while preserving bilateral diplomatic autonomy. The Petitioner has indicated its concurrence with those proposed technical clarifications. The Court is in deliberation.",
+    "documents": [
+      {
+        "title": "Request for an Advisory Opinion of the United States of America",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1ZSHeqVTk82pTNmBDtQediFrbjUxgDy62VTAU_8Lu3AE/edit"
+      },
+      {
+        "title": "United Nations Convention on Diplomatic Relations and Consular Functions of 2026",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1vNenKLgec9UNJqmRVTIBu8Whn4VKTcFfwCABZjbuXMk/edit"
+      },
+      {
+        "title": "Declaration of Intervention and Written Observations of the Kingdom of Spain",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/15bxVBb8FTy9ppLtdALyXeA3l72nNIWPuBuHm5RaaENA/edit"
+      }
+    ],
+    "archive": {
+      "channel": "advisory-op-usa-consular-function",
+      "messages": 18,
+      "participants": 5,
+      "opened": "2026-12-14",
+      "lastActivity": "2026-12-15"
+    },
+    "order": 148
+  }
+]

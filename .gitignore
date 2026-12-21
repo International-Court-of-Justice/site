@@ -1,0 +1,10 @@
+.DS_Store
+.db/
+node_modules/
+
+# Never commit to a public repository
+.env
+.env.*
+*.pem
+*.key
+*serviceAccount*.json
