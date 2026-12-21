@@ -85,6 +85,8 @@ export const STRINGS = {
   'court.lead':         { en: 'The Court is composed of Justices appointed by the General Assembly and the Security Council. Every Justice makes the solemn declaration prescribed by Article 20 of the Statute before entering upon the duties of office.', fr: 'La Cour est composée de juges nommés par l’Assemblée générale et le Conseil de sécurité. Chaque juge prononce la déclaration solennelle prévue à l’article 20 du Statut avant d’entrer en fonction.' },
   'court.officers':     { en: 'Presidency and principal officers', fr: 'Présidence et principaux responsables' },
   'court.office':       { en: 'Office', fr: 'Fonction' },
+  'court.state':        { en: 'State', fr: 'État' },
+  'court.present':      { en: 'Present bench', fr: 'Composition actuelle' },
   'court.holder':       { en: 'Holder', fr: 'Titulaire' },
   'court.note':         { en: 'Note', fr: 'Observation' },
   'court.members':      { en: 'Members of the Court', fr: 'Membres de la Cour' },

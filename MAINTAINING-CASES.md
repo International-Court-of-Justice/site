@@ -222,11 +222,32 @@ by the channel each case came from. Run them after any re-import to put the
 summaries back, then regenerate the figures:
 
 ```sh
+node tools/summaries-2021.js data/cases.json
 node tools/summaries-2022-2025.js data/cases.json
 node tools/summaries-2026.js data/cases.json
+node tools/releases-2026-12.js data
 node tools/figures.js
 node tools/validate.js
 ```
+
+No summaries exist for 2019 and 2020, and none will be prepared — see
+`tools/releases-2026-12.js`, which both files the Registry notice and writes the
+line that every 2019 and 2020 entry carries.
+
+### Changing the composition of the Court
+
+`tools/bench.js` holds the present bench in order of seniority and the holders of
+the Registry offices. Edit the `BENCH` and `REGISTRY` arrays at the top of it and
+re-run; it folds duplicate rows on the roll, keeps everyone who has sat, and
+marks those now sitting with `cohort: "current"`:
+
+```sh
+node tools/bench.js data
+node tools/figures.js
+```
+
+`membersOfTheCourt` counts the sitting bench, not the whole roll. When someone
+joins or leaves, file a press release in the `Appointment` category too.
 
 To write up a further case, add an entry to the matching script rather than
 editing `cases.json` by hand. Each entry takes a `title`, `subtitle`, `status`,

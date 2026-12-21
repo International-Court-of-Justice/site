@@ -1,115 +1,189 @@
 [
   {
+    "name": "KamlaPBisessar",
+    "office": "President of the Court",
+    "solemnDeclaration": "4 February 2024",
+    "cohort": "current",
+    "photo": null,
+    "state": "Ireland",
+    "seniority": 1,
+    "order": 0
+  },
+  {
+    "name": "Solz_rahhh",
+    "office": "Vice-President of the Court",
+    "solemnDeclaration": "Date to be confirmed",
+    "cohort": "current",
+    "photo": null,
+    "order": 1,
+    "state": "Canada",
+    "seniority": 2
+  },
+  {
+    "name": "FerrariLegends",
+    "office": "Senior Judge",
+    "solemnDeclaration": "Prior to 2024",
+    "cohort": "current",
+    "photo": null,
+    "state": "International expertise",
+    "seniority": 3,
+    "order": 2
+  },
+  {
+    "name": "0dure",
+    "solemnDeclaration": "—",
+    "cohort": "current",
+    "photo": null,
+    "office": "Senior Judge",
+    "state": "United States",
+    "seniority": 4,
+    "order": 3
+  },
+  {
+    "name": "uneticaI",
+    "office": "Judge",
+    "solemnDeclaration": "Date to be confirmed",
+    "cohort": "current",
+    "photo": null,
+    "order": 4,
+    "state": "Denmark",
+    "seniority": 5
+  },
+  {
+    "name": "M_etrics",
+    "solemnDeclaration": "—",
+    "cohort": "current",
+    "photo": null,
+    "office": "Judge",
+    "state": "Antarctica",
+    "seniority": 6,
+    "order": 5
+  },
+  {
     "name": "Donnchadh McGrath",
     "office": "President",
     "solemnDeclaration": "Prior to 2024",
     "cohort": "prior",
-    "photo": null
+    "photo": null,
+    "order": 6,
+    "state": ""
   },
   {
     "name": "Dxavus",
     "office": "Vice-President",
     "solemnDeclaration": "Prior to 2024",
     "cohort": "prior",
-    "photo": null
-  },
-  {
-    "name": "FerrariLegends",
-    "office": "Member of the Court",
-    "solemnDeclaration": "Prior to 2024",
-    "cohort": "prior",
-    "photo": null
+    "photo": null,
+    "order": 7,
+    "state": ""
   },
   {
     "name": "FaisalAlKhalifa",
     "office": "Member of the Court",
     "solemnDeclaration": "3 February 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 8,
+    "state": ""
   },
   {
     "name": "FighterAce",
     "office": "Member of the Court",
     "solemnDeclaration": "3 February 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 9,
+    "state": ""
   },
   {
     "name": "proudjackpoop",
     "office": "Member of the Court; Registrar",
     "solemnDeclaration": "4 February 2024",
     "cohort": "2024",
-    "photo": null
-  },
-  {
-    "name": "KamlaPBisessar",
-    "office": "Member of the Court",
-    "solemnDeclaration": "4 February 2024",
-    "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 10,
+    "state": ""
   },
   {
     "name": "Alfkarl2020",
     "office": "Member of the Court",
     "solemnDeclaration": "4 February 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 11,
+    "state": ""
   },
   {
     "name": "Zeleron",
     "office": "Member of the Court",
     "solemnDeclaration": "24 June 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 12,
+    "state": ""
   },
   {
     "name": "ThomasHoraceShaw",
     "office": "Member of the Court",
     "solemnDeclaration": "21 July 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 13,
+    "state": ""
   },
   {
     "name": "Bright_Ideas1",
     "office": "Member of the Court",
     "solemnDeclaration": "22 December 2024",
     "cohort": "2024",
-    "photo": null
+    "photo": null,
+    "order": 14,
+    "state": ""
   },
   {
     "name": "b_loggins",
     "office": "Member of the Court",
     "solemnDeclaration": "1 March 2025",
     "cohort": "2025",
-    "photo": null
+    "photo": null,
+    "order": 15,
+    "state": ""
   },
   {
     "name": "AlanHalvorsen",
     "office": "Member of the Court",
     "solemnDeclaration": "3 March 2025",
     "cohort": "2025",
-    "photo": null
+    "photo": null,
+    "order": 16,
+    "state": ""
   },
   {
     "name": "twentynineclock",
     "office": "Member of the Court",
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
-    "photo": null
+    "photo": null,
+    "order": 17,
+    "state": ""
   },
   {
     "name": "BobJHawke",
     "office": "Member of the Court",
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
-    "photo": null
+    "photo": null,
+    "order": 18,
+    "state": ""
   },
   {
     "name": "CharlzZV",
     "office": "Member of the Court",
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
-    "photo": null
+    "photo": null,
+    "order": 19,
+    "state": ""
   },
   {
     "name": "ethan",
@@ -117,30 +191,7 @@
     "solemnDeclaration": "Date to be confirmed",
     "cohort": "2026",
     "photo": null,
-    "order": 17
-  },
-  {
-    "name": "Solz_rahhh",
-    "office": "Member of the Court",
-    "solemnDeclaration": "Date to be confirmed",
-    "cohort": "2026",
-    "photo": null,
-    "order": 19
-  },
-  {
-    "name": "unetical",
-    "office": "Member of the Court",
-    "solemnDeclaration": "Date to be confirmed",
-    "cohort": "2026",
-    "photo": null,
-    "order": 21
-  },
-  {
-    "name": "KamlaPBisessar",
-    "office": "President",
-    "solemnDeclaration": "Date to be confirmed",
-    "cohort": "2026",
-    "photo": null,
-    "order": 20
+    "order": 20,
+    "state": ""
   }
 ]

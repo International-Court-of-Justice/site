@@ -2,19 +2,25 @@
   {
     "office": "President of the Court",
     "holder": "KamlaPBisessar",
-    "note": "",
+    "note": "Ireland",
     "order": 1
   },
   {
-    "office": "Vice-President",
+    "office": "Vice-President of the Court",
     "holder": "Solz_rahhh",
-    "note": "",
+    "note": "Canada",
     "order": 2
   },
   {
     "office": "Registrar",
     "holder": "Neutinthem",
-    "note": ".",
+    "note": "",
     "order": 3
+  },
+  {
+    "office": "Deputy Registrar",
+    "holder": "Vacant",
+    "note": "See Press Release 2026/5",
+    "order": 4
   }
 ]

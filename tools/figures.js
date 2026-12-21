@@ -26,7 +26,7 @@ const figures = {
   casesPending: cases.filter(c => c.status === 'Pending').length,
   writtenRecords: written,
   documentsOnFile: documents,
-  membersOfTheCourt: members.length,
+  membersOfTheCourt: members.filter(m => m.cohort === 'current').length || members.length,
   pressReleases: press.length,
   yearbooksPublished: publications.length,
   yearsOfRecord: years.length ? `${Math.min(...years)}\u2013${Math.max(...years)}` : null

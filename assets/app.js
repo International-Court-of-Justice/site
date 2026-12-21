@@ -120,6 +120,7 @@ function renderMembers(f) {
     <td>${m.photo ? `<img class="ph" src="${esc(m.photo)}" alt="">` : '<span class="ph"></span>'}</td>
     <td class="nm">${esc(m.name)}</td>
     <td class="rl">${esc(m.office)}</td>
+    <td>${esc(m.state || '')}</td>
     <td class="num">${esc(m.solemnDeclaration)}</td>
   </tr>`).join('');
 }
@@ -137,7 +138,7 @@ function renderStatic() {
   $('s-cases').textContent = DATA.cases.length;
   $('s-decisions').textContent = f.yearsOfRecord || '—';
   $('s-members').textContent = f.documentsOnFile != null ? f.documentsOnFile : '—';
-  $('s-pending').textContent = DATA.members.length;
+  $('s-pending').textContent = f.membersOfTheCourt != null ? f.membersOfTheCourt : DATA.members.length;
   $('s-latest').textContent = (DATA.press.find(p => p.category === 'Decision') || {}).date || '—';
 
   // ---- court page
@@ -425,9 +426,10 @@ function renderAll() {
     ...pyears.map(y => ({ v: y, l: y }))
   ], renderPress, 'all');
   chips('bench-filters', [
+    { v: 'current', l: t('court.present', LANG) },
     { v: 'all', l: t('court.members', LANG) }, { v: 'prior', l: 'Prior to 2024' },
     { v: '2024', l: '2024' }, { v: '2025', l: '2025' }
-  ], renderMembers, 'all');
+  ], renderMembers, 'current');
 }
 
 function failed(err) {
