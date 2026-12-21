@@ -4,7 +4,7 @@
     "office": "President of the Court",
     "solemnDeclaration": "4 February 2024",
     "cohort": "current",
-    "photo": null,
+    "photo": "assets/judges/kamlapbisessar.png",
     "state": "Ireland",
     "seniority": 1,
     "order": 0,
@@ -58,12 +58,18 @@
     "name": "M_etrics",
     "solemnDeclaration": "19 December 2026",
     "cohort": "current",
-    "photo": null,
+    "photo": "assets/judges/m-etrics.png",
     "office": "Judge",
     "state": "Antarctica",
     "seniority": 6,
     "order": 5,
-    "standing": "current"
+    "standing": "current",
+    "bio": [
+      "The nomination of M_etrics to the International Court of Justice was put to the joint session of the General Assembly and the Security Council on Saturday 19 December 2026 and passed. He took his seat as a Judge of the Court the same day, sitting for Antarctica.",
+      "M_etrics practised for some years as defence counsel under the firm name Michael & Roberts, and appeared before this Court on a number of occasions prior to his appointment. He was counsel in Kingdom of Antarctica v. United Nations (2026/5), decided in the applicant's favour on 3 July 2026. His practice continued in the Criminal Court where he represented the defence in United Nations v. obvelt (2026/16), which was decided in the applicant's favour through withdrawal.",
+      "He also served as the Under Secretary General of Legal Affairs for the United Nations during 2023 and saw huge reforms to the Court and revived it's inactivity and established a new era of judicial excellence. More recently, he has reformed the Treaty system in a Convention on the Law of Treaties and has been a key figure in the development of International Law.",
+      "M_etrics has represented the Kingdom of Antarctica and the French Republic in diplomatic and legislative affairs, and has held a number of Antarctic diplomatic posts. He served as Secretary of State for Justice in France before his appointment as Ireland's Minister of Justice in November 2026, an office he has since resigned to hold alongside his seat on this Court."
+    ]
   },
   {
     "name": "Gshock",

@@ -17,10 +17,11 @@ const target = process.argv[2] || 'data/members.json';
 const members = JSON.parse(fs.readFileSync(target, 'utf8'));
 
 const BIOS = {
-  // 'M_etrics': [
-  //   'First paragraph.',
-  //   'Second paragraph.'
-  // ],
+  'M_etrics': [
+    'The nomination of M_etrics to the International Court of Justice was put to the joint session of the General Assembly and the Security Council on Saturday 19 December 2026 and passed. He took his seat as a Judge of the Court the same day, sitting for Antarctica.',
+    'M_etrics practised for some years as defence counsel under the firm name Michael & Roberts, and appeared before this Court on a number of occasions prior to his appointment. He was counsel in Kingdom of Antarctica v. United Nations (2026/5), decided in the applicant\'s favour on 3 July 2026, and in Russian Federation v. Hashemite Kingdom of Jordan (2026/9), which the applicant withdrew on 29 July 2026 after the Court warned against private approaches to Justices. His practice continued alongside the nomination proceedings: he represented the defence in United Nations v. obvelt (2026/16), and appeared for the United Nations in Russian Federation v. United Nations (2026/17) after the Organization\'s agent gave notice of his resignation mid-proceedings. He withdrew from an ongoing High Court treason defence on 9 December 2026 as his own appointment to the Bench proceeded.',
+    'M_etrics has represented the Kingdom of Antarctica and the French Republic in diplomatic and legislative affairs, and has held a number of Antarctic diplomatic posts. He served as Secretary of State for Justice before his appointment as Ireland\'s Minister of Justice in November 2026, an office he continues to hold alongside his seat on this Court.'
+  ],
 };
 
 let n = 0;
