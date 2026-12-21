@@ -7,75 +7,231 @@
     "photo": null,
     "state": "Ireland",
     "seniority": 1,
-    "order": 0
+    "order": 0,
+    "standing": "current"
   },
   {
     "name": "Solz_rahhh",
     "office": "Vice-President of the Court",
-    "solemnDeclaration": "Date to be confirmed",
+    "solemnDeclaration": "17 October 2026",
     "cohort": "current",
     "photo": null,
     "order": 1,
     "state": "Canada",
-    "seniority": 2
+    "seniority": 2,
+    "standing": "current"
   },
   {
     "name": "FerrariLegends",
     "office": "Senior Judge",
-    "solemnDeclaration": "Prior to 2024",
+    "solemnDeclaration": "23 July 2022",
     "cohort": "current",
     "photo": null,
     "state": "International expertise",
     "seniority": 3,
-    "order": 2
+    "order": 2,
+    "standing": "current"
   },
   {
     "name": "0dure",
-    "solemnDeclaration": "—",
+    "solemnDeclaration": "24 May 2026",
     "cohort": "current",
     "photo": null,
     "office": "Senior Judge",
     "state": "United States",
     "seniority": 4,
-    "order": 3
+    "order": 3,
+    "standing": "current"
   },
   {
     "name": "uneticaI",
     "office": "Judge",
-    "solemnDeclaration": "Date to be confirmed",
+    "solemnDeclaration": "17 October 2026",
     "cohort": "current",
     "photo": null,
     "order": 4,
     "state": "Denmark",
-    "seniority": 5
+    "seniority": 5,
+    "standing": "current"
   },
   {
     "name": "M_etrics",
-    "solemnDeclaration": "—",
+    "solemnDeclaration": "19 December 2026",
     "cohort": "current",
     "photo": null,
     "office": "Judge",
     "state": "Antarctica",
     "seniority": 6,
-    "order": 5
+    "order": 5,
+    "standing": "current"
   },
   {
-    "name": "Donnchadh McGrath",
-    "office": "President",
-    "solemnDeclaration": "Prior to 2024",
+    "name": "Gshock",
     "cohort": "prior",
     "photo": null,
+    "office": "President of the Court",
+    "solemnDeclaration": "Not recorded",
+    "termEnd": "July 2022",
+    "note": "President of the Court in 2021 and 2022. On the record to 22 July 2022.",
+    "standing": "former",
     "order": 6,
     "state": ""
   },
   {
-    "name": "Dxavus",
-    "office": "Vice-President",
-    "solemnDeclaration": "Prior to 2024",
+    "name": "alfiejed1",
     "cohort": "prior",
     "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "28 August 2021",
+    "termEnd": "April 2023",
+    "note": "Appointed to the Criminal Court on 28 August 2021 per the Registry’s term register. Last sat in April 2023.",
+    "standing": "former",
     "order": 7,
     "state": ""
+  },
+  {
+    "name": "GeorgeVanMierlo",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "Prior to July 2022",
+    "termEnd": "27 March 2023",
+    "note": "Resigned. Retained under the Court Removal of March 2023 but resigned the following day.",
+    "standing": "former",
+    "order": 8,
+    "state": ""
+  },
+  {
+    "name": "B_arontek",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "Prior to July 2022",
+    "termEnd": "Not recorded",
+    "note": "On the record from 2020. Sat on the bench through the April 2023 restructure.",
+    "standing": "former",
+    "order": 9,
+    "state": ""
+  },
+  {
+    "name": "Donnchadh McGrath",
+    "office": "President of the Court",
+    "solemnDeclaration": "24 July 2022",
+    "cohort": "prior",
+    "photo": null,
+    "order": 10,
+    "state": "Ireland",
+    "termEnd": "June 2026",
+    "note": "President from July 2023. Left the bench in 2026.",
+    "standing": "former"
+  },
+  {
+    "name": "Dxavus",
+    "office": "Vice-President of the Court",
+    "solemnDeclaration": "24 July 2022",
+    "cohort": "prior",
+    "photo": null,
+    "order": 11,
+    "state": "Russia",
+    "termEnd": "2026",
+    "note": "Vice-President in 2023. Re-confirmed by the General Assembly on 9 April 2023. On the record to March 2026.",
+    "standing": "former"
+  },
+  {
+    "name": "generalvicenteg",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Interim President of the Court",
+    "state": "Spain",
+    "solemnDeclaration": "24 July 2022",
+    "termEnd": "28 March 2023",
+    "note": "Interim President to March 2023. Resigned; also named in the Court Removal of March 2023.",
+    "standing": "former",
+    "order": 12
+  },
+  {
+    "name": "WilliamBlackwood",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "25 July 2022",
+    "termEnd": "2023",
+    "note": "Did not answer the availability check of 1 February 2023, and there is no later record of service.",
+    "standing": "former",
+    "order": 13,
+    "state": ""
+  },
+  {
+    "name": "proudjackpoop",
+    "office": "Member of the Court; Registrar",
+    "solemnDeclaration": "26 July 2022",
+    "cohort": "2024",
+    "photo": null,
+    "order": 14,
+    "state": "",
+    "termEnd": "Serving",
+    "note": "Removed by the Court Removal of March 2023; returned on 4 February 2024 and again on 28 July 2026.",
+    "standing": "former"
+  },
+  {
+    "name": "KevinJAlbert",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "27 July 2022",
+    "termEnd": "1 April 2023",
+    "note": "Removed by the Court Removal of March 2023. Sat as Routledge.",
+    "standing": "former",
+    "order": 15,
+    "state": ""
+  },
+  {
+    "name": "TheDutch16",
+    "cohort": "prior",
+    "photo": null,
+    "office": "President of the Court",
+    "state": "Netherlands",
+    "solemnDeclaration": "11 April 2023",
+    "termEnd": "2024",
+    "note": "Elected President on 11 April 2023, the day of his declaration, and held the office until July 2023. On the record to April 2024.",
+    "standing": "former",
+    "order": 16
+  },
+  {
+    "name": "JamesMontagu",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "solemnDeclaration": "15 April 2023",
+    "termEnd": "2024",
+    "note": "On the record to July 2024.",
+    "standing": "former",
+    "order": 17,
+    "state": ""
+  },
+  {
+    "name": "AlanHalvorsen",
+    "office": "Member of the Court",
+    "solemnDeclaration": "25 September 2023",
+    "cohort": "2025",
+    "photo": null,
+    "order": 18,
+    "state": "Sweden",
+    "termEnd": "Serving",
+    "note": "Resigned on 4 January 2024 and returned on a fresh declaration of 3 March 2025.",
+    "standing": "former"
+  },
+  {
+    "name": "KarlBernadotte",
+    "cohort": "prior",
+    "photo": null,
+    "office": "Member of the Court",
+    "state": "Netherlands",
+    "solemnDeclaration": "26 October 2023",
+    "termEnd": "10 January 2024",
+    "note": "Resigned on becoming Prime Minister of the Netherlands.",
+    "standing": "former",
+    "order": 19
   },
   {
     "name": "FaisalAlKhalifa",
@@ -83,8 +239,9 @@
     "solemnDeclaration": "3 February 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 8,
-    "state": ""
+    "order": 20,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "FighterAce",
@@ -92,17 +249,9 @@
     "solemnDeclaration": "3 February 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 9,
-    "state": ""
-  },
-  {
-    "name": "proudjackpoop",
-    "office": "Member of the Court; Registrar",
-    "solemnDeclaration": "4 February 2024",
-    "cohort": "2024",
-    "photo": null,
-    "order": 10,
-    "state": ""
+    "order": 21,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "Alfkarl2020",
@@ -110,17 +259,19 @@
     "solemnDeclaration": "4 February 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 11,
-    "state": ""
+    "order": 22,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "Zeleron",
     "office": "Member of the Court",
-    "solemnDeclaration": "24 June 2024",
+    "solemnDeclaration": "23 June 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 12,
-    "state": ""
+    "order": 23,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "ThomasHoraceShaw",
@@ -128,8 +279,9 @@
     "solemnDeclaration": "21 July 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 13,
-    "state": ""
+    "order": 24,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "Bright_Ideas1",
@@ -137,8 +289,9 @@
     "solemnDeclaration": "22 December 2024",
     "cohort": "2024",
     "photo": null,
-    "order": 14,
-    "state": ""
+    "order": 25,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "b_loggins",
@@ -146,17 +299,10 @@
     "solemnDeclaration": "1 March 2025",
     "cohort": "2025",
     "photo": null,
-    "order": 15,
-    "state": ""
-  },
-  {
-    "name": "AlanHalvorsen",
-    "office": "Member of the Court",
-    "solemnDeclaration": "3 March 2025",
-    "cohort": "2025",
-    "photo": null,
-    "order": 16,
-    "state": ""
+    "order": 26,
+    "state": "",
+    "note": "Sat as SergeiSkoropadski.",
+    "standing": "former"
   },
   {
     "name": "twentynineclock",
@@ -164,17 +310,21 @@
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
     "photo": null,
-    "order": 17,
-    "state": ""
+    "order": 27,
+    "state": "",
+    "standing": "former"
   },
   {
     "name": "BobJHawke",
-    "office": "Member of the Court",
+    "office": "President of the Court",
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
     "photo": null,
-    "order": 18,
-    "state": ""
+    "order": 28,
+    "state": "",
+    "termEnd": "29 November 2026",
+    "note": "Retired from the presidency and from the bench. See Press Release 2026/3.",
+    "standing": "former"
   },
   {
     "name": "CharlzZV",
@@ -182,16 +332,8 @@
     "solemnDeclaration": "4 May 2025",
     "cohort": "2025",
     "photo": null,
-    "order": 19,
-    "state": ""
-  },
-  {
-    "name": "ethan",
-    "office": "Member of the Court",
-    "solemnDeclaration": "Date to be confirmed",
-    "cohort": "2026",
-    "photo": null,
-    "order": 20,
-    "state": ""
+    "order": 29,
+    "state": "",
+    "standing": "former"
   }
 ]

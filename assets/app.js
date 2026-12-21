@@ -114,15 +114,23 @@ const showPressList = () => { $('prdetail').hidden = true; $('presslistwrap').hi
 
 /* ------------------------------------------------------------------ other */
 
+/** "24 July 2022 – 28 March 2023", or "– present" for a Member still sitting. */
+const termOf = m => m.termEnd && m.termEnd !== 'Serving'
+  ? `${m.solemnDeclaration} &ndash; ${m.termEnd}`
+  : m.solemnDeclaration;
+
 function renderMembers(f) {
-  const l = f === 'all' ? DATA.members : DATA.members.filter(m => m.cohort === f);
+  const l = f === 'all' ? DATA.members
+    : f === 'current' || f === 'former' ? DATA.members.filter(m => m.standing === f)
+    : DATA.members.filter(m => m.cohort === f);
   $('bench').innerHTML = l.map(m => `<tr>
     <td>${m.photo ? `<img class="ph" src="${esc(m.photo)}" alt="">` : '<span class="ph"></span>'}</td>
     <td class="nm">${esc(m.name)}</td>
     <td class="rl">${esc(m.office)}</td>
     <td>${esc(m.state || '')}</td>
-    <td class="num">${esc(m.solemnDeclaration)}</td>
-  </tr>`).join('');
+    <td class="num">${termOf(m)}</td>
+    <td class="mnote">${esc(m.note || '')}</td>
+  </tr>`).join('') || `<div class="empty">No matching members.</div>`;
 }
 
 function figuresHTML() {
@@ -429,8 +437,9 @@ function renderAll() {
   ], renderPress, 'all');
   chips('bench-filters', [
     { v: 'current', l: t('court.present', LANG) },
-    { v: 'all', l: t('court.members', LANG) }, { v: 'prior', l: 'Prior to 2024' },
-    { v: '2024', l: '2024' }, { v: '2025', l: '2025' }
+    { v: 'all', l: t('court.members', LANG) },
+    { v: 'former', l: t('court.former', LANG) },
+    { v: 'prior', l: 'Prior to 2024' }, { v: '2024', l: '2024' }, { v: '2025', l: '2025' }
   ], renderMembers, 'current');
 }
 

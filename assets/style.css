@@ -313,6 +313,7 @@ mark{background:#FFEFA0;color:inherit;padding:0 1px}
   .search{display:none}
   .strip .wrap>div{border-right:0;padding-right:0;margin-right:0;padding-block:.3rem;width:50%}
 }
+table.members td.mnote{font-size:12.5px;color:var(--ink-2);line-height:1.45}
 @media (max-width:560px){
   /* The wordmark is set in one unbreakable line; below this width it has to
      give, or it alone sets a floor the viewport cannot meet. */

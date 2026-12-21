@@ -114,7 +114,11 @@ const folders = fs.readdirSync(EXPORTS).filter(f =>
 const found = [];
 for (const folder of folders) {
   const folderYear = Number((folder.match(/(\d{4})$/) || [])[1]) || null;
-  for (const file of fs.readdirSync(path.join(EXPORTS, folder)).filter(f => f.endsWith('.txt'))) {
+  // Never import a deliberation or administrative channel, wherever it is
+  // filed. These hold the Court's private discussions and are not published.
+  const PRIVATE = /chamber|deliberat|voting|oath|staff|internal/i;
+  for (const file of fs.readdirSync(path.join(EXPORTS, folder))
+    .filter(f => f.endsWith('.txt') && !PRIVATE.test(f))) {
     const p = parse(path.join(EXPORTS, folder, file));
     if (!p.dates.length) continue;
     const first = p.dates[0], last = p.dates[p.dates.length - 1];
