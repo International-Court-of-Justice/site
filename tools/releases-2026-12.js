@@ -12,14 +12,25 @@ const NOTICE = '2026/6';   // cited by the 2019 and 2020 List entries
 
 const RELEASES = [
   {
+    number: '2026/8',
+    date: '21 December 2026',
+    category: 'Decision',
+    caseNumber: '2026/15',
+    title: 'The Court advises on the powers of the Secretary-General under Article 14 of the Charter',
+    body: [
+      'Advisory Opinion in the Request for an Advisory Opinion of the Kingdom of Spain, delivered on 14 November 2026 by the entire Court.',
+      'The Kingdom of Spain asked whether Article 14(III) of the Charter, under which a matter is brought to the attention of the Security Council, is the exclusive mechanism open to the Secretary-General where he holds a view on an international tension, so that acting outside it exceeds the office. Against a strict literal reading the petitioner invoked the reasoning of the Reparation for Injuries opinion of 1949, under which the Organisation and its organs hold the powers necessarily implied as essential to the performance of their duties.',
+      'The opinion is on file with the Registry. The Organisation has since reformed the Charter in this respect.'
+    ].join('\n\n')
+  },
+  {
     number: '2026/7',
     date: '21 December 2026',
     category: 'Appointment',
     title: 'M_etrics takes his seat as a Judge of the Court',
     body: [
       'The nomination of M_etrics to the International Court of Justice was put to the joint session of the General Assembly and the Security Council on Saturday 19 December 2026 and passed. He has taken his seat as a Judge of the Court.',
-      'The Court is now composed of President KamlaPBisessar of Ireland, Vice-President Solz_rahhh of Canada, Senior Judge FerrariLegends, Senior Judge 0dure of the United States, Judge uneticaI of Denmark and Judge M_etrics of Antarctica.',
-      'The Registry records that the new Judge has appeared before this Court as counsel, most recently for the United Nations in Russian Federation v. United Nations, and will recuse himself from any matter in which he has acted.'
+      'The Court is now composed of President KamlaPBisessar of Ireland, Vice-President Solz_rahhh of Canada, Senior Judge FerrariLegends, Senior Judge 0dure of the United States, Judge uneticaI of Denmark and Judge M_etrics of Antarctica.'
     ].join('\n\n')
   },
   {

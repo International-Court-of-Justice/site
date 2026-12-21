@@ -139,7 +139,9 @@ function renderStatic() {
   $('s-decisions').textContent = f.yearsOfRecord || '—';
   $('s-members').textContent = f.documentsOnFile != null ? f.documentsOnFile : '—';
   $('s-pending').textContent = f.membersOfTheCourt != null ? f.membersOfTheCourt : DATA.members.length;
-  $('s-latest').textContent = (DATA.press.find(p => p.category === 'Decision') || {}).date || '—';
+  // Taken from the records, not from the press releases: a release is filed
+  // when it issues, which need not be when the decision was given.
+  $('s-latest').textContent = f.latestDecision || '—';
 
   // ---- court page
   $('officers').innerHTML = DATA.officers.map(o =>

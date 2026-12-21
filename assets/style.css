@@ -150,7 +150,9 @@ table.data .num{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(-
 table.data .cite{font-style:italic}
 table.data a{text-decoration:none}
 table.data a:hover{text-decoration:underline}
-.tablewrap{overflow-x:auto;border:1px solid var(--line)}
+/* min-width:0 so a wide table scrolls inside the wrap instead of stretching
+   its grid or flex parent and pushing the whole page sideways. */
+.tablewrap{overflow-x:auto;min-width:0;max-width:100%;border:1px solid var(--line)}
 table.data td.instname{width:300px;font-weight:500;background:var(--alt)}
 table.data td.instname a{text-decoration:underline}
 .tag{display:inline-block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:.05rem .32rem;border:1px solid var(--line-2);color:var(--muted);white-space:nowrap}
@@ -302,12 +304,23 @@ mark{background:#FFEFA0;color:inherit;padding:0 1px}
   .layout.rev{grid-template-columns:minmax(0,1fr) 225px;gap:1.4rem}
 }
 @media (max-width:900px){
-  .layout,.layout.rev,.cols3{grid-template-columns:1fr;gap:1.4rem}
+  /* minmax(0,1fr), not 1fr: a bare 1fr track keeps min-width:auto and a wide
+     child (the side rail, a long table) pushes the page past the viewport. */
+  .layout,.layout.rev,.cols3{grid-template-columns:minmax(0,1fr);gap:1.4rem}
   .newsitem,.pr{grid-template-columns:1fr;gap:.2rem}
   .case>summary{grid-template-columns:minmax(0,1fr) auto}
   .case .gl{grid-column:1/-1}
   .search{display:none}
   .strip .wrap>div{border-right:0;padding-right:0;margin-right:0;padding-block:.3rem;width:50%}
+}
+@media (max-width:560px){
+  /* The wordmark is set in one unbreakable line; below this width it has to
+     give, or it alone sets a floor the viewport cannot meet. */
+  .word{flex:0 1 auto}
+  .word .name{font-size:19px}
+  .word .org{letter-spacing:.12em}
+  table.data td.instname{width:auto;min-width:160px}
+  table.members th:nth-child(4),table.members td:nth-child(4){display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{

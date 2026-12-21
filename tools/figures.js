@@ -19,6 +19,26 @@ const documents = cases.reduce((n, c) => n + (c.documents || []).length, 0);
 // every such record carries a Themes line.
 const written = cases.filter(c => c.record && c.record.Themes).length;
 
+// The most recent judgment or opinion, taken from the records themselves
+// rather than from the press releases, which are filed when they are issued.
+function latestDecision(rows) {
+  let best = null;
+  for (const c of rows) {
+    const line = c.record && c.record.Decisions;
+    if (!line) continue;
+    // Only a judgment, opinion or order counts. A case closed as moot,
+    // withdrawn or discontinued carries a date but no decision.
+    for (const part of String(line).split(';')) {
+      if (!/judgment|opinion|order/i.test(part)) continue;
+      for (const m of part.matchAll(/\b(\d{1,2}) ([A-Z][a-z]+) (\d{4})\b/g)) {
+        const t = Date.parse(`${m[1]} ${m[2]} ${m[3]}`);
+        if (!Number.isNaN(t) && (!best || t > best.t)) best = { t, s: `${m[1]} ${m[2]} ${m[3]}` };
+      }
+    }
+  }
+  return best ? best.s : null;
+}
+
 const figures = {
   casesOnTheList: cases.length,
   contentiousCases: cases.filter(c => c.type === 'contentious').length,
@@ -26,6 +46,7 @@ const figures = {
   casesPending: cases.filter(c => c.status === 'Pending').length,
   writtenRecords: written,
   documentsOnFile: documents,
+  latestDecision: latestDecision(cases),
   membersOfTheCourt: members.filter(m => m.cohort === 'current').length || members.length,
   pressReleases: press.length,
   yearbooksPublished: publications.length,

@@ -36,6 +36,10 @@ export const STRINGS = {
   'fig.judgments':      { en: 'Judgments', fr: 'Arrêts' },
   'fig.advisoryOpinions': { en: 'Advisory opinions', fr: 'Avis consultatifs' },
   'fig.orders':         { en: 'Orders', fr: 'Ordonnances' },
+  'fig.casesPending':     { en: 'Cases pending', fr: 'Affaires pendantes' },
+  'fig.latestDecision':   { en: 'Latest decision', fr: 'Dernière décision' },
+  'fig.writtenRecords':   { en: 'Written records', fr: 'Comptes rendus rédigés' },
+  'fig.pressReleases':    { en: 'Press releases', fr: 'Communiqués de presse' },
   'fig.membersOfTheCourt': { en: 'Members of the Court', fr: 'Membres de la Cour' },
   'fig.yearbooksPublished': { en: 'Yearbooks published', fr: 'Annuaires publiés' },
 
