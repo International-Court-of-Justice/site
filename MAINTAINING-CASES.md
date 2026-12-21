@@ -215,6 +215,26 @@ node tools/import-archive.js "<exports>/United Nations Department of Legal Affai
 node tools/validate.js
 ```
 
+### Re-applying the written summaries
+
+The written records for 2022, 2024, 2025 and 2026 are held in two scripts, keyed
+by the channel each case came from. Run them after any re-import to put the
+summaries back, then regenerate the figures:
+
+```sh
+node tools/summaries-2022-2025.js data/cases.json
+node tools/summaries-2026.js data/cases.json
+node tools/figures.js
+node tools/validate.js
+```
+
+To write up a further case, add an entry to the matching script rather than
+editing `cases.json` by hand. Each entry takes a `title`, `subtitle`, `status`,
+an optional `type`, a `record` object of label/value pairs, a `latest`
+paragraph, and a `docs` list; an empty `docs` list leaves the imported
+documents in place. The 2023 volume is curated directly in `cases.json` and is
+not touched by either script.
+
 ---
 
 ## 6. Things the validator will stop

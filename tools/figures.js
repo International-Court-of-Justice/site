@@ -15,7 +15,9 @@ const press = read('press-releases.json');
 
 const years = cases.map(c => c.year).filter(Number.isFinite);
 const documents = cases.reduce((n, c) => n + (c.documents || []).length, 0);
-const written = cases.filter(c => !/has not yet been prepared/.test(c.latestDevelopment || '')).length;
+// A case counts as written up once a curated record has been prepared for it;
+// every such record carries a Themes line.
+const written = cases.filter(c => c.record && c.record.Themes).length;
 
 const figures = {
   casesOnTheList: cases.length,

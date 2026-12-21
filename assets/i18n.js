@@ -110,6 +110,7 @@ export const STRINGS = {
   'cases.latest':       { en: 'Latest development', fr: 'Dernier développement' },
   'cases.documents':    { en: 'Documents', fr: 'Documents' },
   'cases.copylink':     { en: 'Copy link to this case', fr: 'Copier le lien de l’affaire' },
+  'press.copylink':     { en: 'Copy link to this release', fr: 'Copier le lien du communiqué' },
   'cases.copied':       { en: 'Link copied', fr: 'Lien copié' },
 
   'press.title':        { en: 'Press Releases', fr: 'Communiqués de presse' },

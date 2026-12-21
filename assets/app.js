@@ -73,12 +73,15 @@ function renderCases(f) {
 
 /* ------------------------------------------------------------------ press */
 
+/** A release body is one or more paragraphs, separated by a blank line. */
+const prParas = body => String(body || '').split(/\n{2,}/).map(s => s.trim()).filter(Boolean);
+
 function pressRow(p) {
   return `<article class="pr">
     <div class="line1"><b>${esc(p.date)}</b>${esc(t('press.no', LANG))} ${esc(p.number)}<br>${esc(p.category)}</div>
     <div>
       <h3><a href="#${esc(prAnchor(p))}">${esc(p.title)}</a></h3>
-      <p>${esc(p.body)}</p>
+      <p>${esc(prParas(p.body)[0] || '')}</p>
     </div>
   </article>`;
 }
@@ -97,11 +100,11 @@ function showPressItem(anchor) {
   $('prdetail').innerHTML = `
     <div class="pr-meta"><b>${esc(t('press.no', LANG))} ${esc(p.number)}</b> &nbsp;&middot;&nbsp; ${esc(p.date)} &nbsp;&middot;&nbsp; ${esc(p.category)}</div>
     <h1>${esc(p.title)}</h1>
-    <div class="pr-body"><p>${esc(p.body)}</p></div>
+    <div class="pr-body">${prParas(p.body).map(s => `<p>${esc(s)}</p>`).join('')}</div>
     ${rel ? `<p class="caselink"><a href="#${esc(caseAnchor(rel))}">${esc(t('press.related', LANG))}: ${esc(rel.number)} &mdash; ${esc(rel.title)}</a></p>` : ''}
     <div class="pr-actions">
       <a class="backlink" href="#press">&lsaquo; ${esc(t('press.back', LANG))}</a>
-      <button class="copylink" data-anchor="${esc(anchor)}">${esc(t('cases.copylink', LANG))}</button>
+      <button class="copylink" data-anchor="${esc(anchor)}">${esc(t('press.copylink', LANG))}</button>
     </div>`;
   $('presslistwrap').hidden = true;
   $('prdetail').hidden = false;
