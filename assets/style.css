@@ -159,6 +159,7 @@ table.data td.instname a{text-decoration:underline}
 .tag.decided{border-color:var(--ok);color:var(--ok)}
 .tag.pending{border-color:var(--warn);color:var(--warn)}
 .tag.adv{border-color:var(--blue);color:var(--blue-dk)}
+.tag.warn{border-color:var(--warn);color:var(--warn)}
 
 /* ---------- news ---------- */
 .news{border-top:2px solid var(--blue)}
@@ -354,3 +355,12 @@ stroke-opacity=".35" stroke-width="1.5"><circle cx="12" cy="9" r="3.4"/>\
   .langbar,.nav,.subnav,.strip,.search,.foot,.footbar,.filters{display:none!important}
   a{color:#000;text-decoration:none}
 }
+
+/* --- statements and letters -------------------------------------------- */
+.pr h3 .tag{margin-left:.35rem;vertical-align:.1em}
+.prfull .stnote{margin:0 0 1rem}
+.prfull .stimg{margin:1rem 0 .4rem}
+.prfull .stimg img{display:block;max-width:100%;height:auto;border:1px solid var(--line)}
+.prfull .stpdf{display:block;width:100%;height:80vh;min-height:520px;border:1px solid var(--line);margin:1rem 0 .4rem}
+.prfull .sig{margin:1.4rem 0 .2rem;padding-top:.6rem;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.prfull .sig b{font-family:var(--cond);font-size:15px;color:var(--navy)}

@@ -8,7 +8,9 @@ const at = f => path.join(DIR, f);
 const ENUMS = {
   caseType: ['contentious', 'advisory', 'closed'],
   caseStatus: ['Decided', 'Pending', 'Withdrawn', 'Declined', 'Closed'],
-  prCategory: ['Decision', 'Court', 'Registry', 'Legislation', 'Appointment']
+  prCategory: ['Decision', 'Court', 'Registry', 'Legislation', 'Appointment'],
+  stKind: ['Statement', 'Letter'],
+  stStatus: ['Official', 'Unofficial']
 };
 
 const errors = [];
@@ -61,6 +63,25 @@ if (press) {
   });
 }
 
+const statements = read('statements.json');
+if (statements) {
+  requireFields('statements.json', statements, ['number', 'date', 'kind', 'status', 'title', 'signatory']);
+  const seen = new Set();
+  statements.forEach((x, i) => {
+    if (seen.has(x.number)) fail('statements.json', i, `duplicate number "${x.number}"`);
+    seen.add(x.number);
+    if (x.kind && !ENUMS.stKind.includes(x.kind)) fail('statements.json', i, `kind "${x.kind}" is not one of ${ENUMS.stKind.join(', ')}`);
+    if (x.status && !ENUMS.stStatus.includes(x.status)) fail('statements.json', i, `status "${x.status}" is not one of ${ENUMS.stStatus.join(', ')}`);
+    if (x.caseNumber && cases && !cases.some(c => c.number === x.caseNumber)) fail('statements.json', i, `caseNumber "${x.caseNumber}" matches no case`);
+    if (!x.body && !x.file) fail('statements.json', i, 'needs a "body" or an uploaded "file"');
+    if (x.file) {
+      if (!/\.(png|jpe?g|webp|pdf)$/i.test(x.file)) fail('statements.json', i, '"file" must be .png, .jpg, .webp or .pdf');
+      else if (!fs.existsSync(path.join(__dirname, '..', x.file))) fail('statements.json', i, `file "${x.file}" not found`);
+    }
+    if (x.url && !/^https?:\/\//.test(x.url)) fail('statements.json', i, '"url" needs a full http(s) address');
+  });
+}
+
 const members = read('members.json');
 if (members) {
   requireFields('members.json', members, ['name', 'office']);
@@ -95,6 +116,7 @@ if (errors.length) {
 const counts = [
   cases && `${cases.length} cases`,
   press && `${press.length} press releases`,
+  statements && `${statements.length} statements`,
   members && `${members.length} members`,
   officers && `${officers.length} officers`,
   pubs && `${pubs.length} publications`

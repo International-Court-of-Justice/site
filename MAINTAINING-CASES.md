@@ -345,3 +345,38 @@ Two or three paragraphs: what the Member did before the Court, what they
 practise, and anything the Court should record. Third person, in the Court's
 register, and nothing the Member has not said of themselves. The script prints
 which sitting Members still have no biography.
+
+## 9. Statements and letters
+
+Letters and statements from the Court, its officers or its Members sit on the
+**Statements** tab, kept in `data/statements.json`, newest first. Each entry:
+
+```json
+{
+  "number": "2026/2",
+  "date": "14 January 2027",
+  "kind": "Letter",
+  "status": "Official",
+  "title": "Letter of the President to the Secretary-General",
+  "signatory": "President KamlaPBisessar",
+  "signatoryTitle": "President of the Court",
+  "caseNumber": "2026/13",
+  "url": "https://drive.google.com/file/d/…/view",
+  "body": "First paragraph.\n\nSecond paragraph."
+}
+```
+
+- `kind` is `Statement` or `Letter`; `status` is `Official` or `Unofficial`.
+  An **Unofficial** document is shown with a notice that it is issued in a
+  personal capacity and does not reflect the opinion of the Court.
+- `number` runs on its own series by year (2026/1, 2026/2, …), separate from
+  the press releases.
+- `signatoryTitle`, `caseNumber` (links to a case) and `url` (the original
+  PDF) are optional.
+- **Uploaded originals:** put the image (.png/.jpg/.webp) or PDF in
+  `assets/statements/` and set `"file": "assets/statements/2026-2.pdf"`. An image
+  is shown on the page, a PDF is embedded with a download link. `body` then
+  becomes optional (add it only if you also want searchable text).
+- Paragraphs in `body` are separated by a blank line (`\n\n`).
+
+Then run `node tools/validate.js`.

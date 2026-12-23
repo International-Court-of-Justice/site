@@ -60,6 +60,7 @@
     <button class="tab" role="tab" data-view="court" aria-selected="false" data-i18n="nav.court">The Court</button>
     <button class="tab" role="tab" data-view="cases" aria-selected="false" data-i18n="nav.cases">Cases</button>
     <button class="tab" role="tab" data-view="press" aria-selected="false" data-i18n="nav.press">Press Releases</button>
+    <button class="tab" role="tab" data-view="statements" aria-selected="false" data-i18n="nav.statements">Statements</button>
     <button class="tab" role="tab" data-view="yearbooks" aria-selected="false" data-i18n="nav.publications">Publications</button>
     <button class="tab" role="tab" data-view="filing" aria-selected="false" data-i18n="nav.filing">Filing a Case</button>
   </div>
@@ -264,6 +265,35 @@
   </div></div>
 </section>
 
+<section id="v-statements" class="viewpane" hidden>
+  <div class="wrap page"><div class="layout rev">
+    <div>
+      <div id="stlistwrap">
+        <h1 class="pagetitle" data-i18n="st.title">Statements and Letters</h1>
+        <p class="intro" data-i18n="st.intro"></p>
+        <div class="filters" id="st-filters"></div>
+        <div id="stlist"></div>
+      </div>
+      <article id="stdetail" class="prfull" hidden></article>
+    </div>
+    <aside>
+      <div class="side">
+        <h3 data-i18n="st.room">Statements</h3>
+        <ul>
+          <li><span class="cur" data-i18n="st.title">Statements and Letters</span></li>
+          <li><a href="#press" data-i18n="press.releases">Press releases</a></li>
+          <li><a href="#court" data-i18n="court.members">Members of the Court</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="st.byyear">By year</h3>
+        <ul id="st-years"></ul>
+      </div>
+    </aside>
+  </div></div>
+</section>
+
+
 <!-- ================= PUBLICATIONS ================= -->
 <section id="v-yearbooks" class="viewpane" hidden>
   <div class="wrap page"><div class="layout">
@@ -414,6 +444,7 @@
     </ul></div>
     <div><h4 data-i18n="foot.pressandpub">Press and publications</h4><ul>
       <li><a href="#press" data-i18n="press.releases">Press releases</a></li>
+      <li><a href="#statements" data-i18n="st.title">Statements and Letters</a></li>
       <li><a href="#yearbooks" data-i18n="press.yearbook">Yearbook / Annuaire</a></li>
       <li><a href="#yearbooks" data-i18n="pub.decisions">Published decisions</a></li>
     </ul></div>

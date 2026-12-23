@@ -3,7 +3,7 @@ import { applyLang, currentLang, t } from './i18n.js';
 
 const TITLES = {
   home: 'nav.home', search: 'nav.search', court: 'nav.court',
-  cases: 'nav.cases', press: 'nav.press', yearbooks: 'nav.publications', filing: 'nav.filing'
+  cases: 'nav.cases', press: 'nav.press', statements: 'nav.statements', yearbooks: 'nav.publications', filing: 'nav.filing'
 };
 const VIEWS = Object.keys(TITLES);
 
@@ -13,12 +13,13 @@ const SUBNAV = {
   court:     [['court.officers', '#court'], ['court.members', '#court'], ['court.changes', '#court']],
   cases:     [['cases.title', '#cases'], ['cases.contentious', '#cases'], ['cases.advisory', '#cases']],
   press:     [['press.releases', '#press'], ['press.decisions', '#cases'], ['press.yearbook', '#yearbooks']],
+  statements: [['st.title', '#statements'], ['press.releases', '#press'], ['court.members', '#court']],
   yearbooks: [['pub.yearbook', '#yearbooks'], ['pub.decisions', '#yearbooks'], ['pub.statute', '#filing']],
   filing:    [['file.procedure', '#filing'], ['file.juris', '#filing'], ['file.instruments', '#filing']],
   search:    [['cases.title', '#cases'], ['press.releases', '#press'], ['court.members', '#court']]
 };
 
-const DATA = { cases: [], press: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
+const DATA = { cases: [], press: [], statements: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
 let LANG = currentLang();
 
 const $ = id => document.getElementById(id);
@@ -26,6 +27,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&am
 const slugOf = n => String(n || '').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const caseAnchor = c => 'case-' + slugOf(c.number);
 const prAnchor = p => 'pr-' + slugOf(p.number);
+const stAnchor = x => 'st-' + slugOf(x.number);
 const instituted = c => (c.record && (c.record.Instituted || c.record.instituted)) || '—';
 const statusClass = s => s === 'Decided' ? 'decided' : s === 'Pending' ? 'pending' : '';
 
@@ -111,6 +113,60 @@ function showPressItem(anchor) {
   return true;
 }
 const showPressList = () => { $('prdetail').hidden = true; $('presslistwrap').hidden = false; };
+
+/* ------------------------------------------------------------- statements */
+
+const stTags = x => `<span class="tag ${x.status === 'Unofficial' ? 'warn' : 'decided'}">${esc(t('st.' + x.status, LANG))}</span>`;
+const stKind = x => t('st.' + x.kind, LANG);
+
+function statementRow(x) {
+  const first = prParas(x.body)[0] || '';
+  return `<article class="pr">
+    <div class="line1"><b>${esc(x.date)}</b>${esc(t('st.no', LANG))} ${esc(x.number)}<br>${esc(stKind(x))}</div>
+    <div>
+      <h3><a href="#${esc(stAnchor(x))}">${esc(x.title)}</a> ${stTags(x)}</h3>
+      <p>${esc(first.length > 240 ? first.slice(0, 240).replace(/\s+\S*$/, '') + '…' : first)}</p>
+    </div>
+  </article>`;
+}
+
+function renderStatements(f) {
+  const l = f === 'all' ? DATA.statements
+    : /^\d{4}$/.test(f) ? DATA.statements.filter(x => String(x.number).startsWith(f))
+    : DATA.statements.filter(x => x.kind === f);
+  $('stlist').innerHTML = l.map(statementRow).join('') || `<div class="empty">No documents filed.</div>`;
+}
+
+function showStatement(anchor) {
+  const x = DATA.statements.find(y => stAnchor(y) === anchor);
+  if (!x) return false;
+  const rel = x.caseNumber && DATA.cases.find(c => c.number === x.caseNumber);
+  $('stdetail').innerHTML = `
+    <div class="pr-meta"><b>${esc(stKind(x))} ${esc(t('st.no', LANG))} ${esc(x.number)}</b> &nbsp;&middot;&nbsp; ${esc(x.date)} &nbsp;&middot;&nbsp; ${stTags(x)}</div>
+    <h1>${esc(x.title)}</h1>
+    ${x.status === 'Unofficial' ? `<div class="note stnote">${esc(t('st.notice', LANG))}</div>` : ''}
+    ${stFile(x)}
+    ${x.body && !x.file ? `<div class="pr-body">${prParas(x.body).map(q => `<p>${esc(q)}</p>`).join('')}</div>` : ''}
+    ${x.signatory && !x.file ? `<p class="sig"><b>${esc(x.signatory)}</b>${x.signatoryTitle ? `<br>${esc(x.signatoryTitle)}` : '<br>International Court of Justice'}</p>` : ''}
+    ${x.url ? `<p class="caselink"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(t('st.original', LANG))} &rsaquo;</a></p>` : ''}
+    ${rel ? `<p class="caselink"><a href="#${esc(caseAnchor(rel))}">${esc(t('press.related', LANG))}: ${esc(rel.number)} &mdash; ${esc(rel.title)}</a></p>` : ''}
+    <div class="pr-actions">
+      <a class="backlink" href="#statements">&lsaquo; ${esc(t('st.back', LANG))}</a>
+      <button class="copylink" data-anchor="${esc(anchor)}">${esc(t('st.copylink', LANG))}</button>
+    </div>`;
+  $('stlistwrap').hidden = true;
+  $('stdetail').hidden = false;
+  return true;
+}
+const stFile = x => {
+  if (!x.file) return '';
+  const f = esc(x.file), alt = esc(x.title);
+  const link = `<p class="caselink"><a href="${f}" target="_blank" rel="noopener" download>${esc(t('st.download', LANG))} &rsaquo;</a></p>`;
+  return /\.pdf$/i.test(x.file)
+    ? `<object class="stpdf" data="${f}#view=FitH" type="application/pdf"><p>${esc(t('st.nopdf', LANG))}</p></object>${link}`
+    : `<figure class="stimg"><a href="${f}" target="_blank" rel="noopener"><img src="${f}" alt="${alt}"></a></figure>${link}`;
+};
+const showStatementList = () => { $('stdetail').hidden = true; $('stlistwrap').hidden = false; };
 
 /* ------------------------------------------------------------------ other */
 
@@ -253,6 +309,10 @@ function renderStatic() {
   $('case-years').innerHTML = years.map(y =>
     `<li><a href="#cases" data-year="${y}"><span class="meta">${DATA.cases.filter(c => c.year === y).length} cases</span>${y}</a></li>`).join('');
 
+  const syears = [...new Set(DATA.statements.map(x => String(x.number).split('/')[0]))];
+  $('st-years').innerHTML = syears.map(y =>
+    `<li><a href="#statements" data-styear="${esc(y)}"><span class="meta">${DATA.statements.filter(x => String(x.number).startsWith(y)).length}</span>${esc(y)}</a></li>`).join('');
+
   const pyears = [...new Set(DATA.press.map(p => String(p.number).split('/')[0]))];
   $('press-years').innerHTML = pyears.map(y =>
     `<li><a href="#press" data-pryear="${esc(y)}"><span class="meta">${DATA.press.filter(p => String(p.number).startsWith(y)).length} releases</span>${esc(y)}</a></li>`).join('');
@@ -280,6 +340,11 @@ function buildIndex() {
     group: 'press', title: p.title, sub: p.body, href: '#' + prAnchor(p),
     meta: `${t('press.no', LANG)} ${p.number} · ${p.date}`,
     hay: haystack(p, ['number', 'date', 'category', 'title', 'body'])
+  }));
+  DATA.statements.forEach(x => idx.push({
+    group: 'statements', title: x.title, sub: x.body || '', href: '#' + stAnchor(x),
+    meta: `${stKind(x)} ${x.number} · ${x.date}`,
+    hay: haystack(x, ['number', 'date', 'kind', 'status', 'title', 'signatory', 'body'])
   }));
   DATA.members.forEach(m => idx.push({
     group: 'members', title: m.name, sub: m.office, href: '#court',
@@ -315,7 +380,7 @@ function runSearch(raw) {
   const word = hits.length === 1 ? 'search.for1' : 'search.for';
   $('searchsummary').innerHTML = `<b>${hits.length}</b> ${esc(t(word, LANG))} \u201c${esc(raw.trim())}\u201d`;
   if (!hits.length) { $('searchresults').innerHTML = `<div class="note">${esc(t('search.none', LANG))}</div>`; return; }
-  $('searchresults').innerHTML = ['cases', 'press', 'members', 'publications'].map(g => {
+  $('searchresults').innerHTML = ['cases', 'press', 'statements', 'members', 'publications'].map(g => {
     const rows = hits.filter(h => h.group === g);
     if (!rows.length) return '';
     return `<h2 class="sec">${esc(t('search.' + g, LANG))} <span class="gcount">${rows.length}</span></h2>
@@ -376,6 +441,14 @@ function show(v) {
 function route() {
   const hash = location.hash.slice(1);
 
+  if (hash.startsWith('st-')) {
+    show('statements');
+    showPressList();
+    if (!showStatement(hash)) showStatementList();
+    return;
+  }
+  showStatementList();
+
   if (hash.startsWith('pr-')) {
     show('press');
     if (!showPressItem(hash)) showPressList();
@@ -421,6 +494,9 @@ document.addEventListener('click', async e => {
   const yr = e.target.closest('[data-year]');
   if (yr) { setTimeout(() => setChip('case-filters', yr.dataset.year), 0); return; }
 
+  const styr = e.target.closest('[data-styear]');
+  if (styr) { setTimeout(() => setChip('st-filters', styr.dataset.styear), 0); return; }
+
   const pyr = e.target.closest('[data-pryear]');
   if (pyr) { setTimeout(() => setChip('press-filters', pyr.dataset.pryear), 0); return; }
 
@@ -460,6 +536,12 @@ function renderAll() {
     { v: 'Decision', l: t('press.decisions', LANG) },
     ...pyears.map(y => ({ v: y, l: y }))
   ], renderPress, 'all');
+  chips('st-filters', [
+    { v: 'all', l: t('st.all', LANG) },
+    { v: 'Statement', l: t('st.Statement', LANG) },
+    { v: 'Letter', l: t('st.Letter', LANG) },
+    ...[...new Set(DATA.statements.map(x => String(x.number).split('/')[0]))].map(y => ({ v: y, l: y }))
+  ], renderStatements, 'all');
   chips('bench-filters', [
     { v: 'current', l: t('court.present', LANG) },
     { v: 'all', l: t('court.members', LANG) },
@@ -469,7 +551,7 @@ function renderAll() {
 }
 
 function failed(err) {
-  ['caselist', 'presslist', 'home-news', 'volumes'].forEach(id => {
+  ['caselist', 'presslist', 'stlist', 'home-news', 'volumes'].forEach(id => {
     const el = $(id);
     if (el) el.innerHTML = '<div class="note"><b>Records unavailable.</b> The Registry could not load the records. Reload the page, or check that the data files have been deployed.</div>';
   });

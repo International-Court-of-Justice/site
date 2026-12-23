@@ -7,6 +7,7 @@
 const FILES = {
   cases: 'cases.json',
   press: 'press-releases.json',
+  statements: 'statements.json',
   members: 'members.json',
   officers: 'officers.json',
   publications: 'publications.json',
@@ -18,7 +19,7 @@ export const state = { source: 'none', error: null };
 
 /**
  * @param {string} base path prefix back to the site root ('' or '../')
- * @returns {Promise<{cases,press,members,officers,publications,figures,instruments}>}
+ * @returns {Promise<{cases,press,statements,members,officers,publications,figures,instruments}>}
  */
 export async function loadRecords(base = '') {
   const entries = await Promise.all(Object.entries(FILES).map(async ([key, file]) => {
