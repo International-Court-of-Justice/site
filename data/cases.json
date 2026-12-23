@@ -5141,5 +5141,29 @@
       "lastActivity": "2026-12-15"
     },
     "order": 148
+  },
+  {
+    "number": "2026/19",
+    "year": 2026,
+    "type": "advisory",
+    "title": "Request for Advisory Opinion (Russian Federation)",
+    "subtitle": "Article 14 inquiry",
+    "status": "Pending",
+    "record": {
+      "Instituted": "19 December 2026",
+      "Petitioner": "Russian Federation. Counsel on record: ghaziSaint",
+      "Bench": "President KamlaPBisessar and Justices FerrariLegends and 0dure, assigned by the President on 23 December 2026",
+      "Registrar": "Neutinthem",
+      "Procedure": "Filing accepted by the Registry on 23 December 2026 and entered as ICJ-INQ-09-2026(2). Pleadings are to be received in the new year, the Court being in recess until 3 January 2027."
+    },
+    "latestDevelopment": "The Court has accepted the filing of the Russian Federation and the President has assigned the bench. The Court has invited pleadings, which it will receive in the new year.",
+    "documents": [
+      {
+        "title": "Request for an Advisory Opinion of the Russian Federation (Article 14 Inquiry)",
+        "lang": "EN",
+        "url": "https://docs.google.com/document/d/1nnV16qH36IsA2-h50H6i9eyCaJmmHju7OsG7i31l4M0/edit"
+      }
+    ],
+    "order": 149
   }
 ]
