@@ -8,6 +8,7 @@ const FILES = {
   cases: 'cases.json',
   press: 'press-releases.json',
   statements: 'statements.json',
+  banner: 'banner.json',
   members: 'members.json',
   officers: 'officers.json',
   publications: 'publications.json',

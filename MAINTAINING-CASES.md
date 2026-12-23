@@ -380,3 +380,27 @@ Letters and statements from the Court, its officers or its Members sit on the
 - Paragraphs in `body` are separated by a blank line (`\n\n`).
 
 Then run `node tools/validate.js`.
+
+## 10. Site banner
+
+A notice bar across the very top of every page, kept in `data/banner.json`:
+
+```json
+{
+  "enabled": true,
+  "id": "festive-2026",
+  "dismissible": true,
+  "text": "The Court is on leave for the festive season.",
+  "text_fr": "La Cour est en vacances pour les fêtes.",
+  "link": "#pr-2026-9",
+  "linkText": "Read the press release",
+  "linkText_fr": "Lire le communiqué"
+}
+```
+
+- **Turn it on or off** with `"enabled": true` / `false`. Commit and push.
+- Visitors can dismiss it (the ✕). That is remembered in their browser against
+  the `id`, so **give a new banner a new `id`** and everyone sees it again.
+- `text_fr`, `linkText_fr`, `link` and `linkText` are optional. A link may be a
+  `#page` on the site (a press release is `#pr-2026-9`) or a full http(s) address.
+- Set `"dismissible": false` for a notice that must always show.

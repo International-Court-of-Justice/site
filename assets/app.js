@@ -19,7 +19,7 @@ const SUBNAV = {
   search:    [['cases.title', '#cases'], ['press.releases', '#press'], ['court.members', '#court']]
 };
 
-const DATA = { cases: [], press: [], statements: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
+const DATA = { banner: null, cases: [], press: [], statements: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
 let LANG = currentLang();
 
 const $ = id => document.getElementById(id);
@@ -521,7 +521,21 @@ document.addEventListener('click', async e => {
 
 /* --------------------------------------------------------------------- boot */
 
+function renderBanner() {
+  const el = $('sitebanner'), b = DATA.banner;
+  const seen = () => { try { return localStorage.getItem('icj-banner') === b.id; } catch (e) { return false; } };
+  if (!b || !b.enabled || !b.text || (b.dismissible !== false && seen())) { el.hidden = true; return; }
+  const fr = LANG === 'fr';
+  const text = (fr && b.text_fr) || b.text;
+  const lt = (fr && b.linkText_fr) || b.linkText || '';
+  el.innerHTML = `<div class="wrap"><span class="bn-text">${esc(text)}${b.link && lt ? ` <a href="${esc(b.link)}">${esc(lt)}</a>` : ''}</span>${b.dismissible !== false ? `<button class="bn-x" type="button" aria-label="${fr ? 'Fermer' : 'Dismiss'}">&times;</button>` : ''}</div>`;
+  el.hidden = false;
+  const x = el.querySelector('.bn-x');
+  if (x) x.onclick = () => { try { localStorage.setItem('icj-banner', b.id); } catch (e) {} el.hidden = true; };
+}
+
 function renderAll() {
+  renderBanner();
   renderStatic();
   const years = [...new Set(DATA.cases.map(c => String(c.year)))].sort().reverse();
   chips('case-filters', [

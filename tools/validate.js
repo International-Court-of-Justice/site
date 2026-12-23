@@ -82,6 +82,14 @@ if (statements) {
   });
 }
 
+const banner = read('banner.json');
+if (banner) {
+  if (typeof banner.enabled !== 'boolean') fail('banner.json', null, '"enabled" must be true or false');
+  if (banner.enabled && !banner.text) fail('banner.json', null, 'an enabled banner needs "text"');
+  if (banner.enabled && !banner.id) fail('banner.json', null, 'an enabled banner needs an "id" (change it to show a new banner to people who dismissed the old one)');
+  if (banner.link && !/^(https?:\/\/|#)/.test(banner.link)) fail('banner.json', null, '"link" must be an http(s) address or a #page');
+}
+
 const members = read('members.json');
 if (members) {
   requireFields('members.json', members, ['name', 'office']);
