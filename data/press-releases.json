@@ -1,11 +1,20 @@
 [
   {
-    "number": "2026/9",
+    "number": "2026/10",
     "date": "23 December 2026",
     "category": "Court",
     "title": "End of year wishes and festive recess of the Court",
     "body": "From the Court and the Registry, we wish you all a very happy Christmas, and a prosperous New Year.\n\nIn this optic, this Court will be on leave for the duration of the festive season, all current cases are to resume on January 3rd 2027.\n\nIf you have filed a case, they will be processed on the same date.",
     "order": 0
+  },
+  {
+    "number": "2026/9",
+    "date": "23 December 2026",
+    "category": "Court",
+    "caseNumber": "2026/18",
+    "title": "Change in the composition of the bench in the Request for Advisory Opinion of the United States of America",
+    "body": "Justice 0dure, who was assigned to the Request for Advisory Opinion of the United States of America (2026/18), is on annual leave. The President has accordingly assigned Justice M_etrics to sit in his place.\n\nThe bench in case 2026/18 is now composed of Justices M_etrics, Solz_rahhh and unetical.\n\nThe composition of the bench in the Request for Advisory Opinion of the Russian Federation (2026/19) is unchanged: President KamlaPBisessar and Justices FerrariLegends and 0dure.",
+    "order": 1
   },
   {
     "number": "2026/8",
@@ -14,7 +23,7 @@
     "caseNumber": "2026/15",
     "title": "The Court advises on the powers of the Secretary-General under Article 14 of the Charter",
     "body": "Advisory Opinion in the Request for an Advisory Opinion of the Kingdom of Spain, delivered on 14 November 2026 by the entire Court.\n\nThe Kingdom of Spain asked whether Article 14(III) of the Charter, under which a matter is brought to the attention of the Security Council, is the exclusive mechanism open to the Secretary-General where he holds a view on an international tension, so that acting outside it exceeds the office. Against a strict literal reading the petitioner invoked the reasoning of the Reparation for Injuries opinion of 1949, under which the Organisation and its organs hold the powers necessarily implied as essential to the performance of their duties.\n\nThe opinion is on file with the Registry. The Organisation has since reformed the Charter in this respect.",
-    "order": 1
+    "order": 2
   },
   {
     "number": "2026/7",
@@ -22,7 +31,7 @@
     "category": "Appointment",
     "title": "M_etrics takes his seat as a Judge of the Court",
     "body": "The nomination of M_etrics to the International Court of Justice was put to the joint session of the General Assembly and the Security Council on Saturday 19 December 2026 and passed. He has taken his seat as a Judge of the Court.\n\nThe Court is now composed of President KamlaPBisessar of Ireland, Vice-President Solz_rahhh of Canada, Senior Judge FerrariLegends, Senior Judge 0dure of the United States, Judge uneticaI of Denmark and Judge M_etrics of Antarctica.",
-    "order": 2
+    "order": 3
   },
   {
     "number": "2026/6",
@@ -30,7 +39,7 @@
     "category": "Registry",
     "title": "Registry notice on the publication of the 2019 and 2020 case records",
     "body": "The Registry has completed its review of the case folders of this Court for 2019 and 2020 and gives notice of the extent to which those records will be published. The written summaries of the Court’s proceedings begin with 2021.\n\nIn respect of the 2020 folder, the Registry declines to publish a considerable number of the transcripts contained in it, by reason of the inconsistency of the Court in that year and of the lack of available proceedings on the files. Such cases remain available in the archives contained therein the Court’s Discord server.\n\nIn respect of the 2019 folder, the Registry declines to publish the transcripts contained in it, by reason of the inconsistency of the Court in that year, the lack of available proceedings, the abhorrent actions taken by the 2019 bench, and as the material otherwise contains content that serves no purpose to the rule of international law and offers no guidance to the public. Such cases remain available in the archives contained therein the Court’s Discord server.\n\nThe cases of both years remain entered on the General List, with their numbers, parties, dates and such documents as are on file, and may be consulted there. They carry no written record of proceedings, and none will be prepared. Publication of the written summaries accordingly runs from 2021 onwards.",
-    "order": 3
+    "order": 4
   },
   {
     "number": "2026/5",
@@ -38,7 +47,7 @@
     "category": "Registry",
     "title": "Vacancy in the Registry: Deputy Registrar of the Court",
     "body": "Pursuant to Rule 12(1) of the Rules of Procedure of the International Court of Justice, the Registrar announces a vacancy within the Registry for the position of Deputy Registrar of the International Court of Justice.\n\nInterested candidates are invited to contact the Registrar directly, or to join the Department of Legal Affairs server, open a general inquiries ticket and submit their relevant experience.\n\nThe announcement was made by Registrar Neutinthem on 20 December 2026. The vacancy remains open.",
-    "order": 4
+    "order": 5
   },
   {
     "number": "2026/4",
@@ -47,7 +56,7 @@
     "title": "The Court accepts a request for an advisory opinion on diplomatic and consular immunity",
     "body": "The Court has accepted a request from the United States of America for an advisory opinion on the status of the United Nations Convention on Diplomatic Relations and Consular Functions of 2026, and on the interpretation of Resolution 13 in relation to the registration of accredited personnel. The Kingdom of Spain was admitted to intervene on 15 December. Written submissions were ordered by the close of 17 December and the Court is in deliberation.",
     "caseNumber": "2026/18",
-    "order": 5
+    "order": 6
   },
   {
     "number": "2026/3",
@@ -55,7 +64,7 @@
     "category": "Court",
     "title": "President BobJHawke announces his retirement",
     "body": "The President has retired from the presidency and from the Bench, citing other commitments, after service to the international community. Following the resignation of BobJHawke as President of the International Court of Justice, the International Court of Justice elected KamlaPBisessar via a secret ballot, administered by Registrar Neutinthem.",
-    "order": 6
+    "order": 7
   },
   {
     "number": "2026/2",
@@ -63,7 +72,7 @@
     "category": "Registry",
     "title": "Requirements for submissions to the Court",
     "body": "A submission to the Court must be accompanied by a fully completed brief in the Court’s template, setting out the parties, the counsel on record, the case presented and the questions of law. Submissions that contain no particulars will be closed without being put to the Judges.",
-    "order": 7
+    "order": 8
   },
   {
     "number": "2026/1",
@@ -71,7 +80,7 @@
     "category": "Court",
     "title": "Resignation of a Justice of the Court",
     "body": "Justice clock has submitted his resignation as a Justice of the International Court of Justice. Candidates for the vacancy will be considered.",
-    "order": 8
+    "order": 9
   },
   {
     "number": "2025/1",
@@ -79,7 +88,7 @@
     "category": "Court",
     "title": "Resignation of Justice Alan",
     "body": "Justice Alan has submitted his resignation as a Justice of the International Court of Justice.",
-    "order": 9
+    "order": 10
   },
   {
     "number": "2024/8",
@@ -87,7 +96,7 @@
     "category": "Decision",
     "title": "The Court defines the Charter “excessive time” standard",
     "body": "Advisory Opinion in the P_otatos1 Inquiry, authored by Justice FighterAce. An excessive amount of time is a failure to attend more than two-thirds of six or more regularly scheduled summits within a single four-month term, without just cause or adequate notice.",
-    "order": 10
+    "order": 11
   },
   {
     "number": "2024/7",
@@ -95,7 +104,7 @@
     "category": "Decision",
     "title": "The Court advises on territorial retention upon re-admission",
     "body": "Advisory Opinion in the Netherlands Inquiry, authored by Justice Alfkarl2020, on the interpretation of the Reasonable Entities Resolution where a nation leaves the United Nations and later seeks to rejoin.",
-    "order": 11
+    "order": 12
   },
   {
     "number": "2024/6",
@@ -103,7 +112,7 @@
     "category": "Legislation",
     "title": "Revised Statute of the Court enters into force",
     "body": "The General Assembly and the Security Council have approved the revised Statute, constituting an amendment to the Charter. It codifies composition, election, disqualification, quorum and procedure, and provides in Article 14 that no member may be dismissed unless, in the unanimous opinion of the other members, they have ceased to fulfil the required conditions, or unless both organs vote by simple majority to remove them.",
-    "order": 12
+    "order": 13
   },
   {
     "number": "2024/5",
@@ -111,7 +120,7 @@
     "category": "Decision",
     "title": "The Court upholds Sweden’s appeal and reverses the decision of the Department of Political Affairs",
     "body": "Judgment in Sweden v. United Nations (Department of Political Affairs), authored by Justice Alfkarl2020. Vote: 6 to 0. The President and Judge FighterAce did not participate in the final voting.",
-    "order": 13
+    "order": 14
   },
   {
     "number": "2024/4",
@@ -119,7 +128,7 @@
     "category": "Decision",
     "title": "The Court finds the Plus One Act contrary to the Charter",
     "body": "Advisory Opinion in Saint Helena Inquiry II, authored by Justice Alfkarl2020. Article 9, Section V fixes the Security Council at fifteen Members; an act creating a sixteenth seat is in direct contravention of that provision.",
-    "order": 14
+    "order": 15
   },
   {
     "number": "2024/3",
@@ -127,7 +136,7 @@
     "category": "Decision",
     "title": "The Court interprets the two-thirds majority requirement",
     "body": "Advisory Opinion in Saint Helena Inquiry I, authored by Justice KamlaPBisessar. A two-thirds majority refers to two-thirds of those present and voting at the time of the decision, excluding abstentions.",
-    "order": 15
+    "order": 16
   },
   {
     "number": "2024/2",
@@ -135,7 +144,7 @@
     "category": "Decision",
     "title": "The Court orders the dissolution of the United Nations Ethics Commission",
     "body": "Judgment in Iran v. United Nations Ethics Commission, authored by Justice FerrariLegends after deliberation and consensus with the President and the Vice-President. By unanimous vote the Court found the UNEC in violation of Section 5A(14) of its own Resolution and of the Charter.",
-    "order": 16
+    "order": 17
   },
   {
     "number": "2024/1",
@@ -143,7 +152,7 @@
     "category": "Decision",
     "title": "The Court indicates provisional measures in the Sweden case",
     "body": "The Court has issued a temporary injunction compelling the Department of Political Affairs to suspend all proceedings pending the conclusion of ICJ proceedings. This is the first provisional measure issued by the Court.",
-    "order": 17
+    "order": 18
   },
   {
     "number": "2023/5",
@@ -151,7 +160,7 @@
     "category": "Court",
     "title": "Justice Alan Halvorsen joins the Bench",
     "body": "A profile has been published of Justice Alan Halvorsen, a Swedish national and former Prosecutor General of Sweden, nominated to the Court in the summer of 2023.",
-    "order": 18
+    "order": 19
   },
   {
     "number": "2023/4",
@@ -159,7 +168,7 @@
     "category": "Decision",
     "title": "The Court finds the Land Commission established in violation of the Charter",
     "body": "Advisory Opinion of 9 December 2023 in the UAE Inquiry, delivered by two votes to one. The Commission may not summon or subpoena states and may not revise or alter land ownership or the UN Map. Done in English and in French at the Peace Palace, The Hague.",
-    "order": 19
+    "order": 20
   },
   {
     "number": "2023/3",
@@ -167,7 +176,7 @@
     "category": "Court",
     "title": "Open call for Justices of the International Court of Justice",
     "body": "The Court is publishing an open call for those interested in serving as a Justice of the International Court of Justice. Candidates should have relevant experience and be bar certified in their respective countries, and should write to the Registry with a cover letter.",
-    "order": 20
+    "order": 21
   },
   {
     "number": "2023/2",
@@ -175,7 +184,7 @@
     "category": "Decision",
     "title": "Judgment delivered in CarlEmilMannerheim v. Star_Treks",
     "body": "Judgment authored by Justice James A. Montagu after deliberation and consensus with Justice Donnchadh McGrath, delivered in both English and French. The decision is final; there is no higher organ that could overturn it.",
-    "order": 21
+    "order": 22
   },
   {
     "number": "2023/1",
@@ -183,6 +192,6 @@
     "category": "Decision",
     "title": "The Court finds that New Zealand has no historical claims over Antarctica",
     "body": "Opinion in Dominion of Antarctica v. New Zealand, following the Order of 2 February rejecting the respondent’s motion to dismiss. New Zealand suspended its Antarctic claims from 1961 in compliance with the Antarctic Treaty. A conflict may nonetheless be founded on imperialism under the Casus Belli Resolution.",
-    "order": 22
+    "order": 23
   }
 ]
