@@ -8,5 +8,28 @@
     "status": "Scheduled",
     "note": "Pending cases resume and newly filed cases are processed. See Press Release 2026/10.",
     "note_fr": "Reprise des affaires en cours et traitement des nouvelles requêtes. Voir le communiqué 2026/10."
+  },
+  {
+    "id": "2026-12-27-deliberation-2026-18",
+    "title": "Deliberation and advisory opinion: Diplomatic Relations and Consular Functions (United States of America)",
+    "title_fr": "Délibéré et avis consultatif : relations diplomatiques et fonctions consulaires (États-Unis d’Amérique)",
+    "kind": "Opinion",
+    "starts": "2026-12-27",
+    "ends": "2027-01-05",
+    "status": "Scheduled",
+    "caseNumber": "2026/18",
+    "note": "The Court deliberates from 27 December 2026 to 5 January 2027, by which date its opinion is expected.",
+    "note_fr": "La Cour délibère du 27 décembre 2026 au 5 janvier 2027, date à laquelle son avis est attendu."
+  },
+  {
+    "id": "2027-01-03-pleadings-2026-19",
+    "title": "Article 14 inquiry (Russian Federation): pleadings open",
+    "title_fr": "Demande relative à l’article 14 (Fédération de Russie) : ouverture des plaidoiries",
+    "kind": "Court",
+    "starts": "2027-01-03",
+    "status": "Scheduled",
+    "caseNumber": "2026/19",
+    "note": "The Court receives pleadings in the inquiry once it resumes after the festive recess.",
+    "note_fr": "La Cour reçoit les plaidoiries à la reprise de ses travaux après les fêtes."
   }
 ]
