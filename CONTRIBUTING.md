@@ -46,6 +46,35 @@ existing block and change it:
 - A release about a case may carry `"caseNumber": "2024/6"`, which puts a link
   to that case on the release and vice versa.
 
+## Adding a date to the calendar
+
+Open `data/calendar.json` and copy an existing block. Order does not matter;
+the site sorts by date.
+
+```json
+{
+  "id": "2027-01-09-hearing-2026-18",
+  "title": "Public hearing in Applicant v. Respondent",
+  "kind": "Hearing",
+  "starts": "2027-01-09T19:00:00Z",
+  "ends": "2027-01-09T21:00:00Z",
+  "status": "Scheduled",
+  "place": "Great Hall of Justice",
+  "caseNumber": "2026/18",
+  "note": "One line for the public. Optional."
+}
+```
+
+- `starts` is a **UTC** time ending in `Z`, or just a date (`2027-01-09`) for an
+  all-day entry. The site converts it to each reader's own time.
+- `kind` is `Hearing`, `Judgment`, `Opinion`, `Ceremony` or `Court`.
+- `status` is `Scheduled`, `Postponed` or `Cancelled`. To call something off,
+  change the status rather than deleting the entry.
+- `ends`, `place`, `caseNumber`, `note`, `title_fr` and `note_fr` are optional.
+
+The Peace Palace game on Roblox reads this file, so a merged date appears there
+a few minutes after the site deploys.
+
 ## Adding a case
 
 Open `data/cases.json`. Cases run **oldest first**, so a new one goes at the bottom.

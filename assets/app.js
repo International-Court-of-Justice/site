@@ -3,7 +3,7 @@ import { applyLang, currentLang, t } from './i18n.js';
 
 const TITLES = {
   home: 'nav.home', search: 'nav.search', court: 'nav.court',
-  cases: 'nav.cases', press: 'nav.press', statements: 'nav.statements', yearbooks: 'nav.publications', filing: 'nav.filing'
+  cases: 'nav.cases', calendar: 'nav.calendar', press: 'nav.press', statements: 'nav.statements', yearbooks: 'nav.publications', filing: 'nav.filing'
 };
 const VIEWS = Object.keys(TITLES);
 
@@ -12,6 +12,7 @@ const SUBNAV = {
   home:      [['home.latest', '#home'], ['home.recentcases', '#home'], ['press.releases', '#press']],
   court:     [['court.officers', '#court'], ['court.members', '#court'], ['court.changes', '#court']],
   cases:     [['cases.title', '#cases'], ['cases.contentious', '#cases'], ['cases.advisory', '#cases']],
+  calendar:  [['cal.title', '#calendar'], ['cases.title', '#cases'], ['press.releases', '#press']],
   press:     [['press.releases', '#press'], ['press.decisions', '#cases'], ['press.yearbook', '#yearbooks']],
   statements: [['st.title', '#statements'], ['press.releases', '#press'], ['court.members', '#court']],
   yearbooks: [['pub.yearbook', '#yearbooks'], ['pub.decisions', '#yearbooks'], ['pub.statute', '#filing']],
@@ -19,7 +20,7 @@ const SUBNAV = {
   search:    [['cases.title', '#cases'], ['press.releases', '#press'], ['court.members', '#court']]
 };
 
-const DATA = { banner: null, cases: [], press: [], statements: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
+const DATA = { banner: null, cases: [], press: [], statements: [], calendar: [], members: [], officers: [], publications: [], instruments: [], figures: {} };
 let LANG = currentLang();
 
 const $ = id => document.getElementById(id);
@@ -113,6 +114,44 @@ function showPressItem(anchor) {
   return true;
 }
 const showPressList = () => { $('prdetail').hidden = true; $('presslistwrap').hidden = false; };
+
+/* --------------------------------------------------------------- calendar */
+
+/* `starts` is either a date (an all-day entry) or a UTC time ending in Z,
+   shown in the reader's own time zone. */
+const hasTime = x => x.starts.length > 10;
+const calStart = x => new Date(hasTime(x) ? x.starts : x.starts + 'T12:00:00Z');
+const calEnd = x => hasTime(x)
+  ? new Date(x.ends || calStart(x).getTime() + 3 * 3600e3)
+  : new Date((x.ends || x.starts).slice(0, 10) + 'T23:59:59Z');
+const locale = () => LANG === 'fr' ? 'fr-FR' : 'en-GB';
+const calDate = x => calStart(x).toLocaleDateString(locale(), {
+  day: 'numeric', month: 'long', year: 'numeric', ...(hasTime(x) ? {} : { timeZone: 'UTC' })
+});
+const calTime = x => hasTime(x)
+  ? calStart(x).toLocaleTimeString(locale(), { hour: '2-digit', minute: '2-digit', timeZoneName: 'short' }) : '';
+const calText = (x, key) => (LANG === 'fr' && x[key + '_fr']) || x[key] || '';
+const calUpcoming = () => DATA.calendar.filter(x => calEnd(x) >= new Date()).sort((a, b) => calStart(a) - calStart(b));
+
+function calendarRow(x) {
+  const rel = x.caseNumber && DATA.cases.find(c => c.number === x.caseNumber);
+  const tag = x.status === 'Scheduled' ? '' : `<span class="tag warn">${esc(t('cal.' + x.status, LANG))}</span>`;
+  return `<article class="pr" id="cal-${esc(x.id)}">
+    <div class="line1"><b>${esc(calDate(x))}</b>${esc(calTime(x))}${hasTime(x) ? '<br>' : ''}${esc(t('cal.' + x.kind, LANG))}</div>
+    <div>
+      <h3>${esc(calText(x, 'title'))} ${tag}</h3>
+      ${x.place ? `<p>${esc(x.place)}</p>` : ''}
+      ${x.note ? `<p>${esc(calText(x, 'note'))}</p>` : ''}
+      ${rel ? `<p><a href="#${esc(caseAnchor(rel))}">${esc(rel.number)} &mdash; ${esc(rel.title)}</a></p>` : ''}
+    </div>
+  </article>`;
+}
+
+function renderCalendar(f) {
+  const past = DATA.calendar.filter(x => calEnd(x) < new Date()).sort((a, b) => calStart(b) - calStart(a));
+  const l = f === 'past' ? past : calUpcoming();
+  $('callist').innerHTML = l.map(calendarRow).join('') || `<div class="empty">${esc(t(f === 'past' ? 'cal.nonepast' : 'cal.none', LANG))}</div>`;
+}
 
 /* ------------------------------------------------------------- statements */
 
@@ -301,6 +340,10 @@ function renderStatic() {
     return `<li><a href="${esc(href)}"${ext}><span class="meta">${esc(v.period)}${kind ? ' · ' + esc(kind) : ''}</span>${esc(v.volume)}</a></li>`;
   }).join('');
 
+  $('home-calendar').innerHTML = calUpcoming().slice(0, 3).map(x =>
+    `<li><a href="#calendar"><span class="meta">${esc(calDate(x))}${hasTime(x) ? ' · ' + esc(calTime(x)) : ''}</span>${esc(calText(x, 'title'))}</a></li>`).join('')
+    || `<li><span class="plain">${esc(t('cal.none', LANG))}</span></li>`;
+
   $('home-instruments').innerHTML = (DATA.instruments || []).map(i =>
     `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></li>`).join('');
 
@@ -346,6 +389,10 @@ function buildIndex() {
     meta: `${stKind(x)} ${x.number} · ${x.date}`,
     hay: haystack(x, ['number', 'date', 'kind', 'status', 'title', 'signatory', 'body'])
   }));
+  DATA.calendar.forEach(x => idx.push({
+    group: 'calendar', title: calText(x, 'title'), sub: calText(x, 'note'), href: '#calendar',
+    meta: calDate(x), hay: haystack(x, ['title', 'title_fr', 'kind', 'status', 'place', 'note', 'caseNumber'])
+  }));
   DATA.members.forEach(m => idx.push({
     group: 'members', title: m.name, sub: m.office, href: '#court',
     meta: m.solemnDeclaration || '', hay: haystack(m, ['name', 'office', 'solemnDeclaration'])
@@ -380,7 +427,7 @@ function runSearch(raw) {
   const word = hits.length === 1 ? 'search.for1' : 'search.for';
   $('searchsummary').innerHTML = `<b>${hits.length}</b> ${esc(t(word, LANG))} \u201c${esc(raw.trim())}\u201d`;
   if (!hits.length) { $('searchresults').innerHTML = `<div class="note">${esc(t('search.none', LANG))}</div>`; return; }
-  $('searchresults').innerHTML = ['cases', 'press', 'statements', 'members', 'publications'].map(g => {
+  $('searchresults').innerHTML = ['cases', 'calendar', 'press', 'statements', 'members', 'publications'].map(g => {
     const rows = hits.filter(h => h.group === g);
     if (!rows.length) return '';
     return `<h2 class="sec">${esc(t('search.' + g, LANG))} <span class="gcount">${rows.length}</span></h2>
@@ -545,6 +592,10 @@ function renderAll() {
     ...years.map(y => ({ v: y, l: y }))
   ], renderCases, 'all');
   const pyears = [...new Set(DATA.press.map(p => String(p.number).split('/')[0]))];
+  chips('cal-filters', [
+    { v: 'upcoming', l: t('cal.upcoming', LANG) },
+    { v: 'past', l: t('cal.past', LANG) }
+  ], renderCalendar, 'upcoming');
   chips('press-filters', [
     { v: 'all', l: t('press.releases', LANG) },
     { v: 'Decision', l: t('press.decisions', LANG) },
@@ -565,7 +616,7 @@ function renderAll() {
 }
 
 function failed(err) {
-  ['caselist', 'presslist', 'stlist', 'home-news', 'volumes'].forEach(id => {
+  ['caselist', 'callist', 'presslist', 'stlist', 'home-news', 'volumes'].forEach(id => {
     const el = $(id);
     if (el) el.innerHTML = '<div class="note"><b>Records unavailable.</b> The Registry could not load the records. Reload the page, or check that the data files have been deployed.</div>';
   });

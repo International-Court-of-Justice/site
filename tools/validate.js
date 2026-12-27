@@ -10,7 +10,9 @@ const ENUMS = {
   caseStatus: ['Decided', 'Pending', 'Withdrawn', 'Declined', 'Closed'],
   prCategory: ['Decision', 'Court', 'Registry', 'Legislation', 'Appointment'],
   stKind: ['Statement', 'Letter'],
-  stStatus: ['Official', 'Unofficial']
+  stStatus: ['Official', 'Unofficial'],
+  calKind: ['Hearing', 'Judgment', 'Opinion', 'Ceremony', 'Court'],
+  calStatus: ['Scheduled', 'Postponed', 'Cancelled']
 };
 
 const errors = [];
@@ -82,6 +84,24 @@ if (statements) {
   });
 }
 
+const calendar = read('calendar.json');
+if (calendar) {
+  requireFields('calendar.json', calendar, ['id', 'title', 'kind', 'starts', 'status']);
+  const when = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}Z)?$/;
+  const seen = new Set();
+  calendar.forEach((x, i) => {
+    if (seen.has(x.id)) fail('calendar.json', i, `duplicate id "${x.id}"`);
+    seen.add(x.id);
+    if (x.kind && !ENUMS.calKind.includes(x.kind)) fail('calendar.json', i, `kind "${x.kind}" is not one of ${ENUMS.calKind.join(', ')}`);
+    if (x.status && !ENUMS.calStatus.includes(x.status)) fail('calendar.json', i, `status "${x.status}" is not one of ${ENUMS.calStatus.join(', ')}`);
+    ['starts', 'ends'].forEach(k => {
+      if (x[k] && (!when.test(x[k]) || isNaN(Date.parse(x[k])))) fail('calendar.json', i, `"${k}" should look like 2027-01-09 or 2027-01-09T19:00:00Z`);
+    });
+    if (x.ends && x.starts && Date.parse(x.ends) < Date.parse(x.starts)) fail('calendar.json', i, '"ends" is before "starts"');
+    if (x.caseNumber && cases && !cases.some(c => c.number === x.caseNumber)) fail('calendar.json', i, `caseNumber "${x.caseNumber}" matches no case`);
+  });
+}
+
 const banner = read('banner.json');
 if (banner) {
   if (typeof banner.enabled !== 'boolean') fail('banner.json', null, '"enabled" must be true or false');
@@ -125,6 +145,7 @@ const counts = [
   cases && `${cases.length} cases`,
   press && `${press.length} press releases`,
   statements && `${statements.length} statements`,
+  calendar && `${calendar.length} calendar entries`,
   members && `${members.length} members`,
   officers && `${officers.length} officers`,
   pubs && `${pubs.length} publications`

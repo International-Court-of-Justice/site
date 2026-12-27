@@ -71,7 +71,7 @@ python3 -m http.server 8000
 ## Routes
 
 ```
-#home  #court  #cases  #press  #yearbooks  #filing
+#home  #court  #cases  #calendar  #press  #yearbooks  #filing
 #case-2026-18         a case in the General List
 #pr-2026-4            a press release
 ?q=annexation#search  a search
